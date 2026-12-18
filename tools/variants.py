@@ -9,7 +9,7 @@ s = s.replace('const isCa = (g) => (g.languages || []).includes("Catalan") || /c
 s = s.replace('rating: (a, b) => (b.rating || 0) - (a.rating || 0),', 'rating: (a, b) => (b.bayes || 0) - (a.bayes || 0) || (b.rating || 0) - (a.rating || 0),')
 s = s.replace('$("#sr").textContent = g.rating || "—";', '$("#sr").textContent = g.rating || "—";')
 # barra per canviar de variant
-switch = '''<div class="vbar" role="navigation" aria-label="Variants"><strong>Prototips:</strong><a href="a.html" data-v="a">A · Clàssica</a><a href="b.html" data-v="b">B · Cartell</a><a href="c.html" data-v="c">C · Nit de joc</a><a href="./">Actual</a></div>'''
+switch = '''<div class="vbar" role="navigation" aria-label="Variants"><strong>Prototips:</strong><a href="a.html" data-v="a">A · Clàssica</a><a href="b.html" data-v="b">B · Cartell</a><a href="./">Actual</a></div>'''
 s = s.replace('<body>', '<body class="__V__">\n' + switch)
 # franja amb el títol (només es veu a la variant B) i "chips" ràpids
 s = s.replace('<div class="cover">${img}</div>', '<div class="cover">${img}<span class="band"><span class="bt">${esc(clean(g.name))}</span></span></div>')
@@ -93,30 +93,6 @@ variants = {
 .v-b .count{color:var(--muted)}
 @media (min-width:861px){.v-b #openf{display:inline-flex}}
 @media (max-width:560px){.v-b .grid{grid-template-columns:1fr 1fr;gap:12px}.v-b .bt{font-size:15px}.v-b .band{padding:10px 10px 3px}.v-b .body{padding:2px 10px 10px}.v-b .quick{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding-right:20px}.v-b .quick::-webkit-scrollbar{display:none}.v-b .qchip{flex:none}}
-''',
-  "c": '''
-/* C · Nit de joc: versió fosca */
-.v-c{--bg:#231312;--paper:#2F1B19;--line:#4A2C28;--brown:#F7EFE2;--brown2:#F7EFE2;--muted:#CDB6A6;--cream:#231312}
-.v-c body,.v-c{background:#231312;color:#F7EFE2}
-.v-c .top{background:#231312}
-.v-c .top img{filter:none}
-.v-c .hero{background:#1A0E0D;color:#F7EFE2}
-.v-c .torn path{fill:#1A0E0D}
-.v-c .tools{background:rgba(35,19,18,.94)}
-.v-c .search,.v-c .filters select,.v-c .chip,.v-c .view{background:#2F1B19;border-color:#5A3832;color:#F7EFE2}
-.v-c .search input{color:#F7EFE2}
-.v-c .chip[aria-pressed=true],.v-c .view button[aria-pressed=true]{background:#C05D3D;border-color:#C05D3D;color:#fff}
-.v-c .btn{border-color:#F7EFE2;color:#F7EFE2}
-.v-c .btn.fill{background:#C05D3D;border-color:#C05D3D;color:#fff}
-.v-c select.sort{border-color:#F7EFE2;color:#F7EFE2;background:#231312}
-.v-c .card{background:#2F1B19;border-color:#4A2C28}
-.v-c .pips i{background:#4A2C28}.v-c .pips i.on{background:#E07A50}
-.v-c .facts{color:#CDB6A6}
-.v-c dialog.game{background:#2F1B19;color:#F7EFE2}
-.v-c .stats div,.v-c .tag{background:#231312;color:#F7EFE2}
-.v-c .explist button{background:#231312;border-color:#4A2C28;color:#F7EFE2}
-.v-c footer{background:#1A0E0D}
-.v-c .clear{color:#F2B08E}
 ''',
 }
 for v, css in variants.items():
