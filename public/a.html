@@ -134,6 +134,8 @@ footer{background:var(--brown);color:#E5D3C4;padding:36px 20px;text-align:center
 .view button{width:40px;height:36px;border:0;background:transparent;display:flex;align-items:center;justify-content:center}
 .view button[aria-pressed=true]{background:var(--brown);color:var(--cream)}
 .quick{display:none}
+@media (min-width:861px){body.nofilters aside.filters{display:none!important}}
+#openf[aria-expanded=false]{background:transparent!important;color:var(--orange-d)!important}
 .band{display:none}
 .grid.as-list{grid-template-columns:1fr!important;gap:8px}
 .grid.as-list .card{flex-direction:row;align-items:center;border-radius:10px}
@@ -200,6 +202,7 @@ footer{background:var(--brown);color:#E5D3C4;padding:36px 20px;text-align:center
 </div>
 <div class="fapply"><button class="btn fill" id="applyf">Mostra els jocs</button></div>
 </aside>
+<div id="fshade" hidden></div>
 
 <section class="results" aria-live="polite">
 <div class="quick" id="quick" aria-label="Filtres ràpids">
@@ -367,7 +370,14 @@ $("#clear").addEventListener("click", () => {
 });
 const openF = () => { $("#filters").classList.add("open"); document.body.style.overflow = "hidden"; };
 const closeF = () => { $("#filters").classList.remove("open"); document.body.style.overflow = ""; };
-$("#openf").addEventListener("click", () => (matchMedia("(max-width:860px)").matches ? openF() : $("#filters").scrollIntoView({ behavior: "smooth" })));
+$("#openf").addEventListener("click", () => {
+  const mob = matchMedia("(max-width:860px)").matches;
+  if (mob || document.body.classList.contains("v-b")) return openF();
+  const hid = document.body.classList.toggle("nofilters");
+  $("#openf").setAttribute("aria-expanded", !hid);
+});
+document.addEventListener("click", (e) => { if (e.target.id === "fshade") closeF(); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && $("#filters").classList.contains("open")) closeF(); });
 $("#closef").addEventListener("click", closeF); $("#applyf").addEventListener("click", () => { closeF(); window.scrollTo({ top: $("#tools").offsetTop }); });
 new IntersectionObserver(([e]) => $("#tools").classList.toggle("stuck", e.intersectionRatio < 1), { threshold: [1], rootMargin: "-1px 0px 0px 0px" }).observe($("#tools"));
 

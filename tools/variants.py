@@ -10,6 +10,8 @@ s = s.replace('rating: (a, b) => (b.rating || 0) - (a.rating || 0),', 'rating: (
 s = s.replace('$("#sr").textContent = g.rating || "—";', '$("#sr").textContent = g.rating || "—";')
 # barra per canviar de variant
 switch = '''<div class="vbar" role="navigation" aria-label="Variants"><strong>Prototips:</strong><a href="a.html" data-v="a">A · Clàssica</a><a href="b.html" data-v="b">B · Cartell</a><a href="./">Actual</a></div>'''
+s = s.replace('$("#openf").addEventListener("click", () => (matchMedia("(max-width:860px)").matches ? openF() : $("#filters").scrollIntoView({ behavior: "smooth" })));', '$("#openf").addEventListener("click", () => {\n  const mob = matchMedia("(max-width:860px)").matches;\n  if (mob || document.body.classList.contains("v-b")) return openF();\n  const hid = document.body.classList.toggle("nofilters");\n  $("#openf").setAttribute("aria-expanded", !hid);\n});\ndocument.addEventListener("click", (e) => { if (e.target.id === "fshade") closeF(); });\ndocument.addEventListener("keydown", (e) => { if (e.key === "Escape" && $("#filters").classList.contains("open")) closeF(); });')
+s = s.replace('</aside>', '</aside>\n<div id="fshade" hidden></div>', 1)
 s = s.replace('<body>', '<body class="__V__">\n' + switch)
 # franja amb el títol (només es veu a la variant B) i "chips" ràpids
 s = s.replace('<div class="cover">${img}</div>', '<div class="cover">${img}<span class="band"><span class="bt">${esc(clean(g.name))}</span></span></div>')
@@ -48,6 +50,8 @@ common_css = '''
 .view button{width:40px;height:36px;border:0;background:transparent;display:flex;align-items:center;justify-content:center}
 .view button[aria-pressed=true]{background:var(--brown);color:var(--cream)}
 .quick{display:none}
+@media (min-width:861px){body.nofilters aside.filters{display:none!important}}
+#openf[aria-expanded=false]{background:transparent!important;color:var(--orange-d)!important}
 .band{display:none}
 .grid.as-list{grid-template-columns:1fr!important;gap:8px}
 .grid.as-list .card{flex-direction:row;align-items:center;border-radius:10px}
@@ -91,7 +95,13 @@ variants = {
 .v-b .facts{color:#E5D3C4}
 .v-b .pips i{background:#6E3B30}.v-b .pips i.on{background:#F2B08E}
 .v-b .count{color:var(--muted)}
-@media (min-width:861px){.v-b #openf{display:inline-flex}}
+@media (min-width:861px){.v-b #openf{display:inline-flex}
+.v-b aside.filters.open{position:fixed;top:0;right:0;bottom:0;left:auto;width:400px;max-height:none;z-index:60;border-radius:0;border:0;padding:0;flex-direction:column;box-shadow:-20px 0 40px rgba(40,15,10,.25)}
+.v-b aside.filters.open .fhead{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line)}
+.v-b aside.filters.open .fbody{flex:1;overflow:auto;padding:18px 22px}
+.v-b aside.filters.open .fapply{display:block;padding:14px 22px 22px;border-top:1px solid var(--line)}
+.v-b aside.filters.open .fapply .btn{width:100%}
+.v-b aside.filters.open ~ #fshade{display:block;position:fixed;inset:0;z-index:55;background:rgba(40,15,10,.4)}}
 @media (max-width:560px){.v-b .grid{grid-template-columns:1fr 1fr;gap:12px}.v-b .bt{font-size:15px}.v-b .band{padding:10px 10px 3px}.v-b .body{padding:2px 10px 10px}.v-b .quick{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding-right:20px}.v-b .quick::-webkit-scrollbar{display:none}.v-b .qchip{flex:none}}
 ''',
 }

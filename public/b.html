@@ -134,6 +134,8 @@ footer{background:var(--brown);color:#E5D3C4;padding:36px 20px;text-align:center
 .view button{width:40px;height:36px;border:0;background:transparent;display:flex;align-items:center;justify-content:center}
 .view button[aria-pressed=true]{background:var(--brown);color:var(--cream)}
 .quick{display:none}
+@media (min-width:861px){body.nofilters aside.filters{display:none!important}}
+#openf[aria-expanded=false]{background:transparent!important;color:var(--orange-d)!important}
 .band{display:none}
 .grid.as-list{grid-template-columns:1fr!important;gap:8px}
 .grid.as-list .card{flex-direction:row;align-items:center;border-radius:10px}
@@ -162,7 +164,13 @@ footer{background:var(--brown);color:#E5D3C4;padding:36px 20px;text-align:center
 .v-b .facts{color:#E5D3C4}
 .v-b .pips i{background:#6E3B30}.v-b .pips i.on{background:#F2B08E}
 .v-b .count{color:var(--muted)}
-@media (min-width:861px){.v-b #openf{display:inline-flex}}
+@media (min-width:861px){.v-b #openf{display:inline-flex}
+.v-b aside.filters.open{position:fixed;top:0;right:0;bottom:0;left:auto;width:400px;max-height:none;z-index:60;border-radius:0;border:0;padding:0;flex-direction:column;box-shadow:-20px 0 40px rgba(40,15,10,.25)}
+.v-b aside.filters.open .fhead{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line)}
+.v-b aside.filters.open .fbody{flex:1;overflow:auto;padding:18px 22px}
+.v-b aside.filters.open .fapply{display:block;padding:14px 22px 22px;border-top:1px solid var(--line)}
+.v-b aside.filters.open .fapply .btn{width:100%}
+.v-b aside.filters.open ~ #fshade{display:block;position:fixed;inset:0;z-index:55;background:rgba(40,15,10,.4)}}
 @media (max-width:560px){.v-b .grid{grid-template-columns:1fr 1fr;gap:12px}.v-b .bt{font-size:15px}.v-b .band{padding:10px 10px 3px}.v-b .body{padding:2px 10px 10px}.v-b .quick{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding-right:20px}.v-b .quick::-webkit-scrollbar{display:none}.v-b .qchip{flex:none}}
 </style>
 </head>
@@ -209,6 +217,7 @@ footer{background:var(--brown);color:#E5D3C4;padding:36px 20px;text-align:center
 </div>
 <div class="fapply"><button class="btn fill" id="applyf">Mostra els jocs</button></div>
 </aside>
+<div id="fshade" hidden></div>
 
 <section class="results" aria-live="polite">
 <div class="quick" id="quick" aria-label="Filtres ràpids">
@@ -376,7 +385,14 @@ $("#clear").addEventListener("click", () => {
 });
 const openF = () => { $("#filters").classList.add("open"); document.body.style.overflow = "hidden"; };
 const closeF = () => { $("#filters").classList.remove("open"); document.body.style.overflow = ""; };
-$("#openf").addEventListener("click", () => (matchMedia("(max-width:860px)").matches ? openF() : $("#filters").scrollIntoView({ behavior: "smooth" })));
+$("#openf").addEventListener("click", () => {
+  const mob = matchMedia("(max-width:860px)").matches;
+  if (mob || document.body.classList.contains("v-b")) return openF();
+  const hid = document.body.classList.toggle("nofilters");
+  $("#openf").setAttribute("aria-expanded", !hid);
+});
+document.addEventListener("click", (e) => { if (e.target.id === "fshade") closeF(); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && $("#filters").classList.contains("open")) closeF(); });
 $("#closef").addEventListener("click", closeF); $("#applyf").addEventListener("click", () => { closeF(); window.scrollTo({ top: $("#tools").offsetTop }); });
 new IntersectionObserver(([e]) => $("#tools").classList.toggle("stuck", e.intersectionRatio < 1), { threshold: [1], rootMargin: "-1px 0px 0px 0px" }).observe($("#tools"));
 
