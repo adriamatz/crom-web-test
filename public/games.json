@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-18T10:14:48.155Z",
+ "updatedAt": "2026-12-18T10:21:01.597Z",
  "games": [
   {
    "id": 348157,
    "expansion": false,
    "name": "16 Sheep",
+   "edition": null,
    "languages": [],
    "originalName": "16 Sheep",
    "expands": [],
@@ -17,7 +18,7 @@
    "rating": 5.9,
    "weight": null,
    "categories": [
-    "Children&#039;s Game",
+    "Children's Game",
     "Dice",
     "Educational",
     "Exploration"
@@ -35,6 +36,7 @@
    "id": 406321,
    "expansion": false,
    "name": "6 nimmt!: 30 Years Anniversary Edition",
+   "edition": null,
    "languages": [],
    "originalName": "6 nimmt!: 30 Years Anniversary Edition",
    "expands": [],
@@ -62,9 +64,60 @@
    "expansions": []
   },
   {
+   "id": 68448,
+   "expansion": false,
+   "name": "7 Wonders",
+   "edition": "Repos EN/DE/IT/NL/ES edition 2011",
+   "languages": [
+    "Dutch",
+    "English",
+    "German",
+    "Italian",
+    "Spanish"
+   ],
+   "originalName": "7 Wonders",
+   "expands": [],
+   "year": 2010,
+   "minPlayers": 2,
+   "maxPlayers": 7,
+   "minTime": 30,
+   "maxTime": 30,
+   "minAge": 10,
+   "rating": 7.7,
+   "weight": 2.3,
+   "categories": [
+    "Ancient",
+    "Card Game",
+    "City Building",
+    "Civilization",
+    "Economic"
+   ],
+   "mechanics": [
+    "Closed Drafting",
+    "End Game Bonuses",
+    "Hand Management",
+    "Melding and Splaying",
+    "Multi-Use Cards",
+    "Neighbor Scope",
+    "Once-Per-Game Abilities",
+    "Score-and-Reset Game",
+    "Set Collection",
+    "Simultaneous Action Selection",
+    "Tags",
+    "Tech Trees / Tech Tracks",
+    "Variable Player Powers",
+    "Variable Set-up"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__small/img/BUOso8b0M1aUOkU80FWlhE8uuxc=/fit-in/200x150/filters:strip_icc()/pic7149798.jpg",
+   "image": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__original/img/jt70jJDZ1y1FWJs4ZQf5FI8APVY=/0x0/filters:format(jpeg)/pic7149798.jpg",
+   "cover": "covers/68448.webp",
+   "expansions": []
+  },
+  {
    "id": 103343,
    "expansion": false,
    "name": "A Game of Thrones: The Board Game (Second Edition)",
+   "edition": null,
    "languages": [],
    "originalName": "A Game of Thrones: The Board Game (Second Edition)",
    "expands": [],
@@ -109,9 +162,50 @@
    "expansions": []
   },
   {
+   "id": 39953,
+   "expansion": false,
+   "name": "A Game of Thrones: The Card Game",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "A Game of Thrones: The Card Game",
+   "expands": [],
+   "year": 2008,
+   "minPlayers": 2,
+   "maxPlayers": 4,
+   "minTime": 60,
+   "maxTime": 120,
+   "minAge": 12,
+   "rating": 6.8,
+   "weight": 3.3,
+   "categories": [
+    "Card Game",
+    "Collectible Components",
+    "Fantasy",
+    "Fighting",
+    "Negotiation",
+    "Novel-based"
+   ],
+   "mechanics": [
+    "Hand Management",
+    "Open Drafting",
+    "Simultaneous Action Selection",
+    "Variable Player Powers"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/UYVMaIHPZRLqnUAhftKxRA__small/img/k2TIUD7Ss7R-5KxUXrBdlWzFi04=/fit-in/200x150/filters:strip_icc()/pic1195948.jpg",
+   "image": "https://cf.geekdo-images.com/UYVMaIHPZRLqnUAhftKxRA__original/img/E0Xftkk3QAg2udADece6aDzUqvg=/0x0/filters:format(jpeg)/pic1195948.jpg",
+   "cover": "covers/39953.webp",
+   "expansions": [
+    41811,
+    56954
+   ]
+  },
+  {
    "id": 41811,
    "expansion": true,
    "name": "A Game of Thrones: The Card Game – Kings of the Sea",
+   "edition": null,
    "languages": [],
    "originalName": "A Game of Thrones: The Card Game – Kings of the Sea",
    "expands": [
@@ -150,6 +244,7 @@
    "id": 56954,
    "expansion": true,
    "name": "A Game of Thrones: The Card Game – Princes of the Sun",
+   "edition": null,
    "languages": [],
    "originalName": "A Game of Thrones: The Card Game – Princes of the Sun",
    "expands": [
@@ -185,9 +280,61 @@
    "baseId": 39953
   },
   {
+   "id": 169255,
+   "expansion": false,
+   "name": "A Game of Thrones: The Card Game (Second Edition)",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "A Game of Thrones: The Card Game (Second Edition)",
+   "expands": [],
+   "year": 2015,
+   "minPlayers": 2,
+   "maxPlayers": 4,
+   "minTime": 60,
+   "maxTime": 120,
+   "minAge": 14,
+   "rating": 7.5,
+   "weight": 3.5,
+   "categories": [
+    "Bluffing",
+    "Card Game",
+    "Collectible Components",
+    "Fantasy",
+    "Fighting",
+    "Negotiation",
+    "Novel-based",
+    "Political"
+   ],
+   "mechanics": [
+    "Alliances",
+    "Deck Construction",
+    "Hand Management",
+    "Open Drafting",
+    "Race",
+    "Simultaneous Action Selection",
+    "Take That",
+    "Turn Order: Stat-Based",
+    "Variable Player Powers"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/2gP4Uti9RPquZVlweeapLw__small/img/fe1ELDopk_qSeiDruI0hs8nmzSQ=/fit-in/200x150/filters:strip_icc()/pic2783386.jpg",
+   "image": "https://cf.geekdo-images.com/2gP4Uti9RPquZVlweeapLw__original/img/BBz4zQ1fTrQtAs_lr39MF6ia-Og=/0x0/filters:format(jpeg)/pic2783386.jpg",
+   "cover": "covers/169255.webp",
+   "expansions": [
+    294384,
+    279766,
+    236435,
+    201277,
+    245349,
+    217960
+   ]
+  },
+  {
    "id": 294384,
    "expansion": true,
    "name": "A Game of Thrones: The Card Game (Second Edition) – Dragons of the East",
+   "edition": null,
    "languages": [],
    "originalName": "A Game of Thrones: The Card Game (Second Edition) – Dragons of the East",
    "expands": [
@@ -226,6 +373,7 @@
    "id": 279766,
    "expansion": true,
    "name": "A Game of Thrones: The Card Game (Second Edition) – Fury of the Storm",
+   "edition": null,
    "languages": [],
    "originalName": "A Game of Thrones: The Card Game (Second Edition) – Fury of the Storm",
    "expands": [
@@ -265,6 +413,7 @@
    "id": 236435,
    "expansion": true,
    "name": "A Game of Thrones: The Card Game (Second Edition) – House of Thorns",
+   "edition": null,
    "languages": [],
    "originalName": "A Game of Thrones: The Card Game (Second Edition) – House of Thorns",
    "expands": [
@@ -303,6 +452,7 @@
    "id": 201277,
    "expansion": true,
    "name": "A Game of Thrones: The Card Game (Second Edition) – Lions of Casterly Rock",
+   "edition": null,
    "languages": [],
    "originalName": "A Game of Thrones: The Card Game (Second Edition) – Lions of Casterly Rock",
    "expands": [
@@ -341,6 +491,7 @@
    "id": 245349,
    "expansion": true,
    "name": "A Game of Thrones: The Card Game (Second Edition) – Sands of Dorne",
+   "edition": null,
    "languages": [],
    "originalName": "A Game of Thrones: The Card Game (Second Edition) – Sands of Dorne",
    "expands": [
@@ -379,6 +530,7 @@
    "id": 217960,
    "expansion": true,
    "name": "A Game of Thrones: The Card Game (Second Edition) – Watchers on the Wall",
+   "edition": null,
    "languages": [],
    "originalName": "A Game of Thrones: The Card Game (Second Edition) – Watchers on the Wall",
    "expands": [
@@ -417,6 +569,7 @@
    "id": 200680,
    "expansion": false,
    "name": "Agricola (Revised Edition)",
+   "edition": null,
    "languages": [],
    "originalName": "Agricola (Revised Edition)",
    "expands": [],
@@ -455,6 +608,7 @@
    "id": 140934,
    "expansion": false,
    "name": "Arboretum",
+   "edition": null,
    "languages": [],
    "originalName": "Arboretum",
    "expands": [],
@@ -489,6 +643,7 @@
    "id": 342942,
    "expansion": false,
    "name": "Ark Nova",
+   "edition": null,
    "languages": [],
    "originalName": "Ark Nova",
    "expands": [],
@@ -534,6 +689,7 @@
    "id": 395375,
    "expansion": false,
    "name": "Art Society",
+   "edition": null,
    "languages": [],
    "originalName": "Art Society",
    "expands": [],
@@ -568,6 +724,7 @@
    "id": 230802,
    "expansion": false,
    "name": "Azul",
+   "edition": null,
    "languages": [],
    "originalName": "Azul",
    "expands": [],
@@ -602,6 +759,7 @@
    "id": 191925,
    "expansion": false,
    "name": "Bandido",
+   "edition": null,
    "languages": [],
    "originalName": "Bandido",
    "expands": [],
@@ -632,6 +790,7 @@
    "id": 30933,
    "expansion": false,
    "name": "BANG! The Bullet!",
+   "edition": null,
    "languages": [],
    "originalName": "BANG! The Bullet!",
    "expands": [],
@@ -668,6 +827,7 @@
    "id": 67492,
    "expansion": false,
    "name": "Battles of Westeros",
+   "edition": null,
    "languages": [],
    "originalName": "Battles of Westeros",
    "expands": [],
@@ -707,6 +867,7 @@
    "id": 123847,
    "expansion": true,
    "name": "Battles of Westeros: House Baratheon Army Expansion",
+   "edition": null,
    "languages": [],
    "originalName": "Battles of Westeros: House Baratheon Army Expansion",
    "expands": [
@@ -744,6 +905,7 @@
    "id": 323612,
    "expansion": false,
    "name": "Bitoku",
+   "edition": null,
    "languages": [],
    "originalName": "Bitoku",
    "expands": [],
@@ -780,6 +942,7 @@
    "id": 242548,
    "expansion": false,
    "name": "Bitte nicht füttern!",
+   "edition": null,
    "languages": [],
    "originalName": "Bitte nicht füttern!",
    "expands": [],
@@ -792,7 +955,7 @@
    "rating": 6.5,
    "weight": 1.8,
    "categories": [
-    "Children&#039;s Game",
+    "Children's Game",
     "Memory"
    ],
    "mechanics": [
@@ -806,9 +969,44 @@
    "expansions": []
   },
   {
+   "id": 18803,
+   "expansion": false,
+   "name": "Black Stories",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Black Stories",
+   "expands": [],
+   "year": 2004,
+   "minPlayers": 2,
+   "maxPlayers": 99,
+   "minTime": 20,
+   "maxTime": 20,
+   "minAge": 12,
+   "rating": 6,
+   "weight": 1.3,
+   "categories": [
+    "Card Game",
+    "Deduction",
+    "Horror",
+    "Humor",
+    "Murder / Mystery",
+    "Party Game"
+   ],
+   "mechanics": [
+    "Storytelling"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/NPnm8Pz2-uvMsbeptOX0fw__small/img/DusuyQ7kHboKxDKt70GOvbsEck8=/fit-in/200x150/filters:strip_icc()/pic208686.jpg",
+   "image": "https://cf.geekdo-images.com/NPnm8Pz2-uvMsbeptOX0fw__original/img/-vwJXnQVLSOY9rM8UtpzZhhABTk=/0x0/filters:format(jpeg)/pic208686.jpg",
+   "cover": "covers/18803.webp",
+   "expansions": []
+  },
+  {
    "id": 356768,
    "expansion": false,
    "name": "Bloc by Bloc: Uprising",
+   "edition": null,
    "languages": [],
    "originalName": "Bloc by Bloc: Uprising",
    "expands": [],
@@ -844,9 +1042,48 @@
    "expansions": []
   },
   {
+   "id": 275035,
+   "expansion": true,
+   "name": "Blood Bowl (2016 edition): Greenfield Grasshuggers – Halfling Blood Bowl Team",
+   "edition": "First edition",
+   "languages": [
+    "(neutral)"
+   ],
+   "originalName": "Blood Bowl (2016 edition): Greenfield Grasshuggers – Halfling Blood Bowl Team",
+   "expands": [
+    212445,
+    318472
+   ],
+   "year": 2019,
+   "minPlayers": 2,
+   "maxPlayers": 2,
+   "minTime": 45,
+   "maxTime": 120,
+   "minAge": 12,
+   "rating": 7.8,
+   "weight": null,
+   "categories": [
+    "Expansion for Base-game",
+    "Fantasy",
+    "Fighting",
+    "Miniatures",
+    "Sports"
+   ],
+   "mechanics": [
+    "Dice Rolling",
+    "Grid Movement",
+    "Variable Player Powers"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/tqJnubL4EivC3Au6zfYmnw__small/img/U7K61B4AwnOtyb3s_qvoopxx-QE=/fit-in/200x150/filters:strip_icc()/pic4760987.png",
+   "image": "https://cf.geekdo-images.com/tqJnubL4EivC3Au6zfYmnw__original/img/R0tpwK-W927jz9RiT-2iC5eodCo=/0x0/filters:format(png)/pic4760987.png",
+   "cover": "covers/275035.webp",
+   "expansions": []
+  },
+  {
    "id": 253957,
    "expansion": true,
    "name": "Blood Bowl (2016 Edition): Minotaur",
+   "edition": null,
    "languages": [],
    "originalName": "Blood Bowl (2016 Edition): Minotaur",
    "expands": [
@@ -882,6 +1119,7 @@
    "id": 222966,
    "expansion": true,
    "name": "Blood Bowl (2016 edition): Ogre",
+   "edition": null,
    "languages": [],
    "originalName": "Blood Bowl (2016 edition): Ogre",
    "expands": [
@@ -917,6 +1155,7 @@
    "id": 252900,
    "expansion": true,
    "name": "Blood Bowl (2016 edition): The Doom Lords – Chaos Chosen Blood Bowl Team",
+   "edition": null,
    "languages": [],
    "originalName": "Blood Bowl (2016 edition): The Doom Lords – Chaos Chosen Blood Bowl Team",
    "expands": [
@@ -952,6 +1191,7 @@
    "id": 241383,
    "expansion": true,
    "name": "Blood Bowl (2016 edition): The Elfheim Eagles – Elven Union Blood Bowl Team",
+   "edition": null,
    "languages": [],
    "originalName": "Blood Bowl (2016 edition): The Elfheim Eagles – Elven Union Blood Bowl Team",
    "expands": [
@@ -987,6 +1227,7 @@
    "id": 224887,
    "expansion": true,
    "name": "Blood Bowl (2016 Edition): The Gouged Eye – Orc Blood Bowl Team",
+   "edition": null,
    "languages": [],
    "originalName": "Blood Bowl (2016 Edition): The Gouged Eye – Orc Blood Bowl Team",
    "expands": [
@@ -1022,6 +1263,7 @@
    "id": 221806,
    "expansion": true,
    "name": "Blood Bowl (2016 edition): The Reikland Reavers – Human Blood Bowl Team",
+   "edition": null,
    "languages": [],
    "originalName": "Blood Bowl (2016 edition): The Reikland Reavers – Human Blood Bowl Team",
    "expands": [
@@ -1056,6 +1298,7 @@
    "id": 131835,
    "expansion": false,
    "name": "Boss Monster: The Dungeon Building Card Game",
+   "edition": null,
    "languages": [],
    "originalName": "Boss Monster: The Dungeon Building Card Game",
    "expands": [],
@@ -1087,6 +1330,7 @@
    "id": 413260,
    "expansion": false,
    "name": "Botanicus",
+   "edition": null,
    "languages": [],
    "originalName": "Botanicus",
    "expands": [],
@@ -1123,6 +1367,7 @@
    "id": 1866,
    "expansion": false,
    "name": "Brainstorm",
+   "edition": null,
    "languages": [],
    "originalName": "Brainstorm",
    "expands": [],
@@ -1149,6 +1394,7 @@
    "id": 203265,
    "expansion": false,
    "name": "Braintopia Kids",
+   "edition": null,
    "languages": [],
    "originalName": "Braintopia Kids",
    "expands": [],
@@ -1178,6 +1424,7 @@
    "id": 391318,
    "expansion": false,
    "name": "Brigada Pulga",
+   "edition": null,
    "languages": [],
    "originalName": "Brigada Pulga",
    "expands": [],
@@ -1208,6 +1455,7 @@
    "id": 286537,
    "expansion": false,
    "name": "Burgle Bros 2: The Casino Capers",
+   "edition": null,
    "languages": [],
    "originalName": "Burgle Bros 2: The Casino Capers",
    "expands": [],
@@ -1243,6 +1491,7 @@
    "id": 27471,
    "expansion": false,
    "name": "Cálico Electrónico: El juego de cartas",
+   "edition": null,
    "languages": [],
    "originalName": "Cálico Electrónico: El juego de cartas",
    "expands": [],
@@ -1276,9 +1525,10 @@
   {
    "id": 41,
    "expansion": false,
-   "name": "Can&#039;t Stop",
+   "name": "Can't Stop",
+   "edition": null,
    "languages": [],
-   "originalName": "Can&#039;t Stop",
+   "originalName": "Can't Stop",
    "expands": [],
    "year": 1980,
    "minPlayers": 2,
@@ -1308,6 +1558,7 @@
    "id": 377028,
    "expansion": false,
    "name": "Cangaceiros",
+   "edition": null,
    "languages": [],
    "originalName": "Cangaceiros",
    "expands": [],
@@ -1342,6 +1593,7 @@
    "id": 822,
    "expansion": false,
    "name": "Carcassonne",
+   "edition": null,
    "languages": [],
    "originalName": "Carcassonne",
    "expands": [],
@@ -1375,6 +1627,7 @@
    "id": 147303,
    "expansion": false,
    "name": "Carcassonne: South Seas",
+   "edition": null,
    "languages": [],
    "originalName": "Carcassonne: South Seas",
    "expands": [],
@@ -1404,6 +1657,7 @@
    "id": 5072,
    "expansion": false,
    "name": "Carrom",
+   "edition": null,
    "languages": [],
    "originalName": "Carrom",
    "expands": [],
@@ -1431,6 +1685,7 @@
    "id": 312899,
    "expansion": false,
    "name": "Carteros",
+   "edition": null,
    "languages": [],
    "originalName": "Carteros",
    "expands": [],
@@ -1460,6 +1715,7 @@
    "id": 295947,
    "expansion": false,
    "name": "Cascadia",
+   "edition": null,
    "languages": [],
    "originalName": "Cascadia",
    "expands": [],
@@ -1495,6 +1751,7 @@
    "id": 225653,
    "expansion": false,
    "name": "Castellers!",
+   "edition": null,
    "languages": [],
    "originalName": "Castellers!",
    "expands": [],
@@ -1521,6 +1778,7 @@
    "id": 416851,
    "expansion": false,
    "name": "Castle Combo",
+   "edition": null,
    "languages": [],
    "originalName": "Castle Combo",
    "expands": [],
@@ -1551,7 +1809,8 @@
   {
    "id": 13,
    "expansion": false,
-   "name": "Catalan edition",
+   "name": "Catan",
+   "edition": "Catalan edition",
    "languages": [
     "Catalan"
    ],
@@ -1594,80 +1853,10 @@
    ]
   },
   {
-   "id": 178900,
-   "expansion": false,
-   "name": "Catalan edition",
-   "languages": [
-    "Catalan"
-   ],
-   "originalName": "Codenames",
-   "expands": [],
-   "year": 2015,
-   "minPlayers": 2,
-   "maxPlayers": 8,
-   "minTime": 15,
-   "maxTime": 15,
-   "minAge": 10,
-   "rating": 7.5,
-   "weight": 1.3,
-   "categories": [
-    "Card Game",
-    "Deduction",
-    "Party Game",
-    "Spies / Secret Agents",
-    "Word Game"
-   ],
-   "mechanics": [
-    "Communication Limits",
-    "Deduction",
-    "Memory",
-    "Race",
-    "Team-Based Game"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/nC6ifPCDnAItwoKSKXVrnw__small/img/1iZav_8ZqurrDbvkZA9GcFhB5x0=/fit-in/200x150/filters:strip_icc()/pic8907965.jpg",
-   "image": "https://cf.geekdo-images.com/nC6ifPCDnAItwoKSKXVrnw__original/img/Id-jjIer_61ZbvI2_RVRCeBZFY4=/0x0/filters:format(jpeg)/pic8907965.jpg",
-   "cover": "covers/178900.webp",
-   "expansions": []
-  },
-  {
-   "id": 151446,
-   "expansion": false,
-   "name": "Catalan seventh edition",
-   "languages": [
-    "Catalan"
-   ],
-   "originalName": "La Fallera Calavera",
-   "expands": [],
-   "year": 2014,
-   "minPlayers": 2,
-   "maxPlayers": 5,
-   "minTime": 30,
-   "maxTime": 30,
-   "minAge": 10,
-   "rating": 7.1,
-   "weight": 1.8,
-   "categories": [
-    "Card Game",
-    "Fantasy",
-    "Humor",
-    "Zombies"
-   ],
-   "mechanics": [
-    "Betting and Bluffing",
-    "Card Play Conflict Resolution",
-    "Hand Management",
-    "Set Collection",
-    "Take That"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/4qRxwBbB3jPEWgu1KyTi5g__small/img/vDcJs0Q8PArtso066Dsb0TDSR6c=/fit-in/200x150/filters:strip_icc()/pic7392607.jpg",
-   "image": "https://cf.geekdo-images.com/4qRxwBbB3jPEWgu1KyTi5g__original/img/Hy1FhnfAzQ3f8Z_qlH_7BT9Xd5I=/0x0/filters:format(jpeg)/pic7392607.jpg",
-   "cover": "covers/151446.webp",
-   "expansions": []
-  },
-  {
    "id": 184842,
    "expansion": false,
    "name": "Catan Junior",
+   "edition": null,
    "languages": [],
    "originalName": "Catan Junior",
    "expands": [],
@@ -1680,7 +1869,7 @@
    "rating": 6.5,
    "weight": 1.3,
    "categories": [
-    "Children&#039;s Game",
+    "Children's Game",
     "Economic",
     "Pirates"
    ],
@@ -1697,6 +1886,7 @@
    "id": 2807,
    "expansion": true,
    "name": "Catan: 5-6 Player Expansion",
+   "edition": null,
    "languages": [],
    "originalName": "Catan: 5-6 Player Expansion",
    "expands": [
@@ -1731,6 +1921,7 @@
    "id": 310789,
    "expansion": false,
    "name": "Catapult Feud",
+   "edition": null,
    "languages": [],
    "originalName": "Catapult Feud",
    "expands": [],
@@ -1744,7 +1935,7 @@
    "weight": 1.1,
    "categories": [
     "Action / Dexterity",
-    "Children&#039;s Game",
+    "Children's Game",
     "Medieval"
    ],
    "mechanics": [
@@ -1762,6 +1953,7 @@
    "id": 330301,
    "expansion": true,
    "name": "Catapult Feud: Siege! Expansion",
+   "edition": null,
    "languages": [],
    "originalName": "Catapult Feud: Siege! Expansion",
    "expands": [
@@ -1794,6 +1986,7 @@
    "id": 220520,
    "expansion": false,
    "name": "Caverna: Cave vs Cave",
+   "edition": null,
    "languages": [],
    "originalName": "Caverna: Cave vs Cave",
    "expands": [],
@@ -1823,6 +2016,7 @@
    "id": 175117,
    "expansion": false,
    "name": "Celestia",
+   "edition": null,
    "languages": [],
    "originalName": "Celestia",
    "expands": [],
@@ -1853,9 +2047,47 @@
    "expansions": []
   },
   {
+   "id": 197376,
+   "expansion": false,
+   "name": "Charterstone",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Charterstone",
+   "expands": [],
+   "year": 2017,
+   "minPlayers": 1,
+   "maxPlayers": 6,
+   "minTime": 45,
+   "maxTime": 75,
+   "minAge": 14,
+   "rating": 7.2,
+   "weight": 2.9,
+   "categories": [
+    "City Building",
+    "Economic",
+    "Medieval"
+   ],
+   "mechanics": [
+    "Catch the Leader",
+    "Hand Management",
+    "Legacy Game",
+    "Open Drafting",
+    "Scenario / Mission / Campaign Game",
+    "Solo / Solitaire Game",
+    "Worker Placement"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/ToG_L1KA83024V5qHwfLbQ__small/img/ISH9j-upCHKlXTz9XgV5n71GqRo=/fit-in/200x150/filters:strip_icc()/pic9706762.png",
+   "image": "https://cf.geekdo-images.com/ToG_L1KA83024V5qHwfLbQ__original/img/h_c-3Fx9tUuuz9FSPZFW8AK22VI=/0x0/filters:format(png)/pic9706762.png",
+   "cover": "covers/197376.webp",
+   "expansions": []
+  },
+  {
    "id": 105593,
    "expansion": false,
    "name": "Cheating Moth",
+   "edition": null,
    "languages": [],
    "originalName": "Cheating Moth",
    "expands": [],
@@ -1883,6 +2115,7 @@
    "id": 3570,
    "expansion": false,
    "name": "Chicken Cha Cha Cha",
+   "edition": null,
    "languages": [],
    "originalName": "Chicken Cha Cha Cha",
    "expands": [],
@@ -1896,7 +2129,7 @@
    "weight": 1.1,
    "categories": [
     "Animals",
-    "Children&#039;s Game",
+    "Children's Game",
     "Memory"
    ],
    "mechanics": [
@@ -1908,9 +2141,51 @@
    "expansions": []
   },
   {
+   "id": 478,
+   "expansion": false,
+   "name": "Citadels",
+   "edition": "Edge Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Citadels",
+   "expands": [],
+   "year": 2000,
+   "minPlayers": 2,
+   "maxPlayers": 8,
+   "minTime": 20,
+   "maxTime": 60,
+   "minAge": 10,
+   "rating": 7.1,
+   "weight": 2,
+   "categories": [
+    "Bluffing",
+    "Card Game",
+    "City Building",
+    "Deduction",
+    "Fantasy",
+    "Medieval"
+   ],
+   "mechanics": [
+    "Action Drafting",
+    "Closed Drafting",
+    "Income",
+    "Lose a Turn",
+    "Set Collection",
+    "Take That",
+    "Turn Order: Role Order",
+    "Variable Player Powers"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/42iW4E-vOumFXRQAiSf-GA__small/img/lxwVwqIO1RkDyyykSDFnpmwbgyI=/fit-in/200x150/filters:strip_icc()/pic3239104.jpg",
+   "image": "https://cf.geekdo-images.com/42iW4E-vOumFXRQAiSf-GA__original/img/ochY5pK4sq4vtzkka0OPRwsGLOE=/0x0/filters:format(jpeg)/pic3239104.jpg",
+   "cover": "covers/478.webp",
+   "expansions": []
+  },
+  {
    "id": 365717,
    "expansion": false,
    "name": "Clank!: Catacombs",
+   "edition": null,
    "languages": [],
    "originalName": "Clank!: Catacombs",
    "expands": [],
@@ -1949,9 +2224,47 @@
    "expansions": []
   },
   {
+   "id": 178900,
+   "expansion": false,
+   "name": "Codenames",
+   "edition": "Catalan edition",
+   "languages": [
+    "Catalan"
+   ],
+   "originalName": "Codenames",
+   "expands": [],
+   "year": 2015,
+   "minPlayers": 2,
+   "maxPlayers": 8,
+   "minTime": 15,
+   "maxTime": 15,
+   "minAge": 10,
+   "rating": 7.5,
+   "weight": 1.3,
+   "categories": [
+    "Card Game",
+    "Deduction",
+    "Party Game",
+    "Spies / Secret Agents",
+    "Word Game"
+   ],
+   "mechanics": [
+    "Communication Limits",
+    "Deduction",
+    "Memory",
+    "Race",
+    "Team-Based Game"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/nC6ifPCDnAItwoKSKXVrnw__small/img/1iZav_8ZqurrDbvkZA9GcFhB5x0=/fit-in/200x150/filters:strip_icc()/pic8907965.jpg",
+   "image": "https://cf.geekdo-images.com/nC6ifPCDnAItwoKSKXVrnw__original/img/Id-jjIer_61ZbvI2_RVRCeBZFY4=/0x0/filters:format(jpeg)/pic8907965.jpg",
+   "cover": "covers/178900.webp",
+   "expansions": []
+  },
+  {
    "id": 268252,
    "expansion": false,
    "name": "Colorful",
+   "edition": null,
    "languages": [],
    "originalName": "Colorful",
    "expands": [],
@@ -1978,9 +2291,43 @@
    "expansions": []
   },
   {
+   "id": 147151,
+   "expansion": false,
+   "name": "Concept",
+   "edition": "Spanish second edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Concept",
+   "expands": [],
+   "year": 2013,
+   "minPlayers": 4,
+   "maxPlayers": 12,
+   "minTime": 40,
+   "maxTime": 40,
+   "minAge": 10,
+   "rating": 6.7,
+   "weight": 1.4,
+   "categories": [
+    "Deduction",
+    "Party Game",
+    "Word Game"
+   ],
+   "mechanics": [
+    "Communication Limits",
+    "Race",
+    "Team-Based Game"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/hHFs0_KRoW_FJ0cMIVgZcw__small/img/1MmGQvJVNw8TA7eWAJ8oIK-ZENc=/fit-in/200x150/filters:strip_icc()/pic4991925.jpg",
+   "image": "https://cf.geekdo-images.com/hHFs0_KRoW_FJ0cMIVgZcw__original/img/vbR7Wrdlq4fPcwUE1Ck9CowlJHY=/0x0/filters:format(jpeg)/pic4991925.jpg",
+   "cover": "covers/147151.webp",
+   "expansions": []
+  },
+  {
    "id": 247314,
    "expansion": false,
    "name": "Concept Kids: Animals",
+   "edition": null,
    "languages": [],
    "originalName": "Concept Kids: Animals",
    "expands": [],
@@ -1995,7 +2342,7 @@
    "categories": [
     "Animals",
     "Card Game",
-    "Children&#039;s Game",
+    "Children's Game",
     "Deduction"
    ],
    "mechanics": [
@@ -2011,6 +2358,7 @@
    "id": 343899,
    "expansion": false,
    "name": "Coral",
+   "edition": null,
    "languages": [],
    "originalName": "Coral",
    "expands": [],
@@ -2043,9 +2391,48 @@
    "expansions": []
   },
   {
+   "id": 131357,
+   "expansion": false,
+   "name": "Coup",
+   "edition": "Zacatrus Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Coup",
+   "expands": [],
+   "year": 2012,
+   "minPlayers": 2,
+   "maxPlayers": 6,
+   "minTime": 15,
+   "maxTime": 15,
+   "minAge": 13,
+   "rating": 7,
+   "weight": 1.4,
+   "categories": [
+    "Bluffing",
+    "Card Game",
+    "Deduction",
+    "Party Game",
+    "Political"
+   ],
+   "mechanics": [
+    "Betting and Bluffing",
+    "Hidden Roles",
+    "Memory",
+    "Player Elimination",
+    "Take That",
+    "Variable Player Powers"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__small/img/vuR_0PCX1w2EkjO_LbchOHZPOwU=/fit-in/200x150/filters:strip_icc()/pic2016054.jpg",
+   "image": "https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__original/img/ayAAWBK1rAEumARNmROsOtvqW-4=/0x0/filters:format(jpeg)/pic2016054.jpg",
+   "cover": "covers/131357.webp",
+   "expansions": []
+  },
+  {
    "id": 359348,
    "expansion": false,
    "name": "Crack It",
+   "edition": null,
    "languages": [],
    "originalName": "Crack It",
    "expands": [],
@@ -2076,6 +2463,7 @@
    "id": 2242,
    "expansion": false,
    "name": "Creatures & Cultists",
+   "edition": null,
    "languages": [],
    "originalName": "Creatures & Cultists",
    "expands": [],
@@ -2107,6 +2495,7 @@
    "id": 521,
    "expansion": false,
    "name": "Crokinole",
+   "edition": null,
    "languages": [],
    "originalName": "Crokinole",
    "expands": [],
@@ -2134,6 +2523,7 @@
    "id": 245476,
    "expansion": false,
    "name": "CuBirds",
+   "edition": null,
    "languages": [],
    "originalName": "CuBirds",
    "expands": [],
@@ -2162,6 +2552,7 @@
    "id": 426043,
    "expansion": false,
    "name": "DANGER: The High Voltage Game",
+   "edition": null,
    "languages": [],
    "originalName": "DANGER: The High Voltage Game",
    "expands": [],
@@ -2191,6 +2582,7 @@
    "id": 184797,
    "expansion": false,
    "name": "Dark Frontier",
+   "edition": null,
    "languages": [],
    "originalName": "Dark Frontier",
    "expands": [],
@@ -2221,6 +2613,7 @@
    "id": 96713,
    "expansion": false,
    "name": "Deadwood",
+   "edition": null,
    "languages": [],
    "originalName": "Deadwood",
    "expands": [],
@@ -2251,6 +2644,7 @@
    "id": 429853,
    "expansion": false,
    "name": "Deep Dreams",
+   "edition": null,
    "languages": [],
    "originalName": "Deep Dreams",
    "expands": [],
@@ -2278,6 +2672,7 @@
    "id": 422254,
    "expansion": false,
    "name": "Deep River",
+   "edition": null,
    "languages": [],
    "originalName": "Deep River",
    "expands": [],
@@ -2303,6 +2698,7 @@
    "id": 104162,
    "expansion": false,
    "name": "Descent: Journeys in the Dark (Second Edition)",
+   "edition": null,
    "languages": [],
    "originalName": "Descent: Journeys in the Dark (Second Edition)",
    "expands": [],
@@ -2352,6 +2748,7 @@
    "id": 129423,
    "expansion": true,
    "name": "Descent: Journeys in the Dark (Second Edition) – Lair of the Wyrm",
+   "edition": null,
    "languages": [],
    "originalName": "Descent: Journeys in the Dark (Second Edition) – Lair of the Wyrm",
    "expands": [
@@ -2395,6 +2792,7 @@
    "id": 181613,
    "expansion": true,
    "name": "Descent: Journeys in the Dark (Second Edition) – Mists of Bilehall",
+   "edition": null,
    "languages": [],
    "originalName": "Descent: Journeys in the Dark (Second Edition) – Mists of Bilehall",
    "expands": [
@@ -2436,6 +2834,7 @@
    "id": 149915,
    "expansion": true,
    "name": "Descent: Journeys in the Dark (Second Edition) – Shadow of Nerekhall",
+   "edition": null,
    "languages": [],
    "originalName": "Descent: Journeys in the Dark (Second Edition) – Shadow of Nerekhall",
    "expands": [
@@ -2474,6 +2873,7 @@
    "id": 15512,
    "expansion": false,
    "name": "Diamant",
+   "edition": null,
    "languages": [],
    "originalName": "Diamant",
    "expands": [],
@@ -2504,6 +2904,7 @@
    "id": 299933,
    "expansion": false,
    "name": "Dice Flick",
+   "edition": null,
    "languages": [],
    "originalName": "Dice Flick",
    "expands": [],
@@ -2532,6 +2933,7 @@
    "id": 295574,
    "expansion": false,
    "name": "Dice Masters",
+   "edition": null,
    "languages": [],
    "originalName": "Dice Masters",
    "expands": [],
@@ -2563,6 +2965,7 @@
    "id": 402206,
    "expansion": false,
    "name": "Dioses!",
+   "edition": null,
    "languages": [],
    "originalName": "Dioses!",
    "expands": [],
@@ -2590,6 +2993,7 @@
    "id": 295490,
    "expansion": false,
    "name": "Dodo",
+   "edition": null,
    "languages": [],
    "originalName": "Dodo",
    "expands": [],
@@ -2618,6 +3022,7 @@
    "id": 36218,
    "expansion": false,
    "name": "Dominion",
+   "edition": null,
    "languages": [],
    "originalName": "Dominion",
    "expands": [],
@@ -2650,6 +3055,7 @@
    "id": 370591,
    "expansion": false,
    "name": "Dorfromantik: The Board Game",
+   "edition": null,
    "languages": [],
    "originalName": "Dorfromantik: The Board Game",
    "expands": [],
@@ -2683,9 +3089,42 @@
    "expansions": []
   },
   {
+   "id": 3337,
+   "expansion": false,
+   "name": "Double Down",
+   "edition": "Spanish/Portuguese/English edition",
+   "languages": [
+    "English",
+    "Portuguese",
+    "Spanish"
+   ],
+   "originalName": "Double Down",
+   "expands": [],
+   "year": 1993,
+   "minPlayers": 2,
+   "maxPlayers": 8,
+   "minTime": 30,
+   "maxTime": 30,
+   "minAge": 8,
+   "rating": 5.6,
+   "weight": 1.1,
+   "categories": [
+    "Card Game"
+   ],
+   "mechanics": [
+    "Player Elimination",
+    "Take That"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/3BBUXNm-ft9dPlK2JNdrcQ__small/img/Yg38VPcTmdcb3IEK0w7vsPS_Xnk=/fit-in/200x150/filters:strip_icc()/pic3989549.png",
+   "image": "https://cf.geekdo-images.com/3BBUXNm-ft9dPlK2JNdrcQ__original/img/k0PwJJ1vUbF6-oaTL5EjjWeubvQ=/0x0/filters:format(png)/pic3989549.png",
+   "cover": "covers/3337.webp",
+   "expansions": []
+  },
+  {
    "id": 264055,
    "expansion": false,
    "name": "Draftosaurus",
+   "edition": null,
    "languages": [],
    "originalName": "Draftosaurus",
    "expands": [],
@@ -2719,6 +3158,7 @@
    "id": 108722,
    "expansion": false,
    "name": "Dreadfleet",
+   "edition": null,
    "languages": [],
    "originalName": "Dreadfleet",
    "expands": [],
@@ -2753,9 +3193,58 @@
    "expansions": []
   },
   {
+   "id": 316554,
+   "expansion": false,
+   "name": "Dune: Imperium",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Dune: Imperium",
+   "expands": [],
+   "year": 2020,
+   "minPlayers": 1,
+   "maxPlayers": 4,
+   "minTime": 60,
+   "maxTime": 120,
+   "minAge": 14,
+   "rating": 8.4,
+   "weight": 3.1,
+   "categories": [
+    "Movies / TV / Radio theme",
+    "Novel-based",
+    "Political",
+    "Science Fiction"
+   ],
+   "mechanics": [
+    "Card Play Conflict Resolution",
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Force Commitment",
+    "Increase Value of Unchosen Resources",
+    "Multi-Use Cards",
+    "Open Drafting",
+    "Ownership",
+    "Race",
+    "Solo / Solitaire Game",
+    "Tags",
+    "Take That",
+    "Turn Order: Progressive",
+    "Variable Player Powers",
+    "Worker Placement"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/PhjygpWSo-0labGrPBMyyg__small/img/JGgY-nBmkyB8WRp8vcoBLlNMQ5U=/fit-in/200x150/filters:strip_icc()/pic5666597.jpg",
+   "image": "https://cf.geekdo-images.com/PhjygpWSo-0labGrPBMyyg__original/img/mZzaBAEEJpMlHWWmC0R6Su0OibQ=/0x0/filters:format(jpeg)/pic5666597.jpg",
+   "cover": "covers/316554.webp",
+   "expansions": [
+    342031
+   ]
+  },
+  {
    "id": 342031,
    "expansion": true,
    "name": "Dune: Imperium – Rise of Ix",
+   "edition": null,
    "languages": [],
    "originalName": "Dune: Imperium – Rise of Ix",
    "expands": [
@@ -2796,6 +3285,7 @@
    "id": 97207,
    "expansion": false,
    "name": "Dungeon Petz",
+   "edition": null,
    "languages": [],
    "originalName": "Dungeon Petz",
    "expands": [],
@@ -2833,6 +3323,7 @@
    "id": 8207,
    "expansion": false,
    "name": "Dungeoneer: Vault of the Fiends",
+   "edition": null,
    "languages": [],
    "originalName": "Dungeoneer: Vault of the Fiends",
    "expands": [],
@@ -2868,6 +3359,7 @@
    "id": 315196,
    "expansion": false,
    "name": "Dungeons & Dragons: Adventure Begins",
+   "edition": null,
    "languages": [],
    "originalName": "Dungeons & Dragons: Adventure Begins",
    "expands": [],
@@ -2881,7 +3373,7 @@
    "weight": 1.4,
    "categories": [
     "Adventure",
-    "Children&#039;s Game",
+    "Children's Game",
     "Exploration",
     "Fantasy",
     "Fighting",
@@ -2905,49 +3397,10 @@
    "expansions": []
   },
   {
-   "id": 478,
-   "expansion": false,
-   "name": "Edge Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Citadels",
-   "expands": [],
-   "year": 2000,
-   "minPlayers": 2,
-   "maxPlayers": 8,
-   "minTime": 20,
-   "maxTime": 60,
-   "minAge": 10,
-   "rating": 7.1,
-   "weight": 2,
-   "categories": [
-    "Bluffing",
-    "Card Game",
-    "City Building",
-    "Deduction",
-    "Fantasy",
-    "Medieval"
-   ],
-   "mechanics": [
-    "Action Drafting",
-    "Closed Drafting",
-    "Income",
-    "Lose a Turn",
-    "Set Collection",
-    "Take That",
-    "Turn Order: Role Order",
-    "Variable Player Powers"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/42iW4E-vOumFXRQAiSf-GA__small/img/lxwVwqIO1RkDyyykSDFnpmwbgyI=/fit-in/200x150/filters:strip_icc()/pic3239104.jpg",
-   "image": "https://cf.geekdo-images.com/42iW4E-vOumFXRQAiSf-GA__original/img/ochY5pK4sq4vtzkka0OPRwsGLOE=/0x0/filters:format(jpeg)/pic3239104.jpg",
-   "cover": "covers/478.webp",
-   "expansions": []
-  },
-  {
    "id": 377929,
    "expansion": false,
    "name": "El Rey de la Charca",
+   "edition": null,
    "languages": [],
    "originalName": "El Rey de la Charca",
    "expands": [],
@@ -2961,7 +3414,7 @@
    "weight": null,
    "categories": [
     "Animals",
-    "Children&#039;s Game"
+    "Children's Game"
    ],
    "mechanics": [
     "Memory"
@@ -2972,41 +3425,10 @@
    "expansions": []
   },
   {
-   "id": 253675,
-   "expansion": false,
-   "name": "English/Spanish edition",
-   "languages": [
-    "English",
-    "Spanish"
-   ],
-   "originalName": "Punkapocalyptic",
-   "expands": [],
-   "year": 2015,
-   "minPlayers": 2,
-   "maxPlayers": 2,
-   "minTime": null,
-   "maxTime": null,
-   "minAge": null,
-   "rating": 9,
-   "weight": 2.3,
-   "categories": [
-    "Miniatures",
-    "Science Fiction",
-    "Wargame"
-   ],
-   "mechanics": [
-    "Action Points",
-    "Dice Rolling"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/gJpiruVYMXaqRhMGmd0ARg__small/img/1-3wszVo9XEcBbunCzETi94Jax0=/fit-in/200x150/filters:strip_icc()/pic4162137.jpg",
-   "image": "https://cf.geekdo-images.com/gJpiruVYMXaqRhMGmd0ARg__original/img/TAWV6kVGDKsBS_QszpKAMXgeatk=/0x0/filters:format(jpeg)/pic4162137.jpg",
-   "cover": "covers/253675.webp",
-   "expansions": []
-  },
-  {
    "id": 152824,
    "expansion": false,
    "name": "Enigmàrius",
+   "edition": null,
    "languages": [],
    "originalName": "Enigmàrius",
    "expands": [],
@@ -3035,6 +3457,7 @@
    "id": 159911,
    "expansion": false,
    "name": "Euphoria",
+   "edition": null,
    "languages": [],
    "originalName": "Euphoria",
    "expands": [],
@@ -3063,6 +3486,7 @@
    "id": 447110,
    "expansion": false,
    "name": "Everest Go!",
+   "edition": null,
    "languages": [],
    "originalName": "Everest Go!",
    "expands": [],
@@ -3091,9 +3515,81 @@
    "expansions": []
   },
   {
+   "id": 172225,
+   "expansion": false,
+   "name": "Exploding Kittens",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Exploding Kittens",
+   "expands": [],
+   "year": 2015,
+   "minPlayers": 2,
+   "maxPlayers": 5,
+   "minTime": 15,
+   "maxTime": 15,
+   "minAge": 7,
+   "rating": 6.1,
+   "weight": 1.1,
+   "categories": [
+    "Animals",
+    "Card Game",
+    "Comic Book / Strip",
+    "Humor"
+   ],
+   "mechanics": [
+    "Hand Management",
+    "Hot Potato",
+    "Player Elimination",
+    "Push Your Luck",
+    "Set Collection",
+    "Take That"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/N8bL53-pRU7zaXDTrEaYrw__small/img/3tH4pIc1Udzkd0tXc6MgVQ59BC0=/fit-in/200x150/filters:strip_icc()/pic2691976.png",
+   "image": "https://cf.geekdo-images.com/N8bL53-pRU7zaXDTrEaYrw__original/img/0ciN1VZYifUd0qIDO0e8cGXmiss=/0x0/filters:format(png)/pic2691976.png",
+   "cover": "covers/172225.webp",
+   "expansions": []
+  },
+  {
+   "id": 223040,
+   "expansion": false,
+   "name": "Fantasy Realms",
+   "edition": "Spanish edition 2019",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Fantasy Realms",
+   "expands": [],
+   "year": 2017,
+   "minPlayers": 2,
+   "maxPlayers": 6,
+   "minTime": 20,
+   "maxTime": 20,
+   "minAge": 14,
+   "rating": 7.5,
+   "weight": 1.8,
+   "categories": [
+    "Card Game",
+    "Fantasy"
+   ],
+   "mechanics": [
+    "End Game Bonuses",
+    "Hand Management",
+    "Open Drafting",
+    "Set Collection",
+    "Tags"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/A7IOpPt-lHrMYsbRmxXWdQ__small/img/XoD3fXgApfY7-dfYyFeE6FVkbfY=/fit-in/200x150/filters:strip_icc()/pic6177962.jpg",
+   "image": "https://cf.geekdo-images.com/A7IOpPt-lHrMYsbRmxXWdQ__original/img/kaYIVoFZkbWe0z80bvcqJdFCNlo=/0x0/filters:format(jpeg)/pic6177962.jpg",
+   "cover": "covers/223040.webp",
+   "expansions": []
+  },
+  {
    "id": 385761,
    "expansion": false,
    "name": "Faraway",
+   "edition": null,
    "languages": [],
    "originalName": "Faraway",
    "expands": [],
@@ -3129,6 +3625,7 @@
    "id": 399822,
    "expansion": false,
    "name": "Fate: Defenders of Grimheim",
+   "edition": null,
    "languages": [],
    "originalName": "Fate: Defenders of Grimheim",
    "expands": [],
@@ -3168,6 +3665,7 @@
    "id": 271601,
    "expansion": false,
    "name": "Feed the Kraken",
+   "edition": null,
    "languages": [],
    "originalName": "Feed the Kraken",
    "expands": [],
@@ -3205,46 +3703,10 @@
    "expansions": []
   },
   {
-   "id": 275035,
-   "expansion": true,
-   "name": "First edition",
-   "languages": [
-    "(neutral)"
-   ],
-   "originalName": "Blood Bowl (2016 edition): Greenfield Grasshuggers – Halfling Blood Bowl Team",
-   "expands": [
-    212445,
-    318472
-   ],
-   "year": 2019,
-   "minPlayers": 2,
-   "maxPlayers": 2,
-   "minTime": 45,
-   "maxTime": 120,
-   "minAge": 12,
-   "rating": 7.8,
-   "weight": null,
-   "categories": [
-    "Expansion for Base-game",
-    "Fantasy",
-    "Fighting",
-    "Miniatures",
-    "Sports"
-   ],
-   "mechanics": [
-    "Dice Rolling",
-    "Grid Movement",
-    "Variable Player Powers"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/tqJnubL4EivC3Au6zfYmnw__small/img/U7K61B4AwnOtyb3s_qvoopxx-QE=/fit-in/200x150/filters:strip_icc()/pic4760987.png",
-   "image": "https://cf.geekdo-images.com/tqJnubL4EivC3Au6zfYmnw__original/img/R0tpwK-W927jz9RiT-2iC5eodCo=/0x0/filters:format(png)/pic4760987.png",
-   "cover": "covers/275035.webp",
-   "expansions": []
-  },
-  {
    "id": 41302,
    "expansion": false,
    "name": "First Orchard",
+   "edition": null,
    "languages": [],
    "originalName": "First Orchard",
    "expands": [],
@@ -3257,7 +3719,7 @@
    "rating": 6.7,
    "weight": 1,
    "categories": [
-    "Children&#039;s Game",
+    "Children's Game",
     "Educational",
     "Farming"
    ],
@@ -3274,6 +3736,7 @@
    "id": 409693,
    "expansion": false,
    "name": "Flatiron",
+   "edition": null,
    "languages": [],
    "originalName": "Flatiron",
    "expands": [],
@@ -3306,6 +3769,7 @@
    "id": 420087,
    "expansion": false,
    "name": "Flip 7",
+   "edition": null,
    "languages": [],
    "originalName": "Flip 7",
    "expands": [],
@@ -3338,6 +3802,7 @@
    "id": 65244,
    "expansion": false,
    "name": "Forbidden Island",
+   "edition": null,
    "languages": [],
    "originalName": "Forbidden Island",
    "expands": [],
@@ -3375,9 +3840,51 @@
    "expansions": []
   },
   {
+   "id": 302723,
+   "expansion": false,
+   "name": "Forgotten Waters",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Forgotten Waters",
+   "expands": [],
+   "year": 2020,
+   "minPlayers": 3,
+   "maxPlayers": 7,
+   "minTime": 120,
+   "maxTime": 240,
+   "minAge": 14,
+   "rating": 7.7,
+   "weight": 2.1,
+   "categories": [
+    "Adventure",
+    "Exploration",
+    "Fantasy",
+    "Nautical",
+    "Pirates",
+    "Travel"
+   ],
+   "mechanics": [
+    "Dice Rolling",
+    "Events",
+    "Narrative Choice / Paragraph",
+    "Scenario / Mission / Campaign Game",
+    "Semi-Cooperative Game",
+    "Stat Check Resolution",
+    "Storytelling",
+    "Worker Placement"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/gLnzfyJio2MYbG9J-uQSiQ__small/img/Th5Wf0ynMEA14i06HUSqzz-8g24=/fit-in/200x150/filters:strip_icc()/pic5253984.jpg",
+   "image": "https://cf.geekdo-images.com/gLnzfyJio2MYbG9J-uQSiQ__original/img/WIqdfw845duHlpr9d5QvzPuHpGI=/0x0/filters:format(jpeg)/pic5253984.jpg",
+   "cover": "covers/302723.webp",
+   "expansions": []
+  },
+  {
    "id": 296912,
    "expansion": false,
    "name": "Fort",
+   "edition": null,
    "languages": [],
    "originalName": "Fort",
    "expands": [],
@@ -3408,6 +3915,7 @@
    "id": 254936,
    "expansion": false,
    "name": "Frontier Wars",
+   "edition": null,
    "languages": [],
    "originalName": "Frontier Wars",
    "expands": [],
@@ -3440,6 +3948,7 @@
    "id": 339214,
    "expansion": false,
    "name": "Fruit Fight",
+   "edition": null,
    "languages": [],
    "originalName": "Fruit Fight",
    "expands": [],
@@ -3464,9 +3973,43 @@
    "expansions": []
   },
   {
+   "id": 258308,
+   "expansion": false,
+   "name": "Fuji",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Fuji",
+   "expands": [],
+   "year": 2018,
+   "minPlayers": 2,
+   "maxPlayers": 4,
+   "minTime": 30,
+   "maxTime": 45,
+   "minAge": 10,
+   "rating": 6.6,
+   "weight": 2.2,
+   "categories": [
+    "Dice"
+   ],
+   "mechanics": [
+    "Communication Limits",
+    "Cooperative Game",
+    "Dice Rolling",
+    "Grid Movement",
+    "Variable Player Powers"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/XBPqlJiKWc6cf0OjkKF2pA__small/img/EdTNS7IKcSQuTjXBeWWOsolxNtI=/fit-in/200x150/filters:strip_icc()/pic4264971.jpg",
+   "image": "https://cf.geekdo-images.com/XBPqlJiKWc6cf0OjkKF2pA__original/img/B7v35g4VjInyc4xStwcDI4sCIhk=/0x0/filters:format(jpeg)/pic4264971.jpg",
+   "cover": "covers/258308.webp",
+   "expansions": []
+  },
+  {
    "id": 353150,
    "expansion": false,
    "name": "FYFE",
+   "edition": null,
    "languages": [],
    "originalName": "FYFE",
    "expands": [],
@@ -3496,6 +4039,7 @@
    "id": 359646,
    "expansion": false,
    "name": "Galaxies: The UFO Project",
+   "edition": null,
    "languages": [],
    "originalName": "Galaxies: The UFO Project",
    "expands": [],
@@ -3526,6 +4070,7 @@
    "id": 31481,
    "expansion": false,
    "name": "Galaxy Trucker",
+   "edition": null,
    "languages": [],
    "originalName": "Galaxy Trucker",
    "expands": [],
@@ -3567,6 +4112,7 @@
    "id": 184824,
    "expansion": false,
    "name": "Gaslands: Post-Apocalyptic Vehicular Combat",
+   "edition": null,
    "languages": [],
    "originalName": "Gaslands: Post-Apocalyptic Vehicular Combat",
    "expands": [],
@@ -3598,6 +4144,7 @@
    "id": 457557,
    "expansion": false,
    "name": "Gaudí",
+   "edition": null,
    "languages": [],
    "originalName": "Gaudí",
    "expands": [],
@@ -3622,6 +4169,7 @@
    "id": 137669,
    "expansion": false,
    "name": "Gearworld: The Borderlands",
+   "edition": null,
    "languages": [],
    "originalName": "Gearworld: The Borderlands",
    "expands": [],
@@ -3655,6 +4203,7 @@
    "id": 275032,
    "expansion": false,
    "name": "Ghost Adventure",
+   "edition": null,
    "languages": [],
    "originalName": "Ghost Adventure",
    "expands": [],
@@ -3682,6 +4231,7 @@
    "id": 5255,
    "expansion": false,
    "name": "Gorkamorka",
+   "edition": null,
    "languages": [],
    "originalName": "Gorkamorka",
    "expands": [],
@@ -3711,6 +4261,7 @@
    "id": 193738,
    "expansion": false,
    "name": "Great Western Trail",
+   "edition": null,
    "languages": [],
    "originalName": "Great Western Trail",
    "expands": [],
@@ -3746,6 +4297,7 @@
    "id": 337195,
    "expansion": false,
    "name": "Growing Season",
+   "edition": null,
    "languages": [],
    "originalName": "Growing Season",
    "expands": [],
@@ -3777,6 +4329,7 @@
    "id": 4143,
    "expansion": false,
    "name": "Guess Who?",
+   "edition": null,
    "languages": [],
    "originalName": "Guess Who?",
    "expands": [],
@@ -3789,7 +4342,7 @@
    "rating": 4.9,
    "weight": 1.1,
    "categories": [
-    "Children&#039;s Game",
+    "Children's Game",
     "Deduction",
     "Movies / TV / Radio theme",
     "Religious"
@@ -3807,6 +4360,7 @@
    "id": 98778,
    "expansion": false,
    "name": "Hanabi",
+   "edition": null,
    "languages": [],
    "originalName": "Hanabi",
    "expands": [],
@@ -3837,9 +4391,46 @@
    "expansions": []
   },
   {
+   "id": 158600,
+   "expansion": false,
+   "name": "Hanamikoji",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Hanamikoji",
+   "expands": [],
+   "year": 2013,
+   "minPlayers": 2,
+   "maxPlayers": 2,
+   "minTime": 15,
+   "maxTime": 15,
+   "minAge": 10,
+   "rating": 7.4,
+   "weight": 1.7,
+   "categories": [
+    "Card Game",
+    "Medieval"
+   ],
+   "mechanics": [
+    "Area Majority / Influence",
+    "Force Commitment",
+    "Hand Management",
+    "I Cut, You Choose",
+    "Lane Battler",
+    "Open Drafting",
+    "Race"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/uiVZ7QVfRFQx3EBG8eDU8w__small/img/SUy42NMiK5gx-kLqmV47drIxEU0=/fit-in/200x150/filters:strip_icc()/pic6339446.png",
+   "image": "https://cf.geekdo-images.com/uiVZ7QVfRFQx3EBG8eDU8w__original/img/tLBrF40IDpARzoiUor4wwUvWXgY=/0x0/filters:format(png)/pic6339446.png",
+   "cover": "covers/158600.webp",
+   "expansions": []
+  },
+  {
    "id": 414317,
    "expansion": false,
    "name": "Harmonies",
+   "edition": null,
    "languages": [],
    "originalName": "Harmonies",
    "expands": [],
@@ -3876,6 +4467,7 @@
    "id": 410291,
    "expansion": true,
    "name": "Heat: Heavy Rain",
+   "edition": null,
    "languages": [],
    "originalName": "Heat: Heavy Rain",
    "expands": [
@@ -3915,6 +4507,7 @@
    "id": 366013,
    "expansion": false,
    "name": "Heat: Pedal to the Metal",
+   "edition": null,
    "languages": [],
    "originalName": "Heat: Pedal to the Metal",
    "expands": [],
@@ -3951,9 +4544,42 @@
    ]
   },
   {
+   "id": 195314,
+   "expansion": false,
+   "name": "Herbaceous",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Herbaceous",
+   "expands": [],
+   "year": 2017,
+   "minPlayers": 1,
+   "maxPlayers": 4,
+   "minTime": 15,
+   "maxTime": 20,
+   "minAge": 8,
+   "rating": 7,
+   "weight": 1.2,
+   "categories": [
+    "Card Game",
+    "Print & Play"
+   ],
+   "mechanics": [
+    "Push Your Luck",
+    "Set Collection",
+    "Solo / Solitaire Game"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/0HHqYFhJvOwk8Z0Dt-EvTA__small/img/EwiBLR6QywbISk0aGe-Vya4zXws=/fit-in/200x150/filters:strip_icc()/pic7083274.jpg",
+   "image": "https://cf.geekdo-images.com/0HHqYFhJvOwk8Z0Dt-EvTA__original/img/PUZECnFJTnvhRL48lpUzR5TR48w=/0x0/filters:format(jpeg)/pic7083274.jpg",
+   "cover": "covers/195314.webp",
+   "expansions": []
+  },
+  {
    "id": 198994,
    "expansion": false,
    "name": "Hero Realms",
+   "edition": null,
    "languages": [],
    "originalName": "Hero Realms",
    "expands": [],
@@ -3991,6 +4617,7 @@
    "id": 265272,
    "expansion": true,
    "name": "Hero Realms: Ancestry",
+   "edition": null,
    "languages": [],
    "originalName": "Hero Realms: Ancestry",
    "expands": [
@@ -4026,6 +4653,7 @@
    "id": 308183,
    "expansion": true,
    "name": "Hero Realms: Journeys – Kickstarter Promo Pack",
+   "edition": null,
    "languages": [],
    "originalName": "Hero Realms: Journeys – Kickstarter Promo Pack",
    "expands": [
@@ -4066,6 +4694,7 @@
    "id": 265270,
    "expansion": true,
    "name": "Hero Realms: The Lost Village Campaign Deck",
+   "edition": null,
    "languages": [],
    "originalName": "Hero Realms: The Lost Village Campaign Deck",
    "expands": [
@@ -4098,9 +4727,42 @@
    "baseId": 198994
   },
   {
+   "id": 220,
+   "expansion": false,
+   "name": "High Society",
+   "edition": "SD Games Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "High Society",
+   "expands": [],
+   "year": 1995,
+   "minPlayers": 3,
+   "maxPlayers": 5,
+   "minTime": 15,
+   "maxTime": 30,
+   "minAge": 10,
+   "rating": 7.2,
+   "weight": 1.5,
+   "categories": [
+    "Card Game"
+   ],
+   "mechanics": [
+    "Auction / Bidding",
+    "Auction: Turn Order Until Pass",
+    "Constrained Bidding",
+    "Hand Management"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/lNRG273h6gkd3szSY3EswQ__small/img/NZ-oIqqX02QUBX2GhB3hSRwpNcg=/fit-in/200x150/filters:strip_icc()/pic9202764.png",
+   "image": "https://cf.geekdo-images.com/lNRG273h6gkd3szSY3EswQ__original/img/M-gutK8AQBBaQ9wBQ3OU8TV14j4=/0x0/filters:format(png)/pic9202764.png",
+   "cover": "covers/220.webp",
+   "expansions": []
+  },
+  {
    "id": 435979,
    "expansion": false,
    "name": "HIT! Extreme",
+   "edition": null,
    "languages": [],
    "originalName": "HIT! Extreme",
    "expands": [],
@@ -4128,6 +4790,7 @@
    "id": 9616,
    "expansion": false,
    "name": "Horus",
+   "edition": null,
    "languages": [],
    "originalName": "Horus",
    "expands": [],
@@ -4158,6 +4821,7 @@
    "id": 419130,
    "expansion": false,
    "name": "Hutan: Life in the Rainforest",
+   "edition": null,
    "languages": [],
    "originalName": "Hutan: Life in the Rainforest",
    "expands": [],
@@ -4189,6 +4853,7 @@
    "id": 177524,
    "expansion": false,
    "name": "ICECOOL",
+   "edition": null,
    "languages": [],
    "originalName": "ICECOOL",
    "expands": [],
@@ -4203,7 +4868,7 @@
    "categories": [
     "Action / Dexterity",
     "Animals",
-    "Children&#039;s Game"
+    "Children's Game"
    ],
    "mechanics": [
     "Area Movement",
@@ -4219,6 +4884,7 @@
    "id": 408770,
    "expansion": false,
    "name": "In the Footsteps of Marie Curie",
+   "edition": null,
    "languages": [],
    "originalName": "In the Footsteps of Marie Curie",
    "expands": [],
@@ -4249,6 +4915,7 @@
    "id": 426343,
    "expansion": false,
    "name": "Iràs i no tornaràs",
+   "edition": null,
    "languages": [],
    "originalName": "Iràs i no tornaràs",
    "expands": [],
@@ -4290,11 +4957,42 @@
    "expansions": []
   },
   {
+   "id": 1245,
+   "expansion": false,
+   "name": "Isis & Osiris",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Isis & Osiris",
+   "expands": [],
+   "year": 2001,
+   "minPlayers": 2,
+   "maxPlayers": 4,
+   "minTime": 10,
+   "maxTime": 20,
+   "minAge": 7,
+   "rating": 5.8,
+   "weight": 1.3,
+   "categories": [
+    "Abstract Strategy",
+    "Memory"
+   ],
+   "mechanics": [
+    "Tile Placement"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/eMiKA_1zqSZ9B55jitsMaA__small/img/mxEquxd3t-nUWTrJKxkAVHg4dPs=/fit-in/200x150/filters:strip_icc()/pic296563.jpg",
+   "image": "https://cf.geekdo-images.com/eMiKA_1zqSZ9B55jitsMaA__original/img/GnqCWNHeYJsZ1XfbI9BtQxnVNqc=/0x0/filters:format(jpeg)/pic296563.jpg",
+   "cover": "covers/1245.webp",
+   "expansions": []
+  },
+  {
    "id": 327711,
    "expansion": false,
-   "name": "It&#039;s a Wonderful Kingdom",
+   "name": "It's a Wonderful Kingdom",
+   "edition": null,
    "languages": [],
-   "originalName": "It&#039;s a Wonderful Kingdom",
+   "originalName": "It's a Wonderful Kingdom",
    "expands": [],
    "year": 2021,
    "minPlayers": 1,
@@ -4325,6 +5023,7 @@
    "id": 54043,
    "expansion": false,
    "name": "Jaipur",
+   "edition": null,
    "languages": [],
    "originalName": "Jaipur",
    "expands": [],
@@ -4363,6 +5062,7 @@
    "id": 2452,
    "expansion": false,
    "name": "Jenga",
+   "edition": null,
    "languages": [],
    "originalName": "Jenga",
    "expands": [],
@@ -4393,6 +5093,7 @@
    "id": 63632,
    "expansion": false,
    "name": "Jerusalem",
+   "edition": null,
    "languages": [],
    "originalName": "Jerusalem",
    "expands": [],
@@ -4422,6 +5123,7 @@
    "id": 24209,
    "expansion": false,
    "name": "Kaleidos Junior",
+   "edition": null,
    "languages": [],
    "originalName": "Kaleidos Junior",
    "expands": [],
@@ -4434,7 +5136,7 @@
    "rating": 6.8,
    "weight": 1,
    "categories": [
-    "Children&#039;s Game"
+    "Children's Game"
    ],
    "mechanics": [
     "Paper-and-Pencil",
@@ -4449,6 +5151,7 @@
    "id": 420720,
    "expansion": false,
    "name": "Kamakai",
+   "edition": null,
    "languages": [],
    "originalName": "Kamakai",
    "expands": [],
@@ -4462,7 +5165,7 @@
    "weight": null,
    "categories": [
     "Animals",
-    "Children&#039;s Game"
+    "Children's Game"
    ],
    "mechanics": [
     "Dice Rolling",
@@ -4477,6 +5180,7 @@
    "id": 241477,
    "expansion": false,
    "name": "Karak",
+   "edition": null,
    "languages": [],
    "originalName": "Karak",
    "expands": [],
@@ -4490,7 +5194,7 @@
    "weight": 1.3,
    "categories": [
     "Adventure",
-    "Children&#039;s Game",
+    "Children's Game",
     "Exploration",
     "Fantasy",
     "Fighting"
@@ -4512,6 +5216,7 @@
    "id": 340744,
    "expansion": false,
    "name": "Kezao",
+   "edition": null,
    "languages": [],
    "originalName": "Kezao",
    "expands": [],
@@ -4541,6 +5246,7 @@
    "id": 70323,
    "expansion": false,
    "name": "King of Tokyo",
+   "edition": null,
    "languages": [],
    "originalName": "King of Tokyo",
    "expands": [],
@@ -4577,6 +5283,7 @@
    "id": 437581,
    "expansion": false,
    "name": "La Cuenta",
+   "edition": null,
    "languages": [],
    "originalName": "La Cuenta",
    "expands": [],
@@ -4607,9 +5314,46 @@
    "expansions": []
   },
   {
+   "id": 151446,
+   "expansion": false,
+   "name": "La Fallera Calavera",
+   "edition": "Catalan seventh edition",
+   "languages": [
+    "Catalan"
+   ],
+   "originalName": "La Fallera Calavera",
+   "expands": [],
+   "year": 2014,
+   "minPlayers": 2,
+   "maxPlayers": 5,
+   "minTime": 30,
+   "maxTime": 30,
+   "minAge": 10,
+   "rating": 7.1,
+   "weight": 1.8,
+   "categories": [
+    "Card Game",
+    "Fantasy",
+    "Humor",
+    "Zombies"
+   ],
+   "mechanics": [
+    "Betting and Bluffing",
+    "Card Play Conflict Resolution",
+    "Hand Management",
+    "Set Collection",
+    "Take That"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/4qRxwBbB3jPEWgu1KyTi5g__small/img/vDcJs0Q8PArtso066Dsb0TDSR6c=/fit-in/200x150/filters:strip_icc()/pic7392607.jpg",
+   "image": "https://cf.geekdo-images.com/4qRxwBbB3jPEWgu1KyTi5g__original/img/Hy1FhnfAzQ3f8Z_qlH_7BT9Xd5I=/0x0/filters:format(jpeg)/pic7392607.jpg",
+   "cover": "covers/151446.webp",
+   "expansions": []
+  },
+  {
    "id": 380189,
    "expansion": false,
    "name": "Le Grand Voyage",
+   "edition": null,
    "languages": [],
    "originalName": "Le Grand Voyage",
    "expands": [],
@@ -4637,6 +5381,7 @@
    "id": 12171,
    "expansion": false,
    "name": "Le Passe-Trappe",
+   "edition": null,
    "languages": [],
    "originalName": "Le Passe-Trappe",
    "expands": [],
@@ -4661,6 +5406,7 @@
    "id": 447541,
    "expansion": false,
    "name": "LID-VA!",
+   "edition": null,
    "languages": [],
    "originalName": "LID-VA!",
    "expands": [],
@@ -4692,6 +5438,7 @@
    "id": 153065,
    "expansion": false,
    "name": "Linko",
+   "edition": null,
    "languages": [],
    "originalName": "Linko",
    "expands": [],
@@ -4722,6 +5469,7 @@
    "id": 31756,
    "expansion": false,
    "name": "LOBO",
+   "edition": null,
    "languages": [],
    "originalName": "LOBO",
    "expands": [],
@@ -4749,6 +5497,7 @@
    "id": 312484,
    "expansion": false,
    "name": "Lost Ruins of Arnak",
+   "edition": null,
    "languages": [],
    "originalName": "Lost Ruins of Arnak",
    "expands": [],
@@ -4791,6 +5540,7 @@
    "id": 323613,
    "expansion": false,
    "name": "LUNA Capital",
+   "edition": null,
    "languages": [],
    "originalName": "LUNA Capital",
    "expands": [],
@@ -4820,6 +5570,7 @@
    "id": 40816,
    "expansion": false,
    "name": "Magestorm",
+   "edition": null,
    "languages": [],
    "originalName": "Magestorm",
    "expands": [],
@@ -4850,6 +5601,7 @@
    "id": 209778,
    "expansion": false,
    "name": "Magic Maze",
+   "edition": null,
    "languages": [],
    "originalName": "Magic Maze",
    "expands": [],
@@ -4888,6 +5640,7 @@
    "id": 242740,
    "expansion": false,
    "name": "Magic Maze Kids",
+   "edition": null,
    "languages": [],
    "originalName": "Magic Maze Kids",
    "expands": [],
@@ -4900,7 +5653,7 @@
    "rating": 6.6,
    "weight": 1.6,
    "categories": [
-    "Children&#039;s Game",
+    "Children's Game",
     "Fantasy",
     "Maze",
     "Real-time"
@@ -4920,6 +5673,7 @@
    "id": 303669,
    "expansion": false,
    "name": "Magic Rabbit",
+   "edition": null,
    "languages": [],
    "originalName": "Magic Rabbit",
    "expands": [],
@@ -4932,7 +5686,7 @@
    "rating": 7,
    "weight": 1.1,
    "categories": [
-    "Children&#039;s Game",
+    "Children's Game",
     "Deduction",
     "Humor",
     "Party Game"
@@ -4955,6 +5709,7 @@
    "id": 167698,
    "expansion": false,
    "name": "Magic: The Gathering – Arena of the Planeswalkers",
+   "edition": null,
    "languages": [],
    "originalName": "Magic: The Gathering – Arena of the Planeswalkers",
    "expands": [],
@@ -4989,6 +5744,7 @@
    "id": 347616,
    "expansion": false,
    "name": "Manda Huevos!",
+   "edition": null,
    "languages": [],
    "originalName": "Manda Huevos!",
    "expands": [],
@@ -5019,6 +5775,7 @@
    "id": 276025,
    "expansion": false,
    "name": "Maracaibo",
+   "edition": null,
    "languages": [],
    "originalName": "Maracaibo",
    "expands": [],
@@ -5060,9 +5817,44 @@
    "expansions": []
   },
   {
+   "id": 65673,
+   "expansion": false,
+   "name": "Masques",
+   "edition": "Spanish first edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Masques",
+   "expands": [],
+   "year": 2010,
+   "minPlayers": 2,
+   "maxPlayers": 4,
+   "minTime": 45,
+   "maxTime": 45,
+   "minAge": 13,
+   "rating": 6.5,
+   "weight": 2,
+   "categories": [
+    "Card Game",
+    "Political",
+    "Renaissance"
+   ],
+   "mechanics": [
+    "Area Majority / Influence",
+    "Hand Management",
+    "Memory",
+    "Open Drafting"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/quaemf_3BbcU80zC4-Yz_w__small/img/J2qfqe5iKNKD0yA8VkJ_YFwXaWw=/fit-in/200x150/filters:strip_icc()/pic3090551.jpg",
+   "image": "https://cf.geekdo-images.com/quaemf_3BbcU80zC4-Yz_w__original/img/ANbC0OjD_gjoVad5sbTAUIBdvHE=/0x0/filters:format(jpeg)/pic3090551.jpg",
+   "cover": "covers/65673.webp",
+   "expansions": []
+  },
+  {
    "id": 204498,
    "expansion": false,
    "name": "Match Madness",
+   "edition": null,
    "languages": [],
    "originalName": "Match Madness",
    "expands": [],
@@ -5092,6 +5884,7 @@
    "id": 157451,
    "expansion": false,
    "name": "Mein erster Spieleschatz",
+   "edition": null,
    "languages": [],
    "originalName": "Mein erster Spieleschatz",
    "expands": [],
@@ -5105,7 +5898,7 @@
    "weight": 1.2,
    "categories": [
     "Animals",
-    "Children&#039;s Game",
+    "Children's Game",
     "Farming"
    ],
    "mechanics": [
@@ -5122,6 +5915,7 @@
    "id": 7688,
    "expansion": false,
    "name": "Memory",
+   "edition": null,
    "languages": [],
    "originalName": "Memory",
    "expands": [],
@@ -5136,7 +5930,7 @@
    "categories": [
     "Animals",
     "Card Game",
-    "Children&#039;s Game",
+    "Children's Game",
     "Comic Book / Strip",
     "Environmental",
     "Movies / TV / Radio theme",
@@ -5159,6 +5953,7 @@
    "id": 351830,
    "expansion": false,
    "name": "Micomicons en el bosque",
+   "edition": null,
    "languages": [],
    "originalName": "Micomicons en el bosque",
    "expands": [],
@@ -5188,6 +5983,7 @@
    "id": 318977,
    "expansion": false,
    "name": "MicroMacro: Crime City",
+   "edition": null,
    "languages": [],
    "originalName": "MicroMacro: Crime City",
    "expands": [],
@@ -5218,6 +6014,7 @@
    "id": 346501,
    "expansion": false,
    "name": "Mille Fiori",
+   "edition": null,
    "languages": [],
    "originalName": "Mille Fiori",
    "expands": [],
@@ -5247,6 +6044,7 @@
    "id": 345584,
    "expansion": false,
    "name": "Mindbug: First Contact",
+   "edition": null,
    "languages": [],
    "originalName": "Mindbug: First Contact",
    "expands": [],
@@ -5277,6 +6075,7 @@
    "id": 131221,
    "expansion": false,
    "name": "MindMaze",
+   "edition": null,
    "languages": [],
    "originalName": "MindMaze",
    "expands": [],
@@ -5303,6 +6102,7 @@
    "id": 318083,
    "expansion": false,
    "name": "Misión Rescate",
+   "edition": null,
    "languages": [],
    "originalName": "Misión Rescate",
    "expands": [],
@@ -5336,6 +6136,7 @@
    "id": 422780,
    "expansion": false,
    "name": "Mistborn: The Deckbuilding Game",
+   "edition": null,
    "languages": [],
    "originalName": "Mistborn: The Deckbuilding Game",
    "expands": [],
@@ -5369,6 +6170,7 @@
    "id": 353880,
    "expansion": false,
    "name": "Moly Atrapa",
+   "edition": null,
    "languages": [],
    "originalName": "Moly Atrapa",
    "expands": [],
@@ -5399,6 +6201,7 @@
    "id": 351646,
    "expansion": false,
    "name": "MONSTRYS",
+   "edition": null,
    "languages": [],
    "originalName": "MONSTRYS",
    "expands": [],
@@ -5425,6 +6228,7 @@
    "id": 4209,
    "expansion": false,
    "name": "Monza",
+   "edition": null,
    "languages": [],
    "originalName": "Monza",
    "expands": [],
@@ -5437,7 +6241,7 @@
    "rating": 6.6,
    "weight": 1,
    "categories": [
-    "Children&#039;s Game",
+    "Children's Game",
     "Dice",
     "Racing",
     "Sports"
@@ -5457,6 +6261,7 @@
    "id": 1927,
    "expansion": false,
    "name": "Munchkin",
+   "edition": null,
    "languages": [],
    "originalName": "Munchkin",
    "expands": [],
@@ -5489,6 +6294,7 @@
    "id": 1621,
    "expansion": false,
    "name": "Mutant Chronicles: Siege of the Citadel",
+   "edition": null,
    "languages": [],
    "originalName": "Mutant Chronicles: Siege of the Citadel",
    "expands": [],
@@ -5519,6 +6325,7 @@
    "id": 181304,
    "expansion": false,
    "name": "Mysterium",
+   "edition": null,
    "languages": [],
    "originalName": "Mysterium",
    "expands": [],
@@ -5556,6 +6363,7 @@
    "id": 465118,
    "expansion": false,
    "name": "Nan Cucut",
+   "edition": null,
    "languages": [],
    "originalName": "Nan Cucut",
    "expands": [],
@@ -5582,6 +6390,7 @@
    "id": 234521,
    "expansion": false,
    "name": "Necromunda: Underhive",
+   "edition": null,
    "languages": [],
    "originalName": "Necromunda: Underhive",
    "expands": [],
@@ -5614,6 +6423,7 @@
    "id": 167355,
    "expansion": false,
    "name": "Nemesis",
+   "edition": null,
    "languages": [],
    "originalName": "Nemesis",
    "expands": [],
@@ -5657,6 +6467,7 @@
    "id": 21241,
    "expansion": false,
    "name": "Neuroshima Hex",
+   "edition": null,
    "languages": [],
    "originalName": "Neuroshima Hex",
    "expands": [],
@@ -5696,6 +6507,7 @@
    "id": 216985,
    "expansion": false,
    "name": "Nomads",
+   "edition": null,
    "languages": [],
    "originalName": "Nomads",
    "expands": [],
@@ -5724,6 +6536,7 @@
    "id": 303676,
    "expansion": false,
    "name": "Oh My Brain",
+   "edition": null,
    "languages": [],
    "originalName": "Oh My Brain",
    "expands": [],
@@ -5753,6 +6566,7 @@
    "id": 413435,
    "expansion": false,
    "name": "Oh My Pigeons!",
+   "edition": null,
    "languages": [],
    "originalName": "Oh My Pigeons!",
    "expands": [],
@@ -5767,7 +6581,7 @@
    "categories": [
     "Animals",
     "Card Game",
-    "Children&#039;s Game"
+    "Children's Game"
    ],
    "mechanics": [
     "Dice Rolling",
@@ -5783,6 +6597,7 @@
    "id": 353231,
    "expansion": false,
    "name": "Okupa tu també!",
+   "edition": null,
    "languages": [],
    "originalName": "Okupa tu també!",
    "expands": [],
@@ -5816,6 +6631,7 @@
    "id": 165004,
    "expansion": false,
    "name": "ONUS! Rome Vs Carthage",
+   "edition": null,
    "languages": [],
    "originalName": "ONUS! Rome Vs Carthage",
    "expands": [],
@@ -5847,6 +6663,7 @@
    "id": 300531,
    "expansion": false,
    "name": "Paleo",
+   "edition": null,
    "languages": [],
    "originalName": "Paleo",
    "expands": [],
@@ -5881,6 +6698,7 @@
    "id": 161936,
    "expansion": false,
    "name": "Pandemic Legacy: Season 1",
+   "edition": null,
    "languages": [],
    "originalName": "Pandemic Legacy: Season 1",
    "expands": [],
@@ -5918,6 +6736,7 @@
    "id": 163412,
    "expansion": false,
    "name": "Patchwork",
+   "edition": null,
    "languages": [],
    "originalName": "Patchwork",
    "expands": [],
@@ -5954,6 +6773,7 @@
    "id": 342807,
    "expansion": false,
    "name": "Pirates",
+   "edition": null,
    "languages": [],
    "originalName": "Pirates",
    "expands": [],
@@ -5985,6 +6805,7 @@
    "id": 426611,
    "expansion": false,
    "name": "Pispa",
+   "edition": null,
    "languages": [],
    "originalName": "Pispa",
    "expands": [],
@@ -6014,6 +6835,7 @@
    "id": 150,
    "expansion": false,
    "name": "PitchCar",
+   "edition": null,
    "languages": [],
    "originalName": "PitchCar",
    "expands": [],
@@ -6027,7 +6849,7 @@
    "weight": 1.1,
    "categories": [
     "Action / Dexterity",
-    "Children&#039;s Game",
+    "Children's Game",
     "Party Game",
     "Racing",
     "Sports"
@@ -6046,6 +6868,7 @@
    "id": 333280,
    "expansion": false,
    "name": "Plata",
+   "edition": null,
    "languages": [],
    "originalName": "Plata",
    "expands": [],
@@ -6073,6 +6896,7 @@
    "id": 274960,
    "expansion": false,
    "name": "Point Salad",
+   "edition": null,
    "languages": [],
    "originalName": "Point Salad",
    "expands": [],
@@ -6102,6 +6926,7 @@
    "id": 3228,
    "expansion": false,
    "name": "Pueblo",
+   "edition": null,
    "languages": [],
    "originalName": "Pueblo",
    "expands": [],
@@ -6131,6 +6956,7 @@
    "id": 318985,
    "expansion": false,
    "name": "Puerto Rico",
+   "edition": null,
    "languages": [],
    "originalName": "Puerto Rico",
    "expands": [],
@@ -6162,9 +6988,43 @@
    "expansions": []
   },
   {
+   "id": 253675,
+   "expansion": false,
+   "name": "Punkapocalyptic",
+   "edition": "English/Spanish edition",
+   "languages": [
+    "English",
+    "Spanish"
+   ],
+   "originalName": "Punkapocalyptic",
+   "expands": [],
+   "year": 2015,
+   "minPlayers": 2,
+   "maxPlayers": 2,
+   "minTime": null,
+   "maxTime": null,
+   "minAge": null,
+   "rating": 9,
+   "weight": 2.3,
+   "categories": [
+    "Miniatures",
+    "Science Fiction",
+    "Wargame"
+   ],
+   "mechanics": [
+    "Action Points",
+    "Dice Rolling"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/gJpiruVYMXaqRhMGmd0ARg__small/img/1-3wszVo9XEcBbunCzETi94Jax0=/fit-in/200x150/filters:strip_icc()/pic4162137.jpg",
+   "image": "https://cf.geekdo-images.com/gJpiruVYMXaqRhMGmd0ARg__original/img/TAWV6kVGDKsBS_QszpKAMXgeatk=/0x0/filters:format(jpeg)/pic4162137.jpg",
+   "cover": "covers/253675.webp",
+   "expansions": []
+  },
+  {
    "id": 266830,
    "expansion": false,
    "name": "QE",
+   "edition": null,
    "languages": [],
    "originalName": "QE",
    "expands": [],
@@ -6192,9 +7052,50 @@
    "expansions": []
   },
   {
+   "id": 244521,
+   "expansion": false,
+   "name": "Quacks",
+   "edition": "Spanish second edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Quacks",
+   "expands": [],
+   "year": 2018,
+   "minPlayers": 2,
+   "maxPlayers": 4,
+   "minTime": 45,
+   "maxTime": 45,
+   "minAge": 10,
+   "rating": 7.8,
+   "weight": 1.9,
+   "categories": [
+    "Fantasy"
+   ],
+   "mechanics": [
+    "Catch the Leader",
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "Events",
+    "Neighbor Scope",
+    "Push Your Luck",
+    "Score-and-Reset Game",
+    "Simultaneous Action Selection",
+    "Track Movement",
+    "Variable Set-up"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/B1bLRWzTASZ-xx9NoAE79A__small/img/deG3pr-ORZ3JrGvQA-oQNrwh0l0=/fit-in/200x150/filters:strip_icc()/pic8780293.png",
+   "image": "https://cf.geekdo-images.com/B1bLRWzTASZ-xx9NoAE79A__original/img/HulJk6gFzp_bxl0wzc2XEMq8NLM=/0x0/filters:format(png)/pic8780293.png",
+   "cover": "covers/244521.webp",
+   "expansions": []
+  },
+  {
    "id": 146149,
    "expansion": false,
    "name": "Quick Cups",
+   "edition": null,
    "languages": [],
    "originalName": "Quick Cups",
    "expands": [],
@@ -6208,7 +7109,7 @@
    "weight": 1,
    "categories": [
     "Action / Dexterity",
-    "Children&#039;s Game",
+    "Children's Game",
     "Real-time"
    ],
    "mechanics": [
@@ -6223,6 +7124,7 @@
    "id": 347157,
    "expansion": false,
    "name": "RabbitZ & Robots",
+   "edition": null,
    "languages": [],
    "originalName": "RabbitZ & Robots",
    "expands": [],
@@ -6255,6 +7157,7 @@
    "id": 387780,
    "expansion": false,
    "name": "Rats of Wistar",
+   "edition": null,
    "languages": [],
    "originalName": "Rats of Wistar",
    "expands": [],
@@ -6286,6 +7189,7 @@
    "id": 381249,
    "expansion": false,
    "name": "Rebel Princess",
+   "edition": null,
    "languages": [],
    "originalName": "Rebel Princess",
    "expands": [],
@@ -6314,6 +7218,7 @@
    "id": 161417,
    "expansion": false,
    "name": "Red7",
+   "edition": null,
    "languages": [],
    "originalName": "Red7",
    "expands": [],
@@ -6346,6 +7251,7 @@
    "id": 307002,
    "expansion": false,
    "name": "Regicide",
+   "edition": null,
    "languages": [],
    "originalName": "Regicide",
    "expands": [],
@@ -6380,6 +7286,7 @@
    "id": 192153,
    "expansion": false,
    "name": "Reign of Cthulhu",
+   "edition": null,
    "languages": [],
    "originalName": "Reign of Cthulhu",
    "expands": [],
@@ -6410,58 +7317,10 @@
    "expansions": []
   },
   {
-   "id": 68448,
-   "expansion": false,
-   "name": "Repos EN/DE/IT/NL/ES edition 2011",
-   "languages": [
-    "Dutch",
-    "English",
-    "German",
-    "Italian",
-    "Spanish"
-   ],
-   "originalName": "7 Wonders",
-   "expands": [],
-   "year": 2010,
-   "minPlayers": 2,
-   "maxPlayers": 7,
-   "minTime": 30,
-   "maxTime": 30,
-   "minAge": 10,
-   "rating": 7.7,
-   "weight": 2.3,
-   "categories": [
-    "Ancient",
-    "Card Game",
-    "City Building",
-    "Civilization",
-    "Economic"
-   ],
-   "mechanics": [
-    "Closed Drafting",
-    "End Game Bonuses",
-    "Hand Management",
-    "Melding and Splaying",
-    "Multi-Use Cards",
-    "Neighbor Scope",
-    "Once-Per-Game Abilities",
-    "Score-and-Reset Game",
-    "Set Collection",
-    "Simultaneous Action Selection",
-    "Tags",
-    "Tech Trees / Tech Tracks",
-    "Variable Player Powers",
-    "Variable Set-up"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__small/img/BUOso8b0M1aUOkU80FWlhE8uuxc=/fit-in/200x150/filters:strip_icc()/pic7149798.jpg",
-   "image": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__original/img/jt70jJDZ1y1FWJs4ZQf5FI8APVY=/0x0/filters:format(jpeg)/pic7149798.jpg",
-   "cover": "covers/68448.webp",
-   "expansions": []
-  },
-  {
    "id": 262712,
    "expansion": false,
    "name": "Res Arcana",
+   "edition": null,
    "languages": [],
    "originalName": "Res Arcana",
    "expands": [],
@@ -6497,6 +7356,7 @@
    "id": 218333,
    "expansion": false,
    "name": "Rhino Hero: Super Battle",
+   "edition": null,
    "languages": [],
    "originalName": "Rhino Hero: Super Battle",
    "expands": [],
@@ -6511,7 +7371,7 @@
    "categories": [
     "Action / Dexterity",
     "Animals",
-    "Children&#039;s Game",
+    "Children's Game",
     "Fighting"
    ],
    "mechanics": [
@@ -6531,6 +7391,7 @@
    "id": 181,
    "expansion": false,
    "name": "Risk",
+   "edition": null,
    "languages": [],
    "originalName": "Risk",
    "expands": [],
@@ -6566,6 +7427,7 @@
    "id": 287228,
    "expansion": false,
    "name": "Risky Mixes",
+   "edition": null,
    "languages": [],
    "originalName": "Risky Mixes",
    "expands": [],
@@ -6579,7 +7441,7 @@
    "weight": 1,
    "categories": [
     "Card Game",
-    "Children&#039;s Game",
+    "Children's Game",
     "Fantasy",
     "Humor",
     "Party Game"
@@ -6599,6 +7461,7 @@
    "id": 402679,
    "expansion": false,
    "name": "Rock Hard: 1977",
+   "edition": null,
    "languages": [],
    "originalName": "Rock Hard: 1977",
    "expands": [],
@@ -6632,6 +7495,7 @@
    "id": 237182,
    "expansion": false,
    "name": "Root",
+   "edition": null,
    "languages": [],
    "originalName": "Root",
    "expands": [],
@@ -6677,6 +7541,7 @@
    "id": 455166,
    "expansion": false,
    "name": "Rudolph",
+   "edition": null,
    "languages": [],
    "originalName": "Rudolph",
    "expands": [],
@@ -6691,7 +7556,7 @@
    "categories": [
     "Animals",
     "Card Game",
-    "Children&#039;s Game"
+    "Children's Game"
    ],
    "mechanics": [
     "End Game Bonuses",
@@ -6706,6 +7571,7 @@
    "id": 114800,
    "expansion": false,
    "name": "Rune Wars",
+   "edition": null,
    "languages": [],
    "originalName": "Rune Wars",
    "expands": [],
@@ -6734,6 +7600,7 @@
    "id": 59294,
    "expansion": false,
    "name": "Runewars",
+   "edition": null,
    "languages": [],
    "originalName": "Runewars",
    "expands": [],
@@ -6770,6 +7637,7 @@
    "id": 177965,
    "expansion": false,
    "name": "Rush & Bash",
+   "edition": null,
    "languages": [],
    "originalName": "Rush & Bash",
    "expands": [],
@@ -6801,6 +7669,7 @@
    "id": 9220,
    "expansion": false,
    "name": "Saboteur",
+   "edition": null,
    "languages": [],
    "originalName": "Saboteur",
    "expands": [],
@@ -6839,6 +7708,7 @@
    "id": 368650,
    "expansion": false,
    "name": "Safari Splash!",
+   "edition": null,
    "languages": [],
    "originalName": "Safari Splash!",
    "expands": [],
@@ -6877,6 +7747,7 @@
    "id": 313723,
    "expansion": false,
    "name": "Samoa",
+   "edition": null,
    "languages": [],
    "originalName": "Samoa",
    "expands": [],
@@ -6903,40 +7774,10 @@
    "expansions": []
   },
   {
-   "id": 220,
-   "expansion": false,
-   "name": "SD Games Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "High Society",
-   "expands": [],
-   "year": 1995,
-   "minPlayers": 3,
-   "maxPlayers": 5,
-   "minTime": 15,
-   "maxTime": 30,
-   "minAge": 10,
-   "rating": 7.2,
-   "weight": 1.5,
-   "categories": [
-    "Card Game"
-   ],
-   "mechanics": [
-    "Auction / Bidding",
-    "Auction: Turn Order Until Pass",
-    "Constrained Bidding",
-    "Hand Management"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/lNRG273h6gkd3szSY3EswQ__small/img/NZ-oIqqX02QUBX2GhB3hSRwpNcg=/fit-in/200x150/filters:strip_icc()/pic9202764.png",
-   "image": "https://cf.geekdo-images.com/lNRG273h6gkd3szSY3EswQ__original/img/M-gutK8AQBBaQ9wBQ3OU8TV14j4=/0x0/filters:format(png)/pic9202764.png",
-   "cover": "covers/220.webp",
-   "expansions": []
-  },
-  {
    "id": 367220,
    "expansion": false,
    "name": "Sea Salt & Paper",
+   "edition": null,
    "languages": [],
    "originalName": "Sea Salt & Paper",
    "expands": [],
@@ -6971,6 +7812,7 @@
    "id": 418059,
    "expansion": false,
    "name": "SETI: Search for Extraterrestrial Intelligence",
+   "edition": null,
    "languages": [],
    "originalName": "SETI: Search for Extraterrestrial Intelligence",
    "expands": [],
@@ -7005,6 +7847,7 @@
    "id": 204305,
    "expansion": false,
    "name": "Sherlock Holmes Consulting Detective: Jack the Ripper & West End Adventures",
+   "edition": null,
    "languages": [],
    "originalName": "Sherlock Holmes Consulting Detective: Jack the Ripper & West End Adventures",
    "expands": [],
@@ -7039,6 +7882,7 @@
    "id": 92415,
    "expansion": false,
    "name": "Skull",
+   "edition": null,
    "languages": [],
    "originalName": "Skull",
    "expands": [],
@@ -7072,6 +7916,7 @@
    "id": 150145,
    "expansion": false,
    "name": "Skull King",
+   "edition": null,
    "languages": [],
    "originalName": "Skull King",
    "expands": [],
@@ -7103,6 +7948,7 @@
    "id": 210065,
    "expansion": false,
    "name": "SLAPZI",
+   "edition": null,
    "languages": [],
    "originalName": "SLAPZI",
    "expands": [],
@@ -7116,7 +7962,7 @@
    "weight": 1,
    "categories": [
     "Card Game",
-    "Children&#039;s Game",
+    "Children's Game",
     "Educational",
     "Real-time"
    ],
@@ -7127,9 +7973,48 @@
    "expansions": []
   },
   {
+   "id": 40692,
+   "expansion": false,
+   "name": "Small World",
+   "edition": "Spanish edition 2009",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Small World",
+   "expands": [],
+   "year": 2009,
+   "minPlayers": 2,
+   "maxPlayers": 5,
+   "minTime": 40,
+   "maxTime": 80,
+   "minAge": 8,
+   "rating": 7.2,
+   "weight": 2.3,
+   "categories": [
+    "Fantasy",
+    "Fighting",
+    "Territory Building"
+   ],
+   "mechanics": [
+    "Area Majority / Influence",
+    "Area Movement",
+    "Dice Rolling",
+    "Hidden Victory Points",
+    "Increase Value of Unchosen Resources",
+    "Variable Player Powers",
+    "Variable Set-up",
+    "Victory Points as a Resource"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/aoPM07XzoceB-RydLh08zA__small/img/o3Bw9heVDJRgPYlI_PksCvLAgnM=/fit-in/200x150/filters:strip_icc()/pic428828.jpg",
+   "image": "https://cf.geekdo-images.com/aoPM07XzoceB-RydLh08zA__original/img/bYLzrwZO9u-3h2wyU-PHc8aTOY4=/0x0/filters:format(jpeg)/pic428828.jpg",
+   "cover": "covers/40692.webp",
+   "expansions": []
+  },
+  {
    "id": 241590,
    "expansion": false,
    "name": "Smart10",
+   "edition": null,
    "languages": [],
    "originalName": "Smart10",
    "expands": [],
@@ -7159,6 +8044,7 @@
    "id": 303994,
    "expansion": false,
    "name": "Smart10: Junior",
+   "edition": null,
    "languages": [],
    "originalName": "Smart10: Junior",
    "expands": [],
@@ -7171,7 +8057,7 @@
    "rating": 7.2,
    "weight": 1,
    "categories": [
-    "Children&#039;s Game",
+    "Children's Game",
     "Trivia"
    ],
    "mechanics": [],
@@ -7184,6 +8070,7 @@
    "id": 318479,
    "expansion": true,
    "name": "Smart10: Questions 2",
+   "edition": null,
    "languages": [],
    "originalName": "Smart10: Questions 2",
    "expands": [
@@ -7216,6 +8103,7 @@
    "id": 329839,
    "expansion": false,
    "name": "So Clover!",
+   "edition": null,
    "languages": [],
    "originalName": "So Clover!",
    "expands": [],
@@ -7244,6 +8132,7 @@
    "id": 359893,
    "expansion": false,
    "name": "Sounds Fishy",
+   "edition": null,
    "languages": [],
    "originalName": "Sounds Fishy",
    "expands": [],
@@ -7268,417 +8157,106 @@
    "expansions": []
   },
   {
-   "id": 18803,
+   "id": 148228,
    "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Black Stories",
+   "name": "Splendor",
+   "edition": null,
+   "languages": [],
+   "originalName": "Splendor",
    "expands": [],
-   "year": 2004,
-   "minPlayers": 2,
-   "maxPlayers": 99,
-   "minTime": 20,
-   "maxTime": 20,
-   "minAge": 12,
-   "rating": 6,
-   "weight": 1.3,
-   "categories": [
-    "Card Game",
-    "Deduction",
-    "Horror",
-    "Humor",
-    "Murder / Mystery",
-    "Party Game"
-   ],
-   "mechanics": [
-    "Storytelling"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/NPnm8Pz2-uvMsbeptOX0fw__small/img/DusuyQ7kHboKxDKt70GOvbsEck8=/fit-in/200x150/filters:strip_icc()/pic208686.jpg",
-   "image": "https://cf.geekdo-images.com/NPnm8Pz2-uvMsbeptOX0fw__original/img/-vwJXnQVLSOY9rM8UtpzZhhABTk=/0x0/filters:format(jpeg)/pic208686.jpg",
-   "cover": "covers/18803.webp",
-   "expansions": []
-  },
-  {
-   "id": 197376,
-   "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Charterstone",
-   "expands": [],
-   "year": 2017,
-   "minPlayers": 1,
-   "maxPlayers": 6,
-   "minTime": 45,
-   "maxTime": 75,
-   "minAge": 14,
-   "rating": 7.2,
-   "weight": 2.9,
-   "categories": [
-    "City Building",
-    "Economic",
-    "Medieval"
-   ],
-   "mechanics": [
-    "Catch the Leader",
-    "Hand Management",
-    "Legacy Game",
-    "Open Drafting",
-    "Scenario / Mission / Campaign Game",
-    "Solo / Solitaire Game",
-    "Worker Placement"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/ToG_L1KA83024V5qHwfLbQ__small/img/ISH9j-upCHKlXTz9XgV5n71GqRo=/fit-in/200x150/filters:strip_icc()/pic9706762.png",
-   "image": "https://cf.geekdo-images.com/ToG_L1KA83024V5qHwfLbQ__original/img/h_c-3Fx9tUuuz9FSPZFW8AK22VI=/0x0/filters:format(png)/pic9706762.png",
-   "cover": "covers/197376.webp",
-   "expansions": []
-  },
-  {
-   "id": 316554,
-   "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Dune: Imperium",
-   "expands": [],
-   "year": 2020,
-   "minPlayers": 1,
-   "maxPlayers": 4,
-   "minTime": 60,
-   "maxTime": 120,
-   "minAge": 14,
-   "rating": 8.4,
-   "weight": 3.1,
-   "categories": [
-    "Movies / TV / Radio theme",
-    "Novel-based",
-    "Political",
-    "Science Fiction"
-   ],
-   "mechanics": [
-    "Card Play Conflict Resolution",
-    "Deck, Bag, and Pool Building",
-    "Delayed Purchase",
-    "Force Commitment",
-    "Increase Value of Unchosen Resources",
-    "Multi-Use Cards",
-    "Open Drafting",
-    "Ownership",
-    "Race",
-    "Solo / Solitaire Game",
-    "Tags",
-    "Take That",
-    "Turn Order: Progressive",
-    "Variable Player Powers",
-    "Worker Placement"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/PhjygpWSo-0labGrPBMyyg__small/img/JGgY-nBmkyB8WRp8vcoBLlNMQ5U=/fit-in/200x150/filters:strip_icc()/pic5666597.jpg",
-   "image": "https://cf.geekdo-images.com/PhjygpWSo-0labGrPBMyyg__original/img/mZzaBAEEJpMlHWWmC0R6Su0OibQ=/0x0/filters:format(jpeg)/pic5666597.jpg",
-   "cover": "covers/316554.webp",
-   "expansions": [
-    342031
-   ]
-  },
-  {
-   "id": 172225,
-   "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Exploding Kittens",
-   "expands": [],
-   "year": 2015,
-   "minPlayers": 2,
-   "maxPlayers": 5,
-   "minTime": 15,
-   "maxTime": 15,
-   "minAge": 7,
-   "rating": 6.1,
-   "weight": 1.1,
-   "categories": [
-    "Animals",
-    "Card Game",
-    "Comic Book / Strip",
-    "Humor"
-   ],
-   "mechanics": [
-    "Hand Management",
-    "Hot Potato",
-    "Player Elimination",
-    "Push Your Luck",
-    "Set Collection",
-    "Take That"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/N8bL53-pRU7zaXDTrEaYrw__small/img/3tH4pIc1Udzkd0tXc6MgVQ59BC0=/fit-in/200x150/filters:strip_icc()/pic2691976.png",
-   "image": "https://cf.geekdo-images.com/N8bL53-pRU7zaXDTrEaYrw__original/img/0ciN1VZYifUd0qIDO0e8cGXmiss=/0x0/filters:format(png)/pic2691976.png",
-   "cover": "covers/172225.webp",
-   "expansions": []
-  },
-  {
-   "id": 302723,
-   "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Forgotten Waters",
-   "expands": [],
-   "year": 2020,
-   "minPlayers": 3,
-   "maxPlayers": 7,
-   "minTime": 120,
-   "maxTime": 240,
-   "minAge": 14,
-   "rating": 7.7,
-   "weight": 2.1,
-   "categories": [
-    "Adventure",
-    "Exploration",
-    "Fantasy",
-    "Nautical",
-    "Pirates",
-    "Travel"
-   ],
-   "mechanics": [
-    "Dice Rolling",
-    "Events",
-    "Narrative Choice / Paragraph",
-    "Scenario / Mission / Campaign Game",
-    "Semi-Cooperative Game",
-    "Stat Check Resolution",
-    "Storytelling",
-    "Worker Placement"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/gLnzfyJio2MYbG9J-uQSiQ__small/img/Th5Wf0ynMEA14i06HUSqzz-8g24=/fit-in/200x150/filters:strip_icc()/pic5253984.jpg",
-   "image": "https://cf.geekdo-images.com/gLnzfyJio2MYbG9J-uQSiQ__original/img/WIqdfw845duHlpr9d5QvzPuHpGI=/0x0/filters:format(jpeg)/pic5253984.jpg",
-   "cover": "covers/302723.webp",
-   "expansions": []
-  },
-  {
-   "id": 258308,
-   "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Fuji",
-   "expands": [],
-   "year": 2018,
+   "year": 2014,
    "minPlayers": 2,
    "maxPlayers": 4,
    "minTime": 30,
-   "maxTime": 45,
-   "minAge": 10,
-   "rating": 6.6,
-   "weight": 2.2,
-   "categories": [
-    "Dice"
-   ],
-   "mechanics": [
-    "Communication Limits",
-    "Cooperative Game",
-    "Dice Rolling",
-    "Grid Movement",
-    "Variable Player Powers"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/XBPqlJiKWc6cf0OjkKF2pA__small/img/EdTNS7IKcSQuTjXBeWWOsolxNtI=/fit-in/200x150/filters:strip_icc()/pic4264971.jpg",
-   "image": "https://cf.geekdo-images.com/XBPqlJiKWc6cf0OjkKF2pA__original/img/B7v35g4VjInyc4xStwcDI4sCIhk=/0x0/filters:format(jpeg)/pic4264971.jpg",
-   "cover": "covers/258308.webp",
-   "expansions": []
-  },
-  {
-   "id": 158600,
-   "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Hanamikoji",
-   "expands": [],
-   "year": 2013,
-   "minPlayers": 2,
-   "maxPlayers": 2,
-   "minTime": 15,
-   "maxTime": 15,
+   "maxTime": 30,
    "minAge": 10,
    "rating": 7.4,
-   "weight": 1.7,
+   "weight": 1.8,
    "categories": [
     "Card Game",
-    "Medieval"
+    "Economic",
+    "Renaissance"
    ],
    "mechanics": [
-    "Area Majority / Influence",
-    "Force Commitment",
-    "Hand Management",
-    "I Cut, You Choose",
-    "Lane Battler",
+    "Contracts",
     "Open Drafting",
-    "Race"
+    "Race",
+    "Set Collection"
    ],
-   "thumbnail": "https://cf.geekdo-images.com/uiVZ7QVfRFQx3EBG8eDU8w__small/img/SUy42NMiK5gx-kLqmV47drIxEU0=/fit-in/200x150/filters:strip_icc()/pic6339446.png",
-   "image": "https://cf.geekdo-images.com/uiVZ7QVfRFQx3EBG8eDU8w__original/img/tLBrF40IDpARzoiUor4wwUvWXgY=/0x0/filters:format(png)/pic6339446.png",
-   "cover": "covers/158600.webp",
+   "thumbnail": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__small/img/KKU_42Uswt4tKCpf1zY5kTzgr-g=/fit-in/200x150/filters:strip_icc()/pic8234167.png",
+   "image": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__original/img/rqcUdtu_N4v-SpI96XVmpYHnJww=/0x0/filters:format(png)/pic8234167.png",
+   "cover": "covers/148228.webp",
    "expansions": []
   },
   {
-   "id": 195314,
+   "id": 12346,
    "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Herbaceous",
+   "name": "Spooky Stairs",
+   "edition": null,
+   "languages": [],
+   "originalName": "Spooky Stairs",
    "expands": [],
-   "year": 2017,
-   "minPlayers": 1,
-   "maxPlayers": 4,
-   "minTime": 15,
-   "maxTime": 20,
-   "minAge": 8,
-   "rating": 7,
-   "weight": 1.2,
-   "categories": [
-    "Card Game",
-    "Print & Play"
-   ],
-   "mechanics": [
-    "Push Your Luck",
-    "Set Collection",
-    "Solo / Solitaire Game"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/0HHqYFhJvOwk8Z0Dt-EvTA__small/img/EwiBLR6QywbISk0aGe-Vya4zXws=/fit-in/200x150/filters:strip_icc()/pic7083274.jpg",
-   "image": "https://cf.geekdo-images.com/0HHqYFhJvOwk8Z0Dt-EvTA__original/img/PUZECnFJTnvhRL48lpUzR5TR48w=/0x0/filters:format(jpeg)/pic7083274.jpg",
-   "cover": "covers/195314.webp",
-   "expansions": []
-  },
-  {
-   "id": 1245,
-   "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Isis & Osiris",
-   "expands": [],
-   "year": 2001,
+   "year": 2003,
    "minPlayers": 2,
    "maxPlayers": 4,
    "minTime": 10,
-   "maxTime": 20,
-   "minAge": 7,
-   "rating": 5.8,
-   "weight": 1.3,
+   "maxTime": 15,
+   "minAge": 4,
+   "rating": 6.4,
+   "weight": 1.1,
    "categories": [
-    "Abstract Strategy",
+    "Children's Game",
+    "Fantasy",
     "Memory"
    ],
    "mechanics": [
-    "Tile Placement"
+    "Memory",
+    "Roll / Spin and Move"
    ],
-   "thumbnail": "https://cf.geekdo-images.com/eMiKA_1zqSZ9B55jitsMaA__small/img/mxEquxd3t-nUWTrJKxkAVHg4dPs=/fit-in/200x150/filters:strip_icc()/pic296563.jpg",
-   "image": "https://cf.geekdo-images.com/eMiKA_1zqSZ9B55jitsMaA__original/img/GnqCWNHeYJsZ1XfbI9BtQxnVNqc=/0x0/filters:format(jpeg)/pic296563.jpg",
-   "cover": "covers/1245.webp",
+   "thumbnail": "https://cf.geekdo-images.com/KUmLqbY7PCjkWnO6s58gJA__small/img/1t3v01NBEAB6zQdEPEly_97yFYc=/fit-in/200x150/filters:strip_icc()/pic2034782.jpg",
+   "image": "https://cf.geekdo-images.com/KUmLqbY7PCjkWnO6s58gJA__original/img/umABWmm_EME2RTgV_nIAV0hZKt0=/0x0/filters:format(jpeg)/pic2034782.jpg",
+   "cover": "covers/12346.webp",
    "expansions": []
   },
   {
-   "id": 39953,
+   "id": 63268,
    "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "A Game of Thrones: The Card Game",
+   "name": "Spot it!",
+   "edition": null,
+   "languages": [],
+   "originalName": "Spot it!",
    "expands": [],
-   "year": 2008,
+   "year": 2009,
    "minPlayers": 2,
-   "maxPlayers": 4,
-   "minTime": 60,
-   "maxTime": 120,
-   "minAge": 12,
-   "rating": 6.8,
-   "weight": 3.3,
+   "maxPlayers": 8,
+   "minTime": 15,
+   "maxTime": 15,
+   "minAge": 6,
+   "rating": 6.5,
+   "weight": 1,
    "categories": [
     "Card Game",
-    "Collectible Components",
-    "Fantasy",
-    "Fighting",
-    "Negotiation",
-    "Novel-based"
+    "Children's Game",
+    "Educational",
+    "Party Game",
+    "Real-time",
+    "Sports"
    ],
    "mechanics": [
-    "Hand Management",
-    "Open Drafting",
-    "Simultaneous Action Selection",
-    "Variable Player Powers"
+    "Hot Potato",
+    "Pattern Recognition",
+    "Speed Matching"
    ],
-   "thumbnail": "https://cf.geekdo-images.com/UYVMaIHPZRLqnUAhftKxRA__small/img/k2TIUD7Ss7R-5KxUXrBdlWzFi04=/fit-in/200x150/filters:strip_icc()/pic1195948.jpg",
-   "image": "https://cf.geekdo-images.com/UYVMaIHPZRLqnUAhftKxRA__original/img/E0Xftkk3QAg2udADece6aDzUqvg=/0x0/filters:format(jpeg)/pic1195948.jpg",
-   "cover": "covers/39953.webp",
-   "expansions": [
-    41811,
-    56954
-   ]
-  },
-  {
-   "id": 169255,
-   "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "A Game of Thrones: The Card Game (Second Edition)",
-   "expands": [],
-   "year": 2015,
-   "minPlayers": 2,
-   "maxPlayers": 4,
-   "minTime": 60,
-   "maxTime": 120,
-   "minAge": 14,
-   "rating": 7.5,
-   "weight": 3.5,
-   "categories": [
-    "Bluffing",
-    "Card Game",
-    "Collectible Components",
-    "Fantasy",
-    "Fighting",
-    "Negotiation",
-    "Novel-based",
-    "Political"
-   ],
-   "mechanics": [
-    "Alliances",
-    "Deck Construction",
-    "Hand Management",
-    "Open Drafting",
-    "Race",
-    "Simultaneous Action Selection",
-    "Take That",
-    "Turn Order: Stat-Based",
-    "Variable Player Powers"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/2gP4Uti9RPquZVlweeapLw__small/img/fe1ELDopk_qSeiDruI0hs8nmzSQ=/fit-in/200x150/filters:strip_icc()/pic2783386.jpg",
-   "image": "https://cf.geekdo-images.com/2gP4Uti9RPquZVlweeapLw__original/img/BBz4zQ1fTrQtAs_lr39MF6ia-Og=/0x0/filters:format(jpeg)/pic2783386.jpg",
-   "cover": "covers/169255.webp",
-   "expansions": [
-    294384,
-    279766,
-    236435,
-    201277,
-    245349,
-    217960
-   ]
+   "thumbnail": "https://cf.geekdo-images.com/hqDT4HbEb2eNCyMOeiGj-g__small/img/ZNgW2QhLjYpVltWHy3LyJqstnow=/fit-in/200x150/filters:strip_icc()/pic6477003.png",
+   "image": "https://cf.geekdo-images.com/hqDT4HbEb2eNCyMOeiGj-g__original/img/6w3wjI3YZOWa8XLxoKQqg3XnbN0=/0x0/filters:format(png)/pic6477003.png",
+   "cover": "covers/63268.webp",
+   "expansions": []
   },
   {
    "id": 253684,
    "expansion": false,
-   "name": "Spanish edition",
+   "name": "Spring Meadow",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
@@ -7708,9 +8286,93 @@
    "expansions": []
   },
   {
+   "id": 166384,
+   "expansion": false,
+   "name": "Spyfall",
+   "edition": "Zacatrus Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Spyfall",
+   "expands": [],
+   "year": 2014,
+   "minPlayers": 3,
+   "maxPlayers": 8,
+   "minTime": 15,
+   "maxTime": 15,
+   "minAge": 13,
+   "rating": 6.7,
+   "weight": 1.2,
+   "categories": [
+    "Bluffing",
+    "Deduction",
+    "Humor",
+    "Party Game",
+    "Spies / Secret Agents"
+   ],
+   "mechanics": [
+    "Acting",
+    "Communication Limits",
+    "Memory",
+    "Role Playing",
+    "Roles with Asymmetric Information",
+    "Targeted Clues",
+    "Traitor Game",
+    "Voting"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/Ehx72XRdSeQHISVXcZVnHg__small/img/sPJVWjzGcEpiseZGdoD6HNR9nRI=/fit-in/200x150/filters:strip_icc()/pic2453926.jpg",
+   "image": "https://cf.geekdo-images.com/Ehx72XRdSeQHISVXcZVnHg__original/img/bI3PgKtvAGiD59QYya-pqasF_tk=/0x0/filters:format(jpeg)/pic2453926.jpg",
+   "cover": "covers/166384.webp",
+   "expansions": []
+  },
+  {
+   "id": 147020,
+   "expansion": false,
+   "name": "Star Realms",
+   "edition": "Spanish first edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Star Realms",
+   "expands": [],
+   "year": 2014,
+   "minPlayers": 2,
+   "maxPlayers": 2,
+   "minTime": 20,
+   "maxTime": 20,
+   "minAge": 12,
+   "rating": 7.5,
+   "weight": 1.9,
+   "categories": [
+    "Card Game",
+    "Fighting",
+    "Science Fiction"
+   ],
+   "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Hand Management",
+    "Income",
+    "Multi-Use Cards",
+    "Open Drafting",
+    "Player Elimination",
+    "Set Collection",
+    "Tags",
+    "Take That",
+    "Variable Set-up"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/EsJqPL5CB_TMt0MYL-lnVg__small/img/s_CE1b1XXUnYj9auTPhLrvkNsYA=/fit-in/200x150/filters:strip_icc()/pic1903816.jpg",
+   "image": "https://cf.geekdo-images.com/EsJqPL5CB_TMt0MYL-lnVg__original/img/QXgamCDRuBoRJyU1PQjeh58Pvr8=/0x0/filters:format(jpeg)/pic1903816.jpg",
+   "cover": "covers/147020.webp",
+   "expansions": [
+    158957
+   ]
+  },
+  {
    "id": 182631,
    "expansion": false,
-   "name": "Spanish edition",
+   "name": "Star Realms: Colony Wars",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
@@ -7742,9 +8404,44 @@
    "expansions": []
   },
   {
+   "id": 230253,
+   "expansion": false,
+   "name": "Star Realms: Frontiers",
+   "edition": null,
+   "languages": [],
+   "originalName": "Star Realms: Frontiers",
+   "expands": [],
+   "year": 2018,
+   "minPlayers": 1,
+   "maxPlayers": 4,
+   "minTime": 20,
+   "maxTime": 45,
+   "minAge": 12,
+   "rating": 7.9,
+   "weight": 1.9,
+   "categories": [
+    "Card Game",
+    "Fighting",
+    "Science Fiction"
+   ],
+   "mechanics": [
+    "Cooperative Game",
+    "Deck, Bag, and Pool Building",
+    "Open Drafting",
+    "Player Elimination",
+    "Solo / Solitaire Game",
+    "Take That"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/-CogwvQ7V19RQH0tE6msFw__small/img/mcqeVvpTU9wcnJXkJcVceZv4Z8s=/fit-in/200x150/filters:strip_icc()/pic4171533.png",
+   "image": "https://cf.geekdo-images.com/-CogwvQ7V19RQH0tE6msFw__original/img/mRZ48c_emFwHzpeFIW9PBi8huQc=/0x0/filters:format(png)/pic4171533.png",
+   "cover": "covers/230253.webp",
+   "expansions": []
+  },
+  {
    "id": 158957,
    "expansion": true,
-   "name": "Spanish edition",
+   "name": "Star Realms: Gambit Set",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
@@ -7784,7 +8481,8 @@
   {
    "id": 164153,
    "expansion": false,
-   "name": "Spanish edition",
+   "name": "Star Wars: Imperial Assault",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
@@ -7834,9 +8532,51 @@
    ]
   },
   {
+   "id": 181690,
+   "expansion": true,
+   "name": "Star Wars: Imperial Assault – Echo Base Troopers Ally Pack",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Star Wars: Imperial Assault – Echo Base Troopers Ally Pack",
+   "expands": [
+    164153,
+    181621
+   ],
+   "year": 2015,
+   "minPlayers": 2,
+   "maxPlayers": 5,
+   "minTime": 90,
+   "maxTime": 120,
+   "minAge": 12,
+   "rating": 7.8,
+   "weight": 1.8,
+   "categories": [
+    "Expansion for Base-game",
+    "Adventure",
+    "Exploration",
+    "Miniatures",
+    "Movies / TV / Radio theme",
+    "Science Fiction"
+   ],
+   "mechanics": [
+    "Dice Rolling",
+    "Grid Movement",
+    "Modular Board",
+    "Role Playing"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/VVTrrAsEXGXNaTEu8DRm4A__small/img/QvG8vs9Etfs8kH2QkBW4-CpSrq0=/fit-in/200x150/filters:strip_icc()/pic2786298.jpg",
+   "image": "https://cf.geekdo-images.com/VVTrrAsEXGXNaTEu8DRm4A__original/img/4bBiSDQNi8eacPsJPs0plwkllzo=/0x0/filters:format(jpeg)/pic2786298.jpg",
+   "cover": "covers/181690.webp",
+   "expansions": [],
+   "baseId": 164153
+  },
+  {
    "id": 226839,
    "expansion": true,
-   "name": "Spanish edition",
+   "name": "Star Wars: Imperial Assault – Heart of the Empire",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
@@ -7871,54 +8611,14 @@
    "baseId": 164153
   },
   {
-   "id": 194897,
-   "expansion": true,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Star Wars: Imperial Assault – The Bespin Gambit",
-   "expands": [
-    164153
-   ],
-   "year": 2016,
-   "minPlayers": 2,
-   "maxPlayers": 5,
-   "minTime": 60,
-   "maxTime": 120,
-   "minAge": 14,
-   "rating": 8.3,
-   "weight": 3.3,
-   "categories": [
-    "Expansion for Base-game",
-    "Adventure",
-    "Fighting",
-    "Miniatures",
-    "Movies / TV / Radio theme",
-    "Science Fiction",
-    "Wargame"
-   ],
-   "mechanics": [
-    "Dice Rolling",
-    "Grid Movement",
-    "Modular Board",
-    "Role Playing",
-    "Team-Based Game"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/yhvM4DYxDSUjrNmRTmVokQ__small/img/FIMZzJtqHHq2hIUWk91Knw0hkkc=/fit-in/200x150/filters:strip_icc()/pic3013556.jpg",
-   "image": "https://cf.geekdo-images.com/yhvM4DYxDSUjrNmRTmVokQ__original/img/WZUNuWMlkXL_2gYtwlAiLvviGBk=/0x0/filters:format(jpeg)/pic3013556.jpg",
-   "cover": "covers/194897.webp",
-   "expansions": [],
-   "baseId": 164153
-  },
-  {
    "id": 205900,
    "expansion": true,
-   "name": "Spanish edition",
+   "name": "Star Wars: Imperial Assault – Jabba's Realm",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
-   "originalName": "Star Wars: Imperial Assault – Jabba&#039;s Realm",
+   "originalName": "Star Wars: Imperial Assault – Jabba's Realm",
    "expands": [
     164153
    ],
@@ -7952,7 +8652,8 @@
   {
    "id": 181621,
    "expansion": true,
-   "name": "Spanish edition",
+   "name": "Star Wars: Imperial Assault – Return to Hoth",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
@@ -7992,49 +8693,52 @@
    "baseId": 164153
   },
   {
-   "id": 181690,
+   "id": 194897,
    "expansion": true,
-   "name": "Spanish edition",
+   "name": "Star Wars: Imperial Assault – The Bespin Gambit",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
-   "originalName": "Star Wars: Imperial Assault – Echo Base Troopers Ally Pack",
+   "originalName": "Star Wars: Imperial Assault – The Bespin Gambit",
    "expands": [
-    164153,
-    181621
+    164153
    ],
-   "year": 2015,
+   "year": 2016,
    "minPlayers": 2,
    "maxPlayers": 5,
-   "minTime": 90,
+   "minTime": 60,
    "maxTime": 120,
-   "minAge": 12,
-   "rating": 7.8,
-   "weight": 1.8,
+   "minAge": 14,
+   "rating": 8.3,
+   "weight": 3.3,
    "categories": [
     "Expansion for Base-game",
     "Adventure",
-    "Exploration",
+    "Fighting",
     "Miniatures",
     "Movies / TV / Radio theme",
-    "Science Fiction"
+    "Science Fiction",
+    "Wargame"
    ],
    "mechanics": [
     "Dice Rolling",
     "Grid Movement",
     "Modular Board",
-    "Role Playing"
+    "Role Playing",
+    "Team-Based Game"
    ],
-   "thumbnail": "https://cf.geekdo-images.com/VVTrrAsEXGXNaTEu8DRm4A__small/img/QvG8vs9Etfs8kH2QkBW4-CpSrq0=/fit-in/200x150/filters:strip_icc()/pic2786298.jpg",
-   "image": "https://cf.geekdo-images.com/VVTrrAsEXGXNaTEu8DRm4A__original/img/4bBiSDQNi8eacPsJPs0plwkllzo=/0x0/filters:format(jpeg)/pic2786298.jpg",
-   "cover": "covers/181690.webp",
+   "thumbnail": "https://cf.geekdo-images.com/yhvM4DYxDSUjrNmRTmVokQ__small/img/FIMZzJtqHHq2hIUWk91Knw0hkkc=/fit-in/200x150/filters:strip_icc()/pic3013556.jpg",
+   "image": "https://cf.geekdo-images.com/yhvM4DYxDSUjrNmRTmVokQ__original/img/WZUNuWMlkXL_2gYtwlAiLvviGBk=/0x0/filters:format(jpeg)/pic3013556.jpg",
+   "cover": "covers/194897.webp",
    "expansions": [],
    "baseId": 164153
   },
   {
    "id": 175211,
    "expansion": true,
-   "name": "Spanish edition",
+   "name": "Star Wars: Imperial Assault – Twin Shadows",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
@@ -8070,9 +8774,224 @@
    "baseId": 164153
   },
   {
+   "id": 271896,
+   "expansion": false,
+   "name": "Star Wars: Outer Rim",
+   "edition": null,
+   "languages": [],
+   "originalName": "Star Wars: Outer Rim",
+   "expands": [],
+   "year": 2019,
+   "minPlayers": 1,
+   "maxPlayers": 4,
+   "minTime": 120,
+   "maxTime": 180,
+   "minAge": 14,
+   "rating": 7.8,
+   "weight": 2.6,
+   "categories": [
+    "Adventure",
+    "Exploration",
+    "Movies / TV / Radio theme",
+    "Science Fiction",
+    "Space Exploration"
+   ],
+   "mechanics": [
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "Modular Board",
+    "Narrative Choice / Paragraph",
+    "Pick-up and Deliver",
+    "Point to Point Movement",
+    "Race",
+    "Solo / Solitaire Game",
+    "Take That",
+    "Trading",
+    "Variable Player Powers"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/RjwAj6hw5aEMGvosEA12gw__small/img/Ri6aOjHVFhgu_xK_xuBoCOCck-A=/fit-in/200x150/filters:strip_icc()/pic5879810.jpg",
+   "image": "https://cf.geekdo-images.com/RjwAj6hw5aEMGvosEA12gw__original/img/jQUkqrDd0lOX6IRGq5Cbj1junL4=/0x0/filters:format(jpeg)/pic5879810.jpg",
+   "cover": "covers/271896.webp",
+   "expansions": []
+  },
+  {
+   "id": 413533,
+   "expansion": false,
+   "name": "Stickers",
+   "edition": null,
+   "languages": [],
+   "originalName": "Stickers",
+   "expands": [],
+   "year": 2024,
+   "minPlayers": 2,
+   "maxPlayers": 4,
+   "minTime": 15,
+   "maxTime": 30,
+   "minAge": 8,
+   "rating": 7.4,
+   "weight": 1.5,
+   "categories": [
+    "Animals",
+    "Card Game"
+   ],
+   "mechanics": [
+    "Area Majority / Influence",
+    "Hand Management",
+    "Legacy Game",
+    "Set Collection"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/_ydjwSoC0HTWJ5J6CM-bYg__small/img/2ocLfOg7RtujGdxXNfbtxm9mNeY=/fit-in/200x150/filters:strip_icc()/pic8394716.jpg",
+   "image": "https://cf.geekdo-images.com/_ydjwSoC0HTWJ5J6CM-bYg__original/img/yNAkVRwesvU0JlNP4KdrVsKBRqU=/0x0/filters:format(jpeg)/pic8394716.jpg",
+   "cover": "covers/413533.webp",
+   "expansions": []
+  },
+  {
+   "id": 34635,
+   "expansion": false,
+   "name": "Stone Age",
+   "edition": null,
+   "languages": [],
+   "originalName": "Stone Age",
+   "expands": [],
+   "year": 2008,
+   "minPlayers": 2,
+   "maxPlayers": 4,
+   "minTime": 60,
+   "maxTime": 90,
+   "minAge": 10,
+   "rating": 7.5,
+   "weight": 2.5,
+   "categories": [
+    "Dice",
+    "Economic",
+    "Prehistoric"
+   ],
+   "mechanics": [
+    "Action Retrieval",
+    "Contracts",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Increase Value of Unchosen Resources",
+    "Set Collection",
+    "Turn Order: Progressive",
+    "Worker Placement"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/elmZegVZ6gp4_5izUgxGQQ__small/img/MXq3DEKWIozO-PmB4S64BiE5fd0=/fit-in/200x150/filters:strip_icc()/pic1632539.jpg",
+   "image": "https://cf.geekdo-images.com/elmZegVZ6gp4_5izUgxGQQ__original/img/cR92Dm6yQ3Lgxt1yR81zUb0ooqQ=/0x0/filters:format(jpeg)/pic1632539.jpg",
+   "cover": "covers/34635.webp",
+   "expansions": []
+  },
+  {
+   "id": 439680,
+   "expansion": false,
+   "name": "Successió",
+   "edition": null,
+   "languages": [],
+   "originalName": "Successió",
+   "expands": [],
+   "year": 2024,
+   "minPlayers": 3,
+   "maxPlayers": 8,
+   "minTime": 60,
+   "maxTime": 120,
+   "minAge": 12,
+   "rating": 8.9,
+   "weight": null,
+   "categories": [
+    "Card Game",
+    "Educational",
+    "Medieval",
+    "Party Game"
+   ],
+   "mechanics": [
+    "Role Playing",
+    "Storytelling"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/J6XY47BLvBL_QIBkIxKiCg__small/img/v79VppqNnAYM0S9S5opnTT4kL58=/fit-in/200x150/filters:strip_icc()/pic8720977.jpg",
+   "image": "https://cf.geekdo-images.com/J6XY47BLvBL_QIBkIxKiCg__original/img/Vr_cKtjceggDf1qRpe88OOTNlwI=/0x0/filters:format(jpeg)/pic8720977.jpg",
+   "cover": "covers/439680.webp",
+   "expansions": []
+  },
+  {
+   "id": 147747,
+   "expansion": false,
+   "name": "Super Fantasy: Ugly Snouts Assault",
+   "edition": null,
+   "languages": [],
+   "originalName": "Super Fantasy: Ugly Snouts Assault",
+   "expands": [],
+   "year": 2013,
+   "minPlayers": 1,
+   "maxPlayers": 6,
+   "minTime": 90,
+   "maxTime": 90,
+   "minAge": 8,
+   "rating": 6.8,
+   "weight": 2.4,
+   "categories": [
+    "Exploration",
+    "Fantasy",
+    "Fighting",
+    "Humor"
+   ],
+   "mechanics": [
+    "Cooperative Game",
+    "Dice Rolling",
+    "Grid Movement",
+    "Modular Board",
+    "Role Playing",
+    "Team-Based Game",
+    "Variable Player Powers"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/BZTVFsrnFyb3imDXtbNkvg__small/img/rbvS4BLzZb5ByjNsRNsmOsaI-8w=/fit-in/200x150/filters:strip_icc()/pic1831699.jpg",
+   "image": "https://cf.geekdo-images.com/BZTVFsrnFyb3imDXtbNkvg__original/img/ALbL2jMBlDdiv0aOafNC_46ulnM=/0x0/filters:format(jpeg)/pic1831699.jpg",
+   "cover": "covers/147747.webp",
+   "expansions": []
+  },
+  {
+   "id": 2653,
+   "expansion": false,
+   "name": "Survive: Escape from Atlantis!",
+   "edition": null,
+   "languages": [],
+   "originalName": "Survive: Escape from Atlantis!",
+   "expands": [],
+   "year": 1982,
+   "minPlayers": 2,
+   "maxPlayers": 4,
+   "minTime": 45,
+   "maxTime": 60,
+   "minAge": 8,
+   "rating": 7.3,
+   "weight": 1.7,
+   "categories": [
+    "Adventure",
+    "Animals",
+    "Bluffing",
+    "Nautical"
+   ],
+   "mechanics": [
+    "Area Majority / Influence",
+    "Dice Rolling",
+    "Grid Movement",
+    "Hexagon Grid",
+    "Map Reduction",
+    "Memory",
+    "Modular Board",
+    "Movement Points",
+    "Secret Unit Deployment",
+    "Take That"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/0M2ck50-GanxBWfOHUZ64A__small/img/6ffKBS6bTCKgCmH7zdHJIxcU8ZA=/fit-in/200x150/filters:strip_icc()/pic1300182.png",
+   "image": "https://cf.geekdo-images.com/0M2ck50-GanxBWfOHUZ64A__original/img/5VKS6zuDQlHBQcTcDNRNFYu-7Bg=/0x0/filters:format(png)/pic1300182.png",
+   "cover": "covers/2653.webp",
+   "expansions": []
+  },
+  {
    "id": 192291,
    "expansion": false,
-   "name": "Spanish edition",
+   "name": "Sushi Go Party!",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
@@ -8106,9 +9025,76 @@
    "expansions": []
   },
   {
+   "id": 348821,
+   "expansion": false,
+   "name": "Synthesis",
+   "edition": null,
+   "languages": [],
+   "originalName": "Synthesis",
+   "expands": [],
+   "year": 2021,
+   "minPlayers": 2,
+   "maxPlayers": 6,
+   "minTime": 20,
+   "maxTime": 30,
+   "minAge": 8,
+   "rating": 6.6,
+   "weight": null,
+   "categories": [
+    "Card Game",
+    "Children's Game",
+    "Negotiation"
+   ],
+   "mechanics": [
+    "Hand Management",
+    "Race",
+    "Set Collection",
+    "Take That"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/q5_OvpWDS0xMLlpL-_jKng__small/img/a7G7oOxGMFduA7zZ0T-OHxv7d8M=/fit-in/200x150/filters:strip_icc()/pic6444682.jpg",
+   "image": "https://cf.geekdo-images.com/q5_OvpWDS0xMLlpL-_jKng__original/img/KDEjv8vC8jgo9SDWSXEaCoIMy5c=/0x0/filters:format(jpeg)/pic6444682.jpg",
+   "cover": "covers/348821.webp",
+   "expansions": []
+  },
+  {
+   "id": 253664,
+   "expansion": false,
+   "name": "Taco Cat Goat Cheese Pizza",
+   "edition": null,
+   "languages": [],
+   "originalName": "Taco Cat Goat Cheese Pizza",
+   "expands": [],
+   "year": 2018,
+   "minPlayers": 2,
+   "maxPlayers": 8,
+   "minTime": 10,
+   "maxTime": 30,
+   "minAge": 8,
+   "rating": 6.4,
+   "weight": 1,
+   "categories": [
+    "Action / Dexterity",
+    "Card Game",
+    "Party Game",
+    "Real-time"
+   ],
+   "mechanics": [
+    "Interrupts",
+    "Pattern Recognition",
+    "Race",
+    "Real-Time",
+    "Speed Matching"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/GHrnr-Khb0LvBU_QkrC_qA__small/img/pFt03CkI8uo3rOi4E7_ZrZfSmIM=/fit-in/200x150/filters:strip_icc()/pic7192024.png",
+   "image": "https://cf.geekdo-images.com/GHrnr-Khb0LvBU_QkrC_qA__original/img/1BR5aHWIz_v4ki-YB2IiMuS-uIs=/0x0/filters:format(png)/pic7192024.png",
+   "cover": "covers/253664.webp",
+   "expansions": []
+  },
+  {
    "id": 25261,
    "expansion": false,
-   "name": "Spanish edition",
+   "name": "Tannhäuser",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
@@ -8142,9 +9128,40 @@
    "expansions": []
   },
   {
+   "id": 335609,
+   "expansion": false,
+   "name": "TEN",
+   "edition": null,
+   "languages": [],
+   "originalName": "TEN",
+   "expands": [],
+   "year": 2021,
+   "minPlayers": 1,
+   "maxPlayers": 5,
+   "minTime": 15,
+   "maxTime": 30,
+   "minAge": 10,
+   "rating": 7,
+   "weight": 1.5,
+   "categories": [
+    "Card Game"
+   ],
+   "mechanics": [
+    "Auction / Bidding",
+    "Auction: Once Around",
+    "Push Your Luck",
+    "Set Collection"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/74OIxWD8fvpVGILu7s5I0g__small/img/pDsxBxqBHtML4GYSskmpGJ4qp3o=/fit-in/200x150/filters:strip_icc()/pic6109559.png",
+   "image": "https://cf.geekdo-images.com/74OIxWD8fvpVGILu7s5I0g__original/img/nJV7yhQ49Y0AxSoq3Z0ML3ZFg8Y=/0x0/filters:format(png)/pic6109559.png",
+   "cover": "covers/335609.webp",
+   "expansions": []
+  },
+  {
    "id": 167791,
    "expansion": false,
-   "name": "Spanish edition",
+   "name": "Terraforming Mars",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
@@ -8190,40 +9207,40 @@
    "expansions": []
   },
   {
-   "id": 220738,
+   "id": 20028,
    "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Topito",
+   "name": "The Chronicles of Narnia The Lion, The Witch and The Wardrobe Game",
+   "edition": null,
+   "languages": [],
+   "originalName": "The Chronicles of Narnia The Lion, The Witch and The Wardrobe Game",
    "expands": [],
-   "year": 2017,
-   "minPlayers": 2,
+   "year": 2005,
+   "minPlayers": null,
    "maxPlayers": 4,
-   "minTime": 15,
-   "maxTime": 15,
-   "minAge": 6,
-   "rating": 6.6,
+   "minTime": null,
+   "maxTime": null,
+   "minAge": 8,
+   "rating": 4.6,
    "weight": 1.2,
    "categories": [
-    "Action / Dexterity",
-    "Animals",
-    "Children&#039;s Game"
+    "Children's Game",
+    "Fantasy",
+    "Movies / TV / Radio theme",
+    "Novel-based"
    ],
    "mechanics": [
-    "Pattern Building",
-    "Stacking and Balancing"
+    "Roll / Spin and Move"
    ],
-   "thumbnail": "https://cf.geekdo-images.com/wYb7M6O3Ap4CX1EyG-7P1g__small/img/_xyJSdaSGVEwuSJrLJSdAeNXhoY=/fit-in/200x150/filters:strip_icc()/pic3750973.jpg",
-   "image": "https://cf.geekdo-images.com/wYb7M6O3Ap4CX1EyG-7P1g__original/img/4L4Ggpy7BhMIHpmONEE7HgTx95Y=/0x0/filters:format(jpeg)/pic3750973.jpg",
-   "cover": "covers/220738.webp",
+   "thumbnail": "https://cf.geekdo-images.com/mr7BoAIbcQLxotQUcXgpMQ__small/img/4pFhfcasPLsBM6c1bjddKZngK1k=/fit-in/200x150/filters:strip_icc()/pic97331.jpg",
+   "image": "https://cf.geekdo-images.com/mr7BoAIbcQLxotQUcXgpMQ__original/img/CRDfDWIvcabGjN-xNxh1sanF6Dk=/0x0/filters:format(jpeg)/pic97331.jpg",
+   "cover": "covers/20028.webp",
    "expansions": []
   },
   {
    "id": 284083,
    "expansion": false,
-   "name": "Spanish edition",
+   "name": "The Crew: The Quest for Planet Nine",
+   "edition": "Spanish edition",
    "languages": [
     "Spanish"
    ],
@@ -8255,308 +9272,249 @@
    "expansions": []
   },
   {
-   "id": 266192,
+   "id": 171668,
    "expansion": false,
-   "name": "Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Wingspan",
+   "name": "The Grizzled",
+   "edition": null,
+   "languages": [],
+   "originalName": "The Grizzled",
    "expands": [],
-   "year": 2019,
-   "minPlayers": 1,
-   "maxPlayers": 5,
-   "minTime": 40,
-   "maxTime": 70,
-   "minAge": 10,
-   "rating": 8,
-   "weight": 2.5,
-   "categories": [
-    "Animals",
-    "Card Game",
-    "Educational",
-    "Environmental"
-   ],
-   "mechanics": [
-    "Action Queue",
-    "Dice Rolling",
-    "End Game Bonuses",
-    "Hand Management",
-    "Open Drafting",
-    "Set Collection",
-    "Solo / Solitaire Game",
-    "Turn Order: Progressive"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__small/img/VNToqgS2-pOGU6MuvIkMPKn_y-s=/fit-in/200x150/filters:strip_icc()/pic4458123.jpg",
-   "image": "https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__original/img/cI782Zis9cT66j2MjSHKJGnFPNw=/0x0/filters:format(jpeg)/pic4458123.jpg",
-   "cover": "covers/266192.webp",
-   "expansions": [
-    300580
-   ]
-  },
-  {
-   "id": 40692,
-   "expansion": false,
-   "name": "Spanish edition 2009",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Small World",
-   "expands": [],
-   "year": 2009,
+   "year": 2015,
    "minPlayers": 2,
    "maxPlayers": 5,
-   "minTime": 40,
-   "maxTime": 80,
-   "minAge": 8,
-   "rating": 7.2,
-   "weight": 2.3,
-   "categories": [
-    "Fantasy",
-    "Fighting",
-    "Territory Building"
-   ],
-   "mechanics": [
-    "Area Majority / Influence",
-    "Area Movement",
-    "Dice Rolling",
-    "Hidden Victory Points",
-    "Increase Value of Unchosen Resources",
-    "Variable Player Powers",
-    "Variable Set-up",
-    "Victory Points as a Resource"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/aoPM07XzoceB-RydLh08zA__small/img/o3Bw9heVDJRgPYlI_PksCvLAgnM=/fit-in/200x150/filters:strip_icc()/pic428828.jpg",
-   "image": "https://cf.geekdo-images.com/aoPM07XzoceB-RydLh08zA__original/img/bYLzrwZO9u-3h2wyU-PHc8aTOY4=/0x0/filters:format(jpeg)/pic428828.jpg",
-   "cover": "covers/40692.webp",
-   "expansions": []
-  },
-  {
-   "id": 223040,
-   "expansion": false,
-   "name": "Spanish edition 2019",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Fantasy Realms",
-   "expands": [],
-   "year": 2017,
-   "minPlayers": 2,
-   "maxPlayers": 6,
-   "minTime": 20,
-   "maxTime": 20,
+   "minTime": 30,
+   "maxTime": 30,
    "minAge": 14,
-   "rating": 7.5,
-   "weight": 1.8,
-   "categories": [
-    "Card Game",
-    "Fantasy"
-   ],
-   "mechanics": [
-    "End Game Bonuses",
-    "Hand Management",
-    "Open Drafting",
-    "Set Collection",
-    "Tags"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/A7IOpPt-lHrMYsbRmxXWdQ__small/img/XoD3fXgApfY7-dfYyFeE6FVkbfY=/fit-in/200x150/filters:strip_icc()/pic6177962.jpg",
-   "image": "https://cf.geekdo-images.com/A7IOpPt-lHrMYsbRmxXWdQ__original/img/kaYIVoFZkbWe0z80bvcqJdFCNlo=/0x0/filters:format(jpeg)/pic6177962.jpg",
-   "cover": "covers/223040.webp",
-   "expansions": []
-  },
-  {
-   "id": 65673,
-   "expansion": false,
-   "name": "Spanish first edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Masques",
-   "expands": [],
-   "year": 2010,
-   "minPlayers": 2,
-   "maxPlayers": 4,
-   "minTime": 45,
-   "maxTime": 45,
-   "minAge": 13,
-   "rating": 6.5,
+   "rating": 7.1,
    "weight": 2,
    "categories": [
     "Card Game",
-    "Political",
-    "Renaissance"
-   ],
-   "mechanics": [
-    "Area Majority / Influence",
-    "Hand Management",
-    "Memory",
-    "Open Drafting"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/quaemf_3BbcU80zC4-Yz_w__small/img/J2qfqe5iKNKD0yA8VkJ_YFwXaWw=/fit-in/200x150/filters:strip_icc()/pic3090551.jpg",
-   "image": "https://cf.geekdo-images.com/quaemf_3BbcU80zC4-Yz_w__original/img/ANbC0OjD_gjoVad5sbTAUIBdvHE=/0x0/filters:format(jpeg)/pic3090551.jpg",
-   "cover": "covers/65673.webp",
-   "expansions": []
-  },
-  {
-   "id": 147020,
-   "expansion": false,
-   "name": "Spanish first edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Star Realms",
-   "expands": [],
-   "year": 2014,
-   "minPlayers": 2,
-   "maxPlayers": 2,
-   "minTime": 20,
-   "maxTime": 20,
-   "minAge": 12,
-   "rating": 7.5,
-   "weight": 1.9,
-   "categories": [
-    "Card Game",
-    "Fighting",
-    "Science Fiction"
-   ],
-   "mechanics": [
-    "Deck, Bag, and Pool Building",
-    "Delayed Purchase",
-    "Hand Management",
-    "Income",
-    "Multi-Use Cards",
-    "Open Drafting",
-    "Player Elimination",
-    "Set Collection",
-    "Tags",
-    "Take That",
-    "Variable Set-up"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/EsJqPL5CB_TMt0MYL-lnVg__small/img/s_CE1b1XXUnYj9auTPhLrvkNsYA=/fit-in/200x150/filters:strip_icc()/pic1903816.jpg",
-   "image": "https://cf.geekdo-images.com/EsJqPL5CB_TMt0MYL-lnVg__original/img/QXgamCDRuBoRJyU1PQjeh58Pvr8=/0x0/filters:format(jpeg)/pic1903816.jpg",
-   "cover": "covers/147020.webp",
-   "expansions": [
-    158957
-   ]
-  },
-  {
-   "id": 147151,
-   "expansion": false,
-   "name": "Spanish second edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Concept",
-   "expands": [],
-   "year": 2013,
-   "minPlayers": 4,
-   "maxPlayers": 12,
-   "minTime": 40,
-   "maxTime": 40,
-   "minAge": 10,
-   "rating": 6.7,
-   "weight": 1.4,
-   "categories": [
-    "Deduction",
-    "Party Game",
-    "Word Game"
+    "World War I"
    ],
    "mechanics": [
     "Communication Limits",
-    "Race",
-    "Team-Based Game"
+    "Cooperative Game",
+    "Hand Management",
+    "Move Through Deck",
+    "Push Your Luck",
+    "Variable Player Powers"
    ],
-   "thumbnail": "https://cf.geekdo-images.com/hHFs0_KRoW_FJ0cMIVgZcw__small/img/1MmGQvJVNw8TA7eWAJ8oIK-ZENc=/fit-in/200x150/filters:strip_icc()/pic4991925.jpg",
-   "image": "https://cf.geekdo-images.com/hHFs0_KRoW_FJ0cMIVgZcw__original/img/vbR7Wrdlq4fPcwUE1Ck9CowlJHY=/0x0/filters:format(jpeg)/pic4991925.jpg",
-   "cover": "covers/147151.webp",
+   "thumbnail": "https://cf.geekdo-images.com/5JuQCtSAeSZpAL3WgWdwow__small/img/XcI-3g0sVumt8DsaMaBGrwftIRw=/fit-in/200x150/filters:strip_icc()/pic3719610.png",
+   "image": "https://cf.geekdo-images.com/5JuQCtSAeSZpAL3WgWdwow__original/img/hn5gRpKVlmB3Ds9gIxD7k2SrVt4=/0x0/filters:format(png)/pic3719610.png",
+   "cover": "covers/171668.webp",
    "expansions": []
   },
   {
-   "id": 244521,
+   "id": 339906,
    "expansion": false,
-   "name": "Spanish second edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Quacks",
+   "name": "The Hunger",
+   "edition": null,
+   "languages": [],
+   "originalName": "The Hunger",
    "expands": [],
-   "year": 2018,
+   "year": 2021,
    "minPlayers": 2,
-   "maxPlayers": 4,
-   "minTime": 45,
-   "maxTime": 45,
-   "minAge": 10,
-   "rating": 7.8,
-   "weight": 1.9,
+   "maxPlayers": 6,
+   "minTime": 60,
+   "maxTime": 60,
+   "minAge": 12,
+   "rating": 7,
+   "weight": 2.4,
    "categories": [
-    "Fantasy"
+    "Card Game",
+    "Horror"
    ],
    "mechanics": [
-    "Catch the Leader",
+    "Contracts",
     "Deck, Bag, and Pool Building",
-    "Delayed Purchase",
-    "Dice Rolling",
-    "Die Icon Resolution",
-    "Events",
-    "Neighbor Scope",
+    "End Game Bonuses",
+    "Increase Value of Unchosen Resources",
+    "Movement Points",
+    "Open Drafting",
     "Push Your Luck",
-    "Score-and-Reset Game",
-    "Simultaneous Action Selection",
+    "Set Collection",
     "Track Movement",
-    "Variable Set-up"
+    "Turn Order: Stat-Based"
    ],
-   "thumbnail": "https://cf.geekdo-images.com/B1bLRWzTASZ-xx9NoAE79A__small/img/deG3pr-ORZ3JrGvQA-oQNrwh0l0=/fit-in/200x150/filters:strip_icc()/pic8780293.png",
-   "image": "https://cf.geekdo-images.com/B1bLRWzTASZ-xx9NoAE79A__original/img/HulJk6gFzp_bxl0wzc2XEMq8NLM=/0x0/filters:format(png)/pic8780293.png",
-   "cover": "covers/244521.webp",
+   "thumbnail": "https://cf.geekdo-images.com/P6xRtuVTPwR148SP4oIXGQ__small/img/BQeGzaIeQo--PHdB8r9aoP4UHmA=/fit-in/200x150/filters:strip_icc()/pic6218039.jpg",
+   "image": "https://cf.geekdo-images.com/P6xRtuVTPwR148SP4oIXGQ__original/img/ivfJXcTwNCdEcYj8XjsFbnV2UHY=/0x0/filters:format(jpeg)/pic6218039.jpg",
+   "cover": "covers/339906.webp",
    "expansions": []
   },
   {
-   "id": 12333,
+   "id": 27634,
    "expansion": false,
-   "name": "Spanish second edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Twilight Struggle",
+   "name": "The Lord of the Rings Board Game",
+   "edition": null,
+   "languages": [],
+   "originalName": "The Lord of the Rings Board Game",
    "expands": [],
-   "year": 2005,
+   "year": 1996,
    "minPlayers": 2,
    "maxPlayers": 2,
-   "minTime": 120,
-   "maxTime": 180,
-   "minAge": 13,
-   "rating": 8.2,
-   "weight": 3.6,
+   "minTime": 90,
+   "maxTime": 90,
+   "minAge": 8,
+   "rating": 6.9,
+   "weight": null,
    "categories": [
-    "Modern Warfare",
-    "Political",
-    "Wargame"
+    "Fantasy",
+    "Humor",
+    "Novel-based"
    ],
    "mechanics": [
-    "Action / Event",
-    "Advantage Token",
-    "Area Majority / Influence",
-    "Campaign / Battle Card Driven",
-    "Dice Rolling",
-    "Events",
-    "Hand Management",
-    "Simulation",
-    "Simultaneous Action Selection",
-    "Stat Check Resolution",
-    "Sudden Death Ending",
-    "Tug of War",
-    "Variable Player Powers",
-    "Variable Set-up"
+    "Roll / Spin and Move"
    ],
-   "thumbnail": "https://cf.geekdo-images.com/pNCiUUphnoeWOYfsWq0kng__small/img/p7alNkNy8Avm8UISmhYHCiMz5bE=/fit-in/200x150/filters:strip_icc()/pic3530661.jpg",
-   "image": "https://cf.geekdo-images.com/pNCiUUphnoeWOYfsWq0kng__original/img/Iae47UtAd_RXVd5tJ3YzbDHOv4E=/0x0/filters:format(jpeg)/pic3530661.jpg",
-   "cover": "covers/12333.webp",
+   "thumbnail": "https://cf.geekdo-images.com/0tvyTe2wQaz4kOITbMi0KQ__small/img/9bsjAASgVPpu5l8T5dverUTuwnk=/fit-in/200x150/filters:strip_icc()/pic8219231.gif",
+   "image": "https://cf.geekdo-images.com/0tvyTe2wQaz4kOITbMi0KQ__original/img/EUQQfHBtRIjZi9nFAGdJV8lqXig=/0x0/filters:format(gif)/pic8219231.gif",
+   "cover": "covers/27634.webp",
    "expansions": []
+  },
+  {
+   "id": 130912,
+   "expansion": false,
+   "name": "The Lord of the Rings Dice Building Game",
+   "edition": null,
+   "languages": [],
+   "originalName": "The Lord of the Rings Dice Building Game",
+   "expands": [],
+   "year": 2013,
+   "minPlayers": 2,
+   "maxPlayers": 4,
+   "minTime": 30,
+   "maxTime": 30,
+   "minAge": 14,
+   "rating": 5.6,
+   "weight": 2.2,
+   "categories": [
+    "Dice",
+    "Fantasy",
+    "Movies / TV / Radio theme",
+    "Novel-based"
+   ],
+   "mechanics": [
+    "Cooperative Game",
+    "Deck, Bag, and Pool Building",
+    "Dice Rolling"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/PLzF4eiTw7wIzcRIP2gA8g__small/img/_YGUSA9yGJHjAaM-Hh26_HmuXvs=/fit-in/200x150/filters:strip_icc()/pic1624163.jpg",
+   "image": "https://cf.geekdo-images.com/PLzF4eiTw7wIzcRIP2gA8g__original/img/L23y2J1l5h7BYUpmQmA19imcM-g=/0x0/filters:format(jpeg)/pic1624163.jpg",
+   "cover": "covers/130912.webp",
+   "expansions": []
+  },
+  {
+   "id": 41916,
+   "expansion": false,
+   "name": "The Magic Labyrinth",
+   "edition": null,
+   "languages": [],
+   "originalName": "The Magic Labyrinth",
+   "expands": [],
+   "year": 2009,
+   "minPlayers": 2,
+   "maxPlayers": 4,
+   "minTime": 20,
+   "maxTime": 30,
+   "minAge": 6,
+   "rating": 6.8,
+   "weight": 1.2,
+   "categories": [
+    "Children's Game",
+    "Fantasy",
+    "Maze",
+    "Memory"
+   ],
+   "mechanics": [
+    "Dice Rolling",
+    "Grid Movement",
+    "Memory",
+    "Network and Route Building",
+    "Roll / Spin and Move"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/XdRFJ8oqpUnDSN4AnIO5KA__small/img/Aop_DugN6rEE_v0PKOsm0fxEC6w=/fit-in/200x150/filters:strip_icc()/pic6961974.jpg",
+   "image": "https://cf.geekdo-images.com/XdRFJ8oqpUnDSN4AnIO5KA__original/img/eVitrOg_vW3GVRI5vHxmDCy4H3s=/0x0/filters:format(jpeg)/pic6961974.jpg",
+   "cover": "covers/41916.webp",
+   "expansions": []
+  },
+  {
+   "id": 227224,
+   "expansion": false,
+   "name": "The Red Cathedral",
+   "edition": null,
+   "languages": [],
+   "originalName": "The Red Cathedral",
+   "expands": [],
+   "year": 2020,
+   "minPlayers": 1,
+   "maxPlayers": 4,
+   "minTime": 80,
+   "maxTime": 80,
+   "minAge": 10,
+   "rating": 7.7,
+   "weight": 2.8,
+   "categories": [
+    "Dice",
+    "Economic"
+   ],
+   "mechanics": [
+    "Area Majority / Influence",
+    "Contracts",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Rondel",
+    "Solo / Solitaire Game",
+    "Victory Points as a Resource"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/-PuiCnbxlBzMSjnUegp9AQ__small/img/CKamYUPlBDXav4A1AEqMRy976fY=/fit-in/200x150/filters:strip_icc()/pic5556025.jpg",
+   "image": "https://cf.geekdo-images.com/-PuiCnbxlBzMSjnUegp9AQ__original/img/hH1AwTR4fdtYY_cO8IYp1-I8dhE=/0x0/filters:format(jpeg)/pic5556025.jpg",
+   "cover": "covers/227224.webp",
+   "expansions": [
+    359747
+   ]
+  },
+  {
+   "id": 359747,
+   "expansion": true,
+   "name": "The Red Cathedral: Contractors",
+   "edition": null,
+   "languages": [],
+   "originalName": "The Red Cathedral: Contractors",
+   "expands": [
+    227224
+   ],
+   "year": 2022,
+   "minPlayers": 1,
+   "maxPlayers": 4,
+   "minTime": 60,
+   "maxTime": 90,
+   "minAge": 10,
+   "rating": 7.9,
+   "weight": 2.9,
+   "categories": [
+    "Expansion for Base-game",
+    "Dice",
+    "Economic"
+   ],
+   "mechanics": [
+    "Area Majority / Influence",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Rondel",
+    "Solo / Solitaire Game",
+    "Victory Points as a Resource",
+    "Worker Placement"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/Bn-hEtfnpC2kfa0IrC-51g__small/img/5Di6ev_7MUZe4x2yk2wAxRg6Q7I=/fit-in/200x150/filters:strip_icc()/pic6780740.jpg",
+   "image": "https://cf.geekdo-images.com/Bn-hEtfnpC2kfa0IrC-51g__original/img/a8_e-XKlnnEKyQ1EP7C752kK92E=/0x0/filters:format(jpeg)/pic6780740.jpg",
+   "cover": "covers/359747.webp",
+   "expansions": [],
+   "baseId": 227224
   },
   {
    "id": 41114,
    "expansion": false,
-   "name": "Spanish/Portuguese second edition",
+   "name": "The Resistance",
+   "edition": "Spanish/Portuguese second edition",
    "languages": [
     "Portuguese",
     "Spanish"
@@ -8596,728 +9554,10 @@
    "expansions": []
   },
   {
-   "id": 3337,
-   "expansion": false,
-   "name": "Spanish/Portuguese/English edition",
-   "languages": [
-    "English",
-    "Portuguese",
-    "Spanish"
-   ],
-   "originalName": "Double Down",
-   "expands": [],
-   "year": 1993,
-   "minPlayers": 2,
-   "maxPlayers": 8,
-   "minTime": 30,
-   "maxTime": 30,
-   "minAge": 8,
-   "rating": 5.6,
-   "weight": 1.1,
-   "categories": [
-    "Card Game"
-   ],
-   "mechanics": [
-    "Player Elimination",
-    "Take That"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/3BBUXNm-ft9dPlK2JNdrcQ__small/img/Yg38VPcTmdcb3IEK0w7vsPS_Xnk=/fit-in/200x150/filters:strip_icc()/pic3989549.png",
-   "image": "https://cf.geekdo-images.com/3BBUXNm-ft9dPlK2JNdrcQ__original/img/k0PwJJ1vUbF6-oaTL5EjjWeubvQ=/0x0/filters:format(png)/pic3989549.png",
-   "cover": "covers/3337.webp",
-   "expansions": []
-  },
-  {
-   "id": 148228,
-   "expansion": false,
-   "name": "Splendor",
-   "languages": [],
-   "originalName": "Splendor",
-   "expands": [],
-   "year": 2014,
-   "minPlayers": 2,
-   "maxPlayers": 4,
-   "minTime": 30,
-   "maxTime": 30,
-   "minAge": 10,
-   "rating": 7.4,
-   "weight": 1.8,
-   "categories": [
-    "Card Game",
-    "Economic",
-    "Renaissance"
-   ],
-   "mechanics": [
-    "Contracts",
-    "Open Drafting",
-    "Race",
-    "Set Collection"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__small/img/KKU_42Uswt4tKCpf1zY5kTzgr-g=/fit-in/200x150/filters:strip_icc()/pic8234167.png",
-   "image": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__original/img/rqcUdtu_N4v-SpI96XVmpYHnJww=/0x0/filters:format(png)/pic8234167.png",
-   "cover": "covers/148228.webp",
-   "expansions": []
-  },
-  {
-   "id": 12346,
-   "expansion": false,
-   "name": "Spooky Stairs",
-   "languages": [],
-   "originalName": "Spooky Stairs",
-   "expands": [],
-   "year": 2003,
-   "minPlayers": 2,
-   "maxPlayers": 4,
-   "minTime": 10,
-   "maxTime": 15,
-   "minAge": 4,
-   "rating": 6.4,
-   "weight": 1.1,
-   "categories": [
-    "Children&#039;s Game",
-    "Fantasy",
-    "Memory"
-   ],
-   "mechanics": [
-    "Memory",
-    "Roll / Spin and Move"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/KUmLqbY7PCjkWnO6s58gJA__small/img/1t3v01NBEAB6zQdEPEly_97yFYc=/fit-in/200x150/filters:strip_icc()/pic2034782.jpg",
-   "image": "https://cf.geekdo-images.com/KUmLqbY7PCjkWnO6s58gJA__original/img/umABWmm_EME2RTgV_nIAV0hZKt0=/0x0/filters:format(jpeg)/pic2034782.jpg",
-   "cover": "covers/12346.webp",
-   "expansions": []
-  },
-  {
-   "id": 63268,
-   "expansion": false,
-   "name": "Spot it!",
-   "languages": [],
-   "originalName": "Spot it!",
-   "expands": [],
-   "year": 2009,
-   "minPlayers": 2,
-   "maxPlayers": 8,
-   "minTime": 15,
-   "maxTime": 15,
-   "minAge": 6,
-   "rating": 6.5,
-   "weight": 1,
-   "categories": [
-    "Card Game",
-    "Children&#039;s Game",
-    "Educational",
-    "Party Game",
-    "Real-time",
-    "Sports"
-   ],
-   "mechanics": [
-    "Hot Potato",
-    "Pattern Recognition",
-    "Speed Matching"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/hqDT4HbEb2eNCyMOeiGj-g__small/img/ZNgW2QhLjYpVltWHy3LyJqstnow=/fit-in/200x150/filters:strip_icc()/pic6477003.png",
-   "image": "https://cf.geekdo-images.com/hqDT4HbEb2eNCyMOeiGj-g__original/img/6w3wjI3YZOWa8XLxoKQqg3XnbN0=/0x0/filters:format(png)/pic6477003.png",
-   "cover": "covers/63268.webp",
-   "expansions": []
-  },
-  {
-   "id": 230253,
-   "expansion": false,
-   "name": "Star Realms: Frontiers",
-   "languages": [],
-   "originalName": "Star Realms: Frontiers",
-   "expands": [],
-   "year": 2018,
-   "minPlayers": 1,
-   "maxPlayers": 4,
-   "minTime": 20,
-   "maxTime": 45,
-   "minAge": 12,
-   "rating": 7.9,
-   "weight": 1.9,
-   "categories": [
-    "Card Game",
-    "Fighting",
-    "Science Fiction"
-   ],
-   "mechanics": [
-    "Cooperative Game",
-    "Deck, Bag, and Pool Building",
-    "Open Drafting",
-    "Player Elimination",
-    "Solo / Solitaire Game",
-    "Take That"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/-CogwvQ7V19RQH0tE6msFw__small/img/mcqeVvpTU9wcnJXkJcVceZv4Z8s=/fit-in/200x150/filters:strip_icc()/pic4171533.png",
-   "image": "https://cf.geekdo-images.com/-CogwvQ7V19RQH0tE6msFw__original/img/mRZ48c_emFwHzpeFIW9PBi8huQc=/0x0/filters:format(png)/pic4171533.png",
-   "cover": "covers/230253.webp",
-   "expansions": []
-  },
-  {
-   "id": 271896,
-   "expansion": false,
-   "name": "Star Wars: Outer Rim",
-   "languages": [],
-   "originalName": "Star Wars: Outer Rim",
-   "expands": [],
-   "year": 2019,
-   "minPlayers": 1,
-   "maxPlayers": 4,
-   "minTime": 120,
-   "maxTime": 180,
-   "minAge": 14,
-   "rating": 7.8,
-   "weight": 2.6,
-   "categories": [
-    "Adventure",
-    "Exploration",
-    "Movies / TV / Radio theme",
-    "Science Fiction",
-    "Space Exploration"
-   ],
-   "mechanics": [
-    "Dice Rolling",
-    "Die Icon Resolution",
-    "Modular Board",
-    "Narrative Choice / Paragraph",
-    "Pick-up and Deliver",
-    "Point to Point Movement",
-    "Race",
-    "Solo / Solitaire Game",
-    "Take That",
-    "Trading",
-    "Variable Player Powers"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/RjwAj6hw5aEMGvosEA12gw__small/img/Ri6aOjHVFhgu_xK_xuBoCOCck-A=/fit-in/200x150/filters:strip_icc()/pic5879810.jpg",
-   "image": "https://cf.geekdo-images.com/RjwAj6hw5aEMGvosEA12gw__original/img/jQUkqrDd0lOX6IRGq5Cbj1junL4=/0x0/filters:format(jpeg)/pic5879810.jpg",
-   "cover": "covers/271896.webp",
-   "expansions": []
-  },
-  {
-   "id": 413533,
-   "expansion": false,
-   "name": "Stickers",
-   "languages": [],
-   "originalName": "Stickers",
-   "expands": [],
-   "year": 2024,
-   "minPlayers": 2,
-   "maxPlayers": 4,
-   "minTime": 15,
-   "maxTime": 30,
-   "minAge": 8,
-   "rating": 7.4,
-   "weight": 1.5,
-   "categories": [
-    "Animals",
-    "Card Game"
-   ],
-   "mechanics": [
-    "Area Majority / Influence",
-    "Hand Management",
-    "Legacy Game",
-    "Set Collection"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/_ydjwSoC0HTWJ5J6CM-bYg__small/img/2ocLfOg7RtujGdxXNfbtxm9mNeY=/fit-in/200x150/filters:strip_icc()/pic8394716.jpg",
-   "image": "https://cf.geekdo-images.com/_ydjwSoC0HTWJ5J6CM-bYg__original/img/yNAkVRwesvU0JlNP4KdrVsKBRqU=/0x0/filters:format(jpeg)/pic8394716.jpg",
-   "cover": "covers/413533.webp",
-   "expansions": []
-  },
-  {
-   "id": 34635,
-   "expansion": false,
-   "name": "Stone Age",
-   "languages": [],
-   "originalName": "Stone Age",
-   "expands": [],
-   "year": 2008,
-   "minPlayers": 2,
-   "maxPlayers": 4,
-   "minTime": 60,
-   "maxTime": 90,
-   "minAge": 10,
-   "rating": 7.5,
-   "weight": 2.5,
-   "categories": [
-    "Dice",
-    "Economic",
-    "Prehistoric"
-   ],
-   "mechanics": [
-    "Action Retrieval",
-    "Contracts",
-    "Dice Rolling",
-    "End Game Bonuses",
-    "Increase Value of Unchosen Resources",
-    "Set Collection",
-    "Turn Order: Progressive",
-    "Worker Placement"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/elmZegVZ6gp4_5izUgxGQQ__small/img/MXq3DEKWIozO-PmB4S64BiE5fd0=/fit-in/200x150/filters:strip_icc()/pic1632539.jpg",
-   "image": "https://cf.geekdo-images.com/elmZegVZ6gp4_5izUgxGQQ__original/img/cR92Dm6yQ3Lgxt1yR81zUb0ooqQ=/0x0/filters:format(jpeg)/pic1632539.jpg",
-   "cover": "covers/34635.webp",
-   "expansions": []
-  },
-  {
-   "id": 439680,
-   "expansion": false,
-   "name": "Successió",
-   "languages": [],
-   "originalName": "Successió",
-   "expands": [],
-   "year": 2024,
-   "minPlayers": 3,
-   "maxPlayers": 8,
-   "minTime": 60,
-   "maxTime": 120,
-   "minAge": 12,
-   "rating": 8.9,
-   "weight": null,
-   "categories": [
-    "Card Game",
-    "Educational",
-    "Medieval",
-    "Party Game"
-   ],
-   "mechanics": [
-    "Role Playing",
-    "Storytelling"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/J6XY47BLvBL_QIBkIxKiCg__small/img/v79VppqNnAYM0S9S5opnTT4kL58=/fit-in/200x150/filters:strip_icc()/pic8720977.jpg",
-   "image": "https://cf.geekdo-images.com/J6XY47BLvBL_QIBkIxKiCg__original/img/Vr_cKtjceggDf1qRpe88OOTNlwI=/0x0/filters:format(jpeg)/pic8720977.jpg",
-   "cover": "covers/439680.webp",
-   "expansions": []
-  },
-  {
-   "id": 147747,
-   "expansion": false,
-   "name": "Super Fantasy: Ugly Snouts Assault",
-   "languages": [],
-   "originalName": "Super Fantasy: Ugly Snouts Assault",
-   "expands": [],
-   "year": 2013,
-   "minPlayers": 1,
-   "maxPlayers": 6,
-   "minTime": 90,
-   "maxTime": 90,
-   "minAge": 8,
-   "rating": 6.8,
-   "weight": 2.4,
-   "categories": [
-    "Exploration",
-    "Fantasy",
-    "Fighting",
-    "Humor"
-   ],
-   "mechanics": [
-    "Cooperative Game",
-    "Dice Rolling",
-    "Grid Movement",
-    "Modular Board",
-    "Role Playing",
-    "Team-Based Game",
-    "Variable Player Powers"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/BZTVFsrnFyb3imDXtbNkvg__small/img/rbvS4BLzZb5ByjNsRNsmOsaI-8w=/fit-in/200x150/filters:strip_icc()/pic1831699.jpg",
-   "image": "https://cf.geekdo-images.com/BZTVFsrnFyb3imDXtbNkvg__original/img/ALbL2jMBlDdiv0aOafNC_46ulnM=/0x0/filters:format(jpeg)/pic1831699.jpg",
-   "cover": "covers/147747.webp",
-   "expansions": []
-  },
-  {
-   "id": 2653,
-   "expansion": false,
-   "name": "Survive: Escape from Atlantis!",
-   "languages": [],
-   "originalName": "Survive: Escape from Atlantis!",
-   "expands": [],
-   "year": 1982,
-   "minPlayers": 2,
-   "maxPlayers": 4,
-   "minTime": 45,
-   "maxTime": 60,
-   "minAge": 8,
-   "rating": 7.3,
-   "weight": 1.7,
-   "categories": [
-    "Adventure",
-    "Animals",
-    "Bluffing",
-    "Nautical"
-   ],
-   "mechanics": [
-    "Area Majority / Influence",
-    "Dice Rolling",
-    "Grid Movement",
-    "Hexagon Grid",
-    "Map Reduction",
-    "Memory",
-    "Modular Board",
-    "Movement Points",
-    "Secret Unit Deployment",
-    "Take That"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/0M2ck50-GanxBWfOHUZ64A__small/img/6ffKBS6bTCKgCmH7zdHJIxcU8ZA=/fit-in/200x150/filters:strip_icc()/pic1300182.png",
-   "image": "https://cf.geekdo-images.com/0M2ck50-GanxBWfOHUZ64A__original/img/5VKS6zuDQlHBQcTcDNRNFYu-7Bg=/0x0/filters:format(png)/pic1300182.png",
-   "cover": "covers/2653.webp",
-   "expansions": []
-  },
-  {
-   "id": 348821,
-   "expansion": false,
-   "name": "Synthesis",
-   "languages": [],
-   "originalName": "Synthesis",
-   "expands": [],
-   "year": 2021,
-   "minPlayers": 2,
-   "maxPlayers": 6,
-   "minTime": 20,
-   "maxTime": 30,
-   "minAge": 8,
-   "rating": 6.6,
-   "weight": null,
-   "categories": [
-    "Card Game",
-    "Children&#039;s Game",
-    "Negotiation"
-   ],
-   "mechanics": [
-    "Hand Management",
-    "Race",
-    "Set Collection",
-    "Take That"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/q5_OvpWDS0xMLlpL-_jKng__small/img/a7G7oOxGMFduA7zZ0T-OHxv7d8M=/fit-in/200x150/filters:strip_icc()/pic6444682.jpg",
-   "image": "https://cf.geekdo-images.com/q5_OvpWDS0xMLlpL-_jKng__original/img/KDEjv8vC8jgo9SDWSXEaCoIMy5c=/0x0/filters:format(jpeg)/pic6444682.jpg",
-   "cover": "covers/348821.webp",
-   "expansions": []
-  },
-  {
-   "id": 253664,
-   "expansion": false,
-   "name": "Taco Cat Goat Cheese Pizza",
-   "languages": [],
-   "originalName": "Taco Cat Goat Cheese Pizza",
-   "expands": [],
-   "year": 2018,
-   "minPlayers": 2,
-   "maxPlayers": 8,
-   "minTime": 10,
-   "maxTime": 30,
-   "minAge": 8,
-   "rating": 6.4,
-   "weight": 1,
-   "categories": [
-    "Action / Dexterity",
-    "Card Game",
-    "Party Game",
-    "Real-time"
-   ],
-   "mechanics": [
-    "Interrupts",
-    "Pattern Recognition",
-    "Race",
-    "Real-Time",
-    "Speed Matching"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/GHrnr-Khb0LvBU_QkrC_qA__small/img/pFt03CkI8uo3rOi4E7_ZrZfSmIM=/fit-in/200x150/filters:strip_icc()/pic7192024.png",
-   "image": "https://cf.geekdo-images.com/GHrnr-Khb0LvBU_QkrC_qA__original/img/1BR5aHWIz_v4ki-YB2IiMuS-uIs=/0x0/filters:format(png)/pic7192024.png",
-   "cover": "covers/253664.webp",
-   "expansions": []
-  },
-  {
-   "id": 335609,
-   "expansion": false,
-   "name": "TEN",
-   "languages": [],
-   "originalName": "TEN",
-   "expands": [],
-   "year": 2021,
-   "minPlayers": 1,
-   "maxPlayers": 5,
-   "minTime": 15,
-   "maxTime": 30,
-   "minAge": 10,
-   "rating": 7,
-   "weight": 1.5,
-   "categories": [
-    "Card Game"
-   ],
-   "mechanics": [
-    "Auction / Bidding",
-    "Auction: Once Around",
-    "Push Your Luck",
-    "Set Collection"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/74OIxWD8fvpVGILu7s5I0g__small/img/pDsxBxqBHtML4GYSskmpGJ4qp3o=/fit-in/200x150/filters:strip_icc()/pic6109559.png",
-   "image": "https://cf.geekdo-images.com/74OIxWD8fvpVGILu7s5I0g__original/img/nJV7yhQ49Y0AxSoq3Z0ML3ZFg8Y=/0x0/filters:format(png)/pic6109559.png",
-   "cover": "covers/335609.webp",
-   "expansions": []
-  },
-  {
-   "id": 20028,
-   "expansion": false,
-   "name": "The Chronicles of Narnia The Lion, The Witch and The Wardrobe Game",
-   "languages": [],
-   "originalName": "The Chronicles of Narnia The Lion, The Witch and The Wardrobe Game",
-   "expands": [],
-   "year": 2005,
-   "minPlayers": null,
-   "maxPlayers": 4,
-   "minTime": null,
-   "maxTime": null,
-   "minAge": 8,
-   "rating": 4.6,
-   "weight": 1.2,
-   "categories": [
-    "Children&#039;s Game",
-    "Fantasy",
-    "Movies / TV / Radio theme",
-    "Novel-based"
-   ],
-   "mechanics": [
-    "Roll / Spin and Move"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/mr7BoAIbcQLxotQUcXgpMQ__small/img/4pFhfcasPLsBM6c1bjddKZngK1k=/fit-in/200x150/filters:strip_icc()/pic97331.jpg",
-   "image": "https://cf.geekdo-images.com/mr7BoAIbcQLxotQUcXgpMQ__original/img/CRDfDWIvcabGjN-xNxh1sanF6Dk=/0x0/filters:format(jpeg)/pic97331.jpg",
-   "cover": "covers/20028.webp",
-   "expansions": []
-  },
-  {
-   "id": 171668,
-   "expansion": false,
-   "name": "The Grizzled",
-   "languages": [],
-   "originalName": "The Grizzled",
-   "expands": [],
-   "year": 2015,
-   "minPlayers": 2,
-   "maxPlayers": 5,
-   "minTime": 30,
-   "maxTime": 30,
-   "minAge": 14,
-   "rating": 7.1,
-   "weight": 2,
-   "categories": [
-    "Card Game",
-    "World War I"
-   ],
-   "mechanics": [
-    "Communication Limits",
-    "Cooperative Game",
-    "Hand Management",
-    "Move Through Deck",
-    "Push Your Luck",
-    "Variable Player Powers"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/5JuQCtSAeSZpAL3WgWdwow__small/img/XcI-3g0sVumt8DsaMaBGrwftIRw=/fit-in/200x150/filters:strip_icc()/pic3719610.png",
-   "image": "https://cf.geekdo-images.com/5JuQCtSAeSZpAL3WgWdwow__original/img/hn5gRpKVlmB3Ds9gIxD7k2SrVt4=/0x0/filters:format(png)/pic3719610.png",
-   "cover": "covers/171668.webp",
-   "expansions": []
-  },
-  {
-   "id": 339906,
-   "expansion": false,
-   "name": "The Hunger",
-   "languages": [],
-   "originalName": "The Hunger",
-   "expands": [],
-   "year": 2021,
-   "minPlayers": 2,
-   "maxPlayers": 6,
-   "minTime": 60,
-   "maxTime": 60,
-   "minAge": 12,
-   "rating": 7,
-   "weight": 2.4,
-   "categories": [
-    "Card Game",
-    "Horror"
-   ],
-   "mechanics": [
-    "Contracts",
-    "Deck, Bag, and Pool Building",
-    "End Game Bonuses",
-    "Increase Value of Unchosen Resources",
-    "Movement Points",
-    "Open Drafting",
-    "Push Your Luck",
-    "Set Collection",
-    "Track Movement",
-    "Turn Order: Stat-Based"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/P6xRtuVTPwR148SP4oIXGQ__small/img/BQeGzaIeQo--PHdB8r9aoP4UHmA=/fit-in/200x150/filters:strip_icc()/pic6218039.jpg",
-   "image": "https://cf.geekdo-images.com/P6xRtuVTPwR148SP4oIXGQ__original/img/ivfJXcTwNCdEcYj8XjsFbnV2UHY=/0x0/filters:format(jpeg)/pic6218039.jpg",
-   "cover": "covers/339906.webp",
-   "expansions": []
-  },
-  {
-   "id": 27634,
-   "expansion": false,
-   "name": "The Lord of the Rings Board Game",
-   "languages": [],
-   "originalName": "The Lord of the Rings Board Game",
-   "expands": [],
-   "year": 1996,
-   "minPlayers": 2,
-   "maxPlayers": 2,
-   "minTime": 90,
-   "maxTime": 90,
-   "minAge": 8,
-   "rating": 6.9,
-   "weight": null,
-   "categories": [
-    "Fantasy",
-    "Humor",
-    "Novel-based"
-   ],
-   "mechanics": [
-    "Roll / Spin and Move"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/0tvyTe2wQaz4kOITbMi0KQ__small/img/9bsjAASgVPpu5l8T5dverUTuwnk=/fit-in/200x150/filters:strip_icc()/pic8219231.gif",
-   "image": "https://cf.geekdo-images.com/0tvyTe2wQaz4kOITbMi0KQ__original/img/EUQQfHBtRIjZi9nFAGdJV8lqXig=/0x0/filters:format(gif)/pic8219231.gif",
-   "cover": "covers/27634.webp",
-   "expansions": []
-  },
-  {
-   "id": 130912,
-   "expansion": false,
-   "name": "The Lord of the Rings Dice Building Game",
-   "languages": [],
-   "originalName": "The Lord of the Rings Dice Building Game",
-   "expands": [],
-   "year": 2013,
-   "minPlayers": 2,
-   "maxPlayers": 4,
-   "minTime": 30,
-   "maxTime": 30,
-   "minAge": 14,
-   "rating": 5.6,
-   "weight": 2.2,
-   "categories": [
-    "Dice",
-    "Fantasy",
-    "Movies / TV / Radio theme",
-    "Novel-based"
-   ],
-   "mechanics": [
-    "Cooperative Game",
-    "Deck, Bag, and Pool Building",
-    "Dice Rolling"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/PLzF4eiTw7wIzcRIP2gA8g__small/img/_YGUSA9yGJHjAaM-Hh26_HmuXvs=/fit-in/200x150/filters:strip_icc()/pic1624163.jpg",
-   "image": "https://cf.geekdo-images.com/PLzF4eiTw7wIzcRIP2gA8g__original/img/L23y2J1l5h7BYUpmQmA19imcM-g=/0x0/filters:format(jpeg)/pic1624163.jpg",
-   "cover": "covers/130912.webp",
-   "expansions": []
-  },
-  {
-   "id": 41916,
-   "expansion": false,
-   "name": "The Magic Labyrinth",
-   "languages": [],
-   "originalName": "The Magic Labyrinth",
-   "expands": [],
-   "year": 2009,
-   "minPlayers": 2,
-   "maxPlayers": 4,
-   "minTime": 20,
-   "maxTime": 30,
-   "minAge": 6,
-   "rating": 6.8,
-   "weight": 1.2,
-   "categories": [
-    "Children&#039;s Game",
-    "Fantasy",
-    "Maze",
-    "Memory"
-   ],
-   "mechanics": [
-    "Dice Rolling",
-    "Grid Movement",
-    "Memory",
-    "Network and Route Building",
-    "Roll / Spin and Move"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/XdRFJ8oqpUnDSN4AnIO5KA__small/img/Aop_DugN6rEE_v0PKOsm0fxEC6w=/fit-in/200x150/filters:strip_icc()/pic6961974.jpg",
-   "image": "https://cf.geekdo-images.com/XdRFJ8oqpUnDSN4AnIO5KA__original/img/eVitrOg_vW3GVRI5vHxmDCy4H3s=/0x0/filters:format(jpeg)/pic6961974.jpg",
-   "cover": "covers/41916.webp",
-   "expansions": []
-  },
-  {
-   "id": 227224,
-   "expansion": false,
-   "name": "The Red Cathedral",
-   "languages": [],
-   "originalName": "The Red Cathedral",
-   "expands": [],
-   "year": 2020,
-   "minPlayers": 1,
-   "maxPlayers": 4,
-   "minTime": 80,
-   "maxTime": 80,
-   "minAge": 10,
-   "rating": 7.7,
-   "weight": 2.8,
-   "categories": [
-    "Dice",
-    "Economic"
-   ],
-   "mechanics": [
-    "Area Majority / Influence",
-    "Contracts",
-    "Dice Rolling",
-    "End Game Bonuses",
-    "Rondel",
-    "Solo / Solitaire Game",
-    "Victory Points as a Resource"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/-PuiCnbxlBzMSjnUegp9AQ__small/img/CKamYUPlBDXav4A1AEqMRy976fY=/fit-in/200x150/filters:strip_icc()/pic5556025.jpg",
-   "image": "https://cf.geekdo-images.com/-PuiCnbxlBzMSjnUegp9AQ__original/img/hH1AwTR4fdtYY_cO8IYp1-I8dhE=/0x0/filters:format(jpeg)/pic5556025.jpg",
-   "cover": "covers/227224.webp",
-   "expansions": [
-    359747
-   ]
-  },
-  {
-   "id": 359747,
-   "expansion": true,
-   "name": "The Red Cathedral: Contractors",
-   "languages": [],
-   "originalName": "The Red Cathedral: Contractors",
-   "expands": [
-    227224
-   ],
-   "year": 2022,
-   "minPlayers": 1,
-   "maxPlayers": 4,
-   "minTime": 60,
-   "maxTime": 90,
-   "minAge": 10,
-   "rating": 7.9,
-   "weight": 2.9,
-   "categories": [
-    "Expansion for Base-game",
-    "Dice",
-    "Economic"
-   ],
-   "mechanics": [
-    "Area Majority / Influence",
-    "Dice Rolling",
-    "End Game Bonuses",
-    "Rondel",
-    "Solo / Solitaire Game",
-    "Victory Points as a Resource",
-    "Worker Placement"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/Bn-hEtfnpC2kfa0IrC-51g__small/img/5Di6ev_7MUZe4x2yk2wAxRg6Q7I=/fit-in/200x150/filters:strip_icc()/pic6780740.jpg",
-   "image": "https://cf.geekdo-images.com/Bn-hEtfnpC2kfa0IrC-51g__original/img/a8_e-XKlnnEKyQ1EP7C752kK92E=/0x0/filters:format(jpeg)/pic6780740.jpg",
-   "cover": "covers/359747.webp",
-   "expansions": [],
-   "baseId": 227224
-  },
-  {
    "id": 288182,
    "expansion": false,
    "name": "The Smog Riders: Showdown",
+   "edition": null,
    "languages": [],
    "originalName": "The Smog Riders: Showdown",
    "expands": [],
@@ -9344,9 +9584,10 @@
   {
    "id": 25821,
    "expansion": false,
-   "name": "The Werewolves of Miller&#039;s Hollow",
+   "name": "The Werewolves of Miller's Hollow",
+   "edition": null,
    "languages": [],
-   "originalName": "The Werewolves of Miller&#039;s Hollow",
+   "originalName": "The Werewolves of Miller's Hollow",
    "expands": [],
    "year": 2001,
    "minPlayers": 8,
@@ -9380,6 +9621,7 @@
    "id": 371942,
    "expansion": false,
    "name": "The White Castle",
+   "edition": null,
    "languages": [],
    "originalName": "The White Castle",
    "expands": [],
@@ -9425,6 +9667,7 @@
    "id": 420321,
    "expansion": true,
    "name": "The White Castle: Matcha",
+   "edition": null,
    "languages": [],
    "originalName": "The White Castle: Matcha",
    "expands": [
@@ -9461,6 +9704,7 @@
    "id": 424247,
    "expansion": false,
    "name": "The Zombie Paella",
+   "edition": null,
    "languages": [],
    "originalName": "The Zombie Paella",
    "expands": [],
@@ -9495,6 +9739,7 @@
    "id": 182028,
    "expansion": false,
    "name": "Through the Ages: A New Story of Civilization",
+   "edition": null,
    "languages": [],
    "originalName": "Through the Ages: A New Story of Civilization",
    "expands": [],
@@ -9530,6 +9775,7 @@
    "id": 377645,
    "expansion": false,
    "name": "Tic Dice Town",
+   "edition": null,
    "languages": [],
    "originalName": "Tic Dice Town",
    "expands": [],
@@ -9560,6 +9806,7 @@
    "id": 14996,
    "expansion": false,
    "name": "Ticket to Ride: Europe",
+   "edition": null,
    "languages": [],
    "originalName": "Ticket to Ride: Europe",
    "expands": [],
@@ -9593,6 +9840,7 @@
    "id": 218208,
    "expansion": false,
    "name": "Ticket to Ride: First Journey (Europe)",
+   "edition": null,
    "languages": [],
    "originalName": "Ticket to Ride: First Journey (Europe)",
    "expands": [],
@@ -9605,7 +9853,7 @@
    "rating": 7,
    "weight": 1.5,
    "categories": [
-    "Children&#039;s Game",
+    "Children's Game",
     "Trains"
    ],
    "mechanics": [
@@ -9619,9 +9867,42 @@
    "expansions": []
   },
   {
+   "id": 220738,
+   "expansion": false,
+   "name": "Topito",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Topito",
+   "expands": [],
+   "year": 2017,
+   "minPlayers": 2,
+   "maxPlayers": 4,
+   "minTime": 15,
+   "maxTime": 15,
+   "minAge": 6,
+   "rating": 6.6,
+   "weight": 1.2,
+   "categories": [
+    "Action / Dexterity",
+    "Animals",
+    "Children's Game"
+   ],
+   "mechanics": [
+    "Pattern Building",
+    "Stacking and Balancing"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/wYb7M6O3Ap4CX1EyG-7P1g__small/img/_xyJSdaSGVEwuSJrLJSdAeNXhoY=/fit-in/200x150/filters:strip_icc()/pic3750973.jpg",
+   "image": "https://cf.geekdo-images.com/wYb7M6O3Ap4CX1EyG-7P1g__original/img/4L4Ggpy7BhMIHpmONEE7HgTx95Y=/0x0/filters:format(jpeg)/pic3750973.jpg",
+   "cover": "covers/220738.webp",
+   "expansions": []
+  },
+  {
    "id": 288276,
    "expansion": false,
    "name": "Tough Calls: Dystopia",
+   "edition": null,
    "languages": [],
    "originalName": "Tough Calls: Dystopia",
    "expands": [],
@@ -9650,6 +9931,7 @@
    "id": 434654,
    "expansion": false,
    "name": "Toy Battle",
+   "edition": null,
    "languages": [],
    "originalName": "Toy Battle",
    "expands": [],
@@ -9679,6 +9961,7 @@
    "id": 318556,
    "expansion": false,
    "name": "Tucano",
+   "edition": null,
    "languages": [],
    "originalName": "Tucano",
    "expands": [],
@@ -9703,9 +9986,54 @@
    "expansions": []
   },
   {
+   "id": 12333,
+   "expansion": false,
+   "name": "Twilight Struggle",
+   "edition": "Spanish second edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Twilight Struggle",
+   "expands": [],
+   "year": 2005,
+   "minPlayers": 2,
+   "maxPlayers": 2,
+   "minTime": 120,
+   "maxTime": 180,
+   "minAge": 13,
+   "rating": 8.2,
+   "weight": 3.6,
+   "categories": [
+    "Modern Warfare",
+    "Political",
+    "Wargame"
+   ],
+   "mechanics": [
+    "Action / Event",
+    "Advantage Token",
+    "Area Majority / Influence",
+    "Campaign / Battle Card Driven",
+    "Dice Rolling",
+    "Events",
+    "Hand Management",
+    "Simulation",
+    "Simultaneous Action Selection",
+    "Stat Check Resolution",
+    "Sudden Death Ending",
+    "Tug of War",
+    "Variable Player Powers",
+    "Variable Set-up"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/pNCiUUphnoeWOYfsWq0kng__small/img/p7alNkNy8Avm8UISmhYHCiMz5bE=/fit-in/200x150/filters:strip_icc()/pic3530661.jpg",
+   "image": "https://cf.geekdo-images.com/pNCiUUphnoeWOYfsWq0kng__original/img/Iae47UtAd_RXVd5tJ3YzbDHOv4E=/0x0/filters:format(jpeg)/pic3530661.jpg",
+   "cover": "covers/12333.webp",
+   "expansions": []
+  },
+  {
    "id": 16986,
    "expansion": false,
    "name": "Ubongo",
+   "edition": null,
    "languages": [],
    "originalName": "Ubongo",
    "expands": [],
@@ -9736,6 +10064,7 @@
    "id": 245658,
    "expansion": false,
    "name": "Unicorn Fever",
+   "edition": null,
    "languages": [],
    "originalName": "Unicorn Fever",
    "expands": [],
@@ -9769,6 +10098,7 @@
    "id": 274637,
    "expansion": false,
    "name": "Unmatched: Battle of Legends, Volume One",
+   "edition": null,
    "languages": [],
    "originalName": "Unmatched: Battle of Legends, Volume One",
    "expands": [],
@@ -9805,6 +10135,7 @@
    "id": 2223,
    "expansion": false,
    "name": "UNO",
+   "edition": null,
    "languages": [],
    "originalName": "UNO",
    "expands": [],
@@ -9818,7 +10149,7 @@
    "weight": 1.1,
    "categories": [
     "Card Game",
-    "Children&#039;s Game",
+    "Children's Game",
     "Comic Book / Strip",
     "Movies / TV / Radio theme",
     "Number"
@@ -9838,6 +10169,7 @@
    "id": 133713,
    "expansion": false,
    "name": "Vem aí a Troika",
+   "edition": null,
    "languages": [],
    "originalName": "Vem aí a Troika",
    "expands": [],
@@ -9867,6 +10199,7 @@
    "id": 300936,
    "expansion": false,
    "name": "Via Magica",
+   "edition": null,
    "languages": [],
    "originalName": "Via Magica",
    "expands": [],
@@ -9896,6 +10229,7 @@
    "id": 180020,
    "expansion": false,
    "name": "Virus!",
+   "edition": null,
    "languages": [],
    "originalName": "Virus!",
    "expands": [],
@@ -9925,6 +10259,7 @@
    "id": 351540,
    "expansion": false,
    "name": "Walkie Talkie",
+   "edition": null,
    "languages": [],
    "originalName": "Walkie Talkie",
    "expands": [],
@@ -9954,6 +10289,7 @@
    "id": 260471,
    "expansion": true,
    "name": "Warhammer 40,000: Kill Team – Rogue Trader",
+   "edition": null,
    "languages": [],
    "originalName": "Warhammer 40,000: Kill Team – Rogue Trader",
    "expands": [
@@ -9986,6 +10322,7 @@
    "id": 119866,
    "expansion": false,
    "name": "Wings of Glory: WW1 Rules and Accessories Pack",
+   "edition": null,
    "languages": [],
    "originalName": "Wings of Glory: WW1 Rules and Accessories Pack",
    "expands": [],
@@ -10017,9 +10354,51 @@
    "expansions": []
   },
   {
+   "id": 266192,
+   "expansion": false,
+   "name": "Wingspan",
+   "edition": "Spanish edition",
+   "languages": [
+    "Spanish"
+   ],
+   "originalName": "Wingspan",
+   "expands": [],
+   "year": 2019,
+   "minPlayers": 1,
+   "maxPlayers": 5,
+   "minTime": 40,
+   "maxTime": 70,
+   "minAge": 10,
+   "rating": 8,
+   "weight": 2.5,
+   "categories": [
+    "Animals",
+    "Card Game",
+    "Educational",
+    "Environmental"
+   ],
+   "mechanics": [
+    "Action Queue",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Hand Management",
+    "Open Drafting",
+    "Set Collection",
+    "Solo / Solitaire Game",
+    "Turn Order: Progressive"
+   ],
+   "thumbnail": "https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__small/img/VNToqgS2-pOGU6MuvIkMPKn_y-s=/fit-in/200x150/filters:strip_icc()/pic4458123.jpg",
+   "image": "https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__original/img/cI782Zis9cT66j2MjSHKJGnFPNw=/0x0/filters:format(jpeg)/pic4458123.jpg",
+   "cover": "covers/266192.webp",
+   "expansions": [
+    300580
+   ]
+  },
+  {
    "id": 300580,
    "expansion": true,
    "name": "Wingspan: Oceania Expansion",
+   "edition": null,
    "languages": [],
    "originalName": "Wingspan: Oceania Expansion",
    "expands": [
@@ -10057,6 +10436,7 @@
    "id": 275817,
    "expansion": false,
    "name": "Yum Yum Island",
+   "edition": null,
    "languages": [],
    "originalName": "Yum Yum Island",
    "expands": [],
@@ -10070,7 +10450,7 @@
    "weight": 1,
    "categories": [
     "Action / Dexterity",
-    "Children&#039;s Game"
+    "Children's Game"
    ],
    "mechanics": [
     "Cooperative Game",
@@ -10085,6 +10465,7 @@
    "id": 354242,
    "expansion": false,
    "name": "Yuncos: El lado oscuro de la luz",
+   "edition": null,
    "languages": [],
    "originalName": "Yuncos: El lado oscuro de la luz",
    "expands": [],
@@ -10112,85 +10493,10 @@
    "expansions": []
   },
   {
-   "id": 131357,
-   "expansion": false,
-   "name": "Zacatrus Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Coup",
-   "expands": [],
-   "year": 2012,
-   "minPlayers": 2,
-   "maxPlayers": 6,
-   "minTime": 15,
-   "maxTime": 15,
-   "minAge": 13,
-   "rating": 7,
-   "weight": 1.4,
-   "categories": [
-    "Bluffing",
-    "Card Game",
-    "Deduction",
-    "Party Game",
-    "Political"
-   ],
-   "mechanics": [
-    "Betting and Bluffing",
-    "Hidden Roles",
-    "Memory",
-    "Player Elimination",
-    "Take That",
-    "Variable Player Powers"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__small/img/vuR_0PCX1w2EkjO_LbchOHZPOwU=/fit-in/200x150/filters:strip_icc()/pic2016054.jpg",
-   "image": "https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__original/img/ayAAWBK1rAEumARNmROsOtvqW-4=/0x0/filters:format(jpeg)/pic2016054.jpg",
-   "cover": "covers/131357.webp",
-   "expansions": []
-  },
-  {
-   "id": 166384,
-   "expansion": false,
-   "name": "Zacatrus Spanish edition",
-   "languages": [
-    "Spanish"
-   ],
-   "originalName": "Spyfall",
-   "expands": [],
-   "year": 2014,
-   "minPlayers": 3,
-   "maxPlayers": 8,
-   "minTime": 15,
-   "maxTime": 15,
-   "minAge": 13,
-   "rating": 6.7,
-   "weight": 1.2,
-   "categories": [
-    "Bluffing",
-    "Deduction",
-    "Humor",
-    "Party Game",
-    "Spies / Secret Agents"
-   ],
-   "mechanics": [
-    "Acting",
-    "Communication Limits",
-    "Memory",
-    "Role Playing",
-    "Roles with Asymmetric Information",
-    "Targeted Clues",
-    "Traitor Game",
-    "Voting"
-   ],
-   "thumbnail": "https://cf.geekdo-images.com/Ehx72XRdSeQHISVXcZVnHg__small/img/sPJVWjzGcEpiseZGdoD6HNR9nRI=/fit-in/200x150/filters:strip_icc()/pic2453926.jpg",
-   "image": "https://cf.geekdo-images.com/Ehx72XRdSeQHISVXcZVnHg__original/img/bI3PgKtvAGiD59QYya-pqasF_tk=/0x0/filters:format(jpeg)/pic2453926.jpg",
-   "cover": "covers/166384.webp",
-   "expansions": []
-  },
-  {
    "id": 424219,
    "expansion": false,
    "name": "Zenith",
+   "edition": null,
    "languages": [],
    "originalName": "Zenith",
    "expands": [],
@@ -10227,6 +10533,7 @@
    "id": 415197,
    "expansion": false,
    "name": "Ziggurat",
+   "edition": null,
    "languages": [],
    "originalName": "Ziggurat",
    "expands": [],
@@ -10258,6 +10565,7 @@
    "id": 2471,
    "expansion": false,
    "name": "Zombies!!!",
+   "edition": null,
    "languages": [],
    "originalName": "Zombies!!!",
    "expands": [],
@@ -10294,6 +10602,7 @@
    "id": 10167,
    "expansion": false,
    "name": "Zombies!!! 4: The End...",
+   "edition": null,
    "languages": [],
    "originalName": "Zombies!!! 4: The End...",
    "expands": [],
