@@ -211,7 +211,7 @@ const state = { q: "", type: new Set(["base"]), players: null, time: null, weigh
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const range = (a, b, u = "") => (a && b && a !== b ? `${a}–${b}${u}` : a || b ? `${a || b}${u}` : "—");
-const isCa = (g) => /catal[aà]n?/i.test(g.name);
+const isCa = (g) => (g.languages || []).includes("Catalan") || /catal[aà]n?/i.test(g.name);
 const clean = (n) => n.replace(/\s*\((?:[^()]*\b(?:edition|edició|edición)\b[^()]*)\)/gi, "").trim();
 const pips = (w) => { const n = w ? Math.max(1, Math.min(5, Math.round(w))) : 0; return Array.from({ length: 5 }, (_, i) => `<i class="${i < n ? "on" : ""}"></i>`).join(""); };
 const weightText = (w) => !w ? "Sense dades" : w < 1.5 ? "Molt fàcil" : w < 2.25 ? "Fàcil" : w < 3 ? "Mitjana" : w < 3.75 ? "Difícil" : "Molt difícil";
@@ -334,7 +334,7 @@ $("#openf").addEventListener("click", () => (matchMedia("(max-width:860px)").mat
 $("#closef").addEventListener("click", closeF); $("#applyf").addEventListener("click", () => { closeF(); window.scrollTo({ top: $("#tools").offsetTop }); });
 new IntersectionObserver(([e]) => $("#tools").classList.toggle("stuck", e.intersectionRatio < 1), { threshold: [1], rootMargin: "-1px 0px 0px 0px" }).observe($("#tools"));
 
-fetch("games.json").then((r) => r.json()).then((d) => {
+fetch("games.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
   all = d.games; byId = new Map(all.map((g) => [g.id, g]));
   const base = all.filter((g) => !g.expansion).length, exp = all.length - base, ca = all.filter(isCa).length;
   $("#nums").innerHTML = `<span>${base} jocs</span><span>${exp} expansions</span>${ca ? `<span>${ca} en català</span>` : ""}`;

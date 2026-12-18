@@ -30,9 +30,16 @@ async function get(path) {
 }
 
 console.log(`Llegint la col·lecció de ${USER}…`);
-const col = await get(`/collection?username=${USER}&own=1`);
-const owned = arr(col.items?.item).map((i) => ({ id: +i.objectid, expansion: i.subtype === "boardgameexpansion", name: typeof i.name === "object" ? i.name["#text"] : i.name }));
-const ownedName = new Map(owned.map((o) => [o.id, o.name])); // nom de l'edició que té el club (p. ex. "Codi secret")
+const col = await get(`/collection?username=${USER}&own=1&version=1`);
+// Amb version=1 BGG diu quina edició té el club: el seu nom (p. ex. "Codi secret") i els idiomes
+const owned = arr(col.items?.item).map((i) => {
+  const v = arr(i.version?.item)[0];
+  const vname = arr(v?.name).find((n) => n.type === "primary")?.value;
+  const langs = arr(v?.link).filter((l) => l.type === "language").map((l) => l.value);
+  return { id: +i.objectid, expansion: i.subtype === "boardgameexpansion", name: vname, languages: langs };
+});
+const ownedName = new Map(owned.map((o) => [o.id, o.name]));
+const ownedLangs = new Map(owned.map((o) => [o.id, o.languages]));
 console.log(`${owned.length} ítems. Llegint fitxes en blocs de 20…`);
 
 const games = [];
@@ -48,6 +55,7 @@ for (let i = 0; i < owned.length; i += 20) {
       id: +t.id,
       expansion: t.type === "boardgameexpansion",
       name: ownedName.get(+t.id) || (names.find((n) => n.type === "primary") || names[0])?.value,
+      languages: ownedLangs.get(+t.id) || [],
       originalName: (names.find((n) => n.type === "primary") || names[0])?.value,
       // per a una expansió: els jocs base que amplia (BGG ho marca amb inbound="true")
       expands: t.type === "boardgameexpansion" ? links.filter((l) => l.type === "boardgameexpansion" && l.inbound === "true").map((l) => +l.id) : [],
