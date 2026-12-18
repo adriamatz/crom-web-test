@@ -68,6 +68,8 @@ for (let i = 0; i < owned.length; i += 20) {
       minAge: +t.minage?.value || null,
       rating: +(+stats.average?.value || 0).toFixed(1) || null,
       weight: +(+stats.averageweight?.value || 0).toFixed(1) || null,
+      bayes: +(+stats.bayesaverage?.value || 0).toFixed(2) || null, // nota ponderada pels vots ("Geek rating")
+      votes: +stats.usersrated?.value || 0,
       categories: pick("boardgamecategory"),
       mechanics: pick("boardgamemechanic"),
       thumbnail: t.thumbnail || null,

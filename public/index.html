@@ -208,7 +208,7 @@ ${img(g) ? `<img loading="lazy" decoding="async" src="${esc(img(g))}" alt="">` :
 
 function shelves() {
   const top = (xs, n = 16) => xs.slice(0, n);
-  const byRating = (a, b) => (b.rating || 0) - (a.rating || 0);
+  const byRating = (a, b) => (b.bayes || 0) - (a.bayes || 0) || (b.rating || 0) - (a.rating || 0);
   const defs = [
     ["Per començar", "Fàcils d'explicar i que agraden a tothom", top(base.filter((g) => g.weight && g.weight < 2).sort(byRating))],
     ["Els preferits de BGG", "Els millor valorats de la col·lecció", top([...base].sort(byRating))],
@@ -249,7 +249,7 @@ function recommend(e) {
   if (w === "mid") list = list.filter((g) => g.weight >= 2.2 && g.weight < 3.2);
   if (w === "hard") list = list.filter((g) => g.weight >= 3.2);
   if (w === "kids") list = list.filter(kids);
-  list.sort((a, b) => (b.rating || 0) - (a.rating || 0));
+  list.sort((a, b) => (b.bayes || 0) - (a.bayes || 0) || (b.rating || 0) - (a.rating || 0));
   const tt = { 30: "mitja hora", 60: "una hora", 120: "dues hores", 9999: "tota la tarda" }[t];
   $("#rtitle").textContent = list.length ? `${list.length} jocs per a vosaltres` : "Cap joc amb aquestes condicions";
   $("#rsub").textContent = `${p === 8 ? "8 o més" : p} jugadors · ${tt}. Ordenats per nota a BGG.`;
@@ -267,7 +267,7 @@ function openGame(id) {
   $("#st").textContent = range(g.minTime, g.maxTime, " min");
   $("#sw").innerHTML = `${diamonds(g.weight)} <span style="font-size:13px;font-weight:600">${level(g.weight)}</span>`;
   $("#sa").textContent = g.minAge ? `+${g.minAge} anys` : "—";
-  $("#sr").textContent = g.rating || "—";
+  $("#sr").textContent = g.rating ? `${g.rating}${g.votes ? ` (${g.votes.toLocaleString("ca")} vots)` : ""}` : "—";
   const tags = (xs) => (xs?.length ? xs.map((x) => `<span class="tag">${esc(dec(x))}</span>`).join("") : '<span style="font-size:13px;color:var(--muted)">—</span>');
   $("#gcat").innerHTML = tags(g.categories); $("#gmech").innerHTML = tags(g.mechanics);
   const rel = g.baseId ? [byId.get(g.baseId), ...(byId.get(g.baseId)?.expansions || []).map((i) => byId.get(i))].filter((x) => x && x.id !== g.id) : (g.expansions || []).map((i) => byId.get(i)).filter(Boolean);
