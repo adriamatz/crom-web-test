@@ -1,7 +1,8 @@
 // Sincronitza la ludoteca del CROM amb BoardGameGeek (XML API2).
 // Ús: posa BGG_TOKEN al fitxer .env i executa `npm run sync`.
 // Genera public/games.json, que llegeix la pàgina de la ludoteca.
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, mkdir, access } from "node:fs/promises";
+import sharp from "sharp";
 import { XMLParser } from "fast-xml-parser";
 
 const env = Object.fromEntries(
@@ -30,7 +31,8 @@ async function get(path) {
 
 console.log(`Llegint la col·lecció de ${USER}…`);
 const col = await get(`/collection?username=${USER}&own=1`);
-const owned = arr(col.items?.item).map((i) => ({ id: +i.objectid, expansion: i.subtype === "boardgameexpansion" }));
+const owned = arr(col.items?.item).map((i) => ({ id: +i.objectid, expansion: i.subtype === "boardgameexpansion", name: typeof i.name === "object" ? i.name["#text"] : i.name }));
+const ownedName = new Map(owned.map((o) => [o.id, o.name])); // nom de l'edició que té el club (p. ex. "Codi secret")
 console.log(`${owned.length} ítems. Llegint fitxes en blocs de 20…`);
 
 const games = [];
@@ -45,7 +47,10 @@ for (let i = 0; i < owned.length; i += 20) {
     games.push({
       id: +t.id,
       expansion: t.type === "boardgameexpansion",
-      name: (names.find((n) => n.type === "primary") || names[0])?.value,
+      name: ownedName.get(+t.id) || (names.find((n) => n.type === "primary") || names[0])?.value,
+      originalName: (names.find((n) => n.type === "primary") || names[0])?.value,
+      // per a una expansió: els jocs base que amplia (BGG ho marca amb inbound="true")
+      expands: t.type === "boardgameexpansion" ? links.filter((l) => l.type === "boardgameexpansion" && l.inbound === "true").map((l) => +l.id) : [],
       year: +t.yearpublished?.value || null,
       minPlayers: +t.minplayers?.value || null,
       maxPlayers: +t.maxplayers?.value || null,
@@ -62,6 +67,34 @@ for (let i = 0; i < owned.length; i += 20) {
   }
   process.stdout.write(`  ${Math.min(i + 20, owned.length)}/${owned.length}\r`);
   await sleep(2500); // poques peticions, com demana BGG
+}
+
+// Portades: es descarreguen una sola vegada, es redueixen a 480 px i se serveixen des de la web
+await mkdir("public/covers", { recursive: true });
+let fresh = 0;
+for (const g of games) {
+  const file = `public/covers/${g.id}.webp`;
+  const exists = await access(file).then(() => true, () => false);
+  if (!exists && g.image) {
+    try {
+      const res = await fetch(g.image);
+      if (res.ok) {
+        await sharp(Buffer.from(await res.arrayBuffer())).resize({ width: 480, withoutEnlargement: true }).webp({ quality: 74 }).toFile(file);
+        fresh++;
+        await sleep(300);
+      }
+    } catch (e) { console.warn(`Portada ${g.id}: ${e.message}`); }
+  }
+  g.cover = (await access(file).then(() => true, () => false)) ? `covers/${g.id}.webp` : g.thumbnail;
+}
+console.log(`\nPortades noves: ${fresh}`);
+
+// Agrupa les expansions dins del seu joc base (si el club té el joc base)
+const ids = new Set(games.map((g) => g.id));
+for (const g of games) g.expansions = [];
+for (const e of games.filter((g) => g.expansion)) {
+  const base = e.expands.find((id) => ids.has(id));
+  if (base) { e.baseId = base; games.find((g) => g.id === base).expansions.push(e.id); }
 }
 
 games.sort((a, b) => a.name.localeCompare(b.name, "ca"));

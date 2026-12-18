@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "crom-bot"
           git config user.email "crom-bot@users.noreply.github.com"
-          git add public/games.json
+          git add public/games.json public/covers
           git diff --cached --quiet || git commit -m "Ludoteca: sincronització amb BGG"
           git push
       - uses: actions/configure-pages@v5
