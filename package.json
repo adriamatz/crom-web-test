@@ -1,0 +1,12 @@
+{
+  "name": "crom-ludoteca",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node sync-bgg.mjs",
+    "dev": "npx --yes serve public"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0"
+  }
+}

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ludoteca · CROM — Club de Rol d'Olesa de Montserrat</title>
+<meta name="description" content="Tots els jocs de la ludoteca del CROM, a Olesa de Montserrat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3EADA;--paper:#FBF6EC;--line:#E2D4BC;--brown:#3F2020;--brown2:#5C2B22;--muted:#6E5045;--orange:#C05D3D;--orange-d:#A84A2C;--cream:#F7EFE2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--brown);font:16px/1.55 Inter,system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3,.h{font-family:Oswald,'Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.005em;margin:0}
+header.top{background:var(--bg);border-bottom:1px solid var(--line)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px}
+.top img{height:52px;display:block}
+.top nav{display:flex;gap:20px;font:600 17px Oswald,sans-serif;text-transform:uppercase}
+.top nav a{text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}
+.top nav a.on{border-color:var(--orange)}
+.hero{background:var(--brown);color:var(--cream);text-align:center;padding:56px 24px 40px}
+.hero h1{font-size:clamp(48px,8vw,84px);line-height:1}
+.hero p{max-width:640px;margin:12px auto 0;color:#E5D3C4;font-size:18px}
+.torn{display:block;width:100%;height:24px}
+.bar{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px}
+.search{flex:1 1 260px;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:0 16px}
+.search input{flex:1;border:0;background:transparent;font:inherit;padding:11px 0;outline:none;color:var(--brown)}
+.bar label{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700}
+select{font:inherit;font-weight:400;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--brown)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.pill{padding:8px 15px;border-radius:999px;border:1px solid #C9B497;background:transparent;font:600 14px Inter,sans-serif;color:var(--brown);cursor:pointer}
+.pill[aria-pressed=true]{background:var(--brown);color:var(--cream);border-color:var(--brown)}
+.count{font-size:14px;color:var(--muted);margin:6px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0}
+.card:hover{box-shadow:0 10px 24px rgba(63,32,32,.12)}
+.cover{aspect-ratio:1/1;background:#D9C7AE;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:contain;background:#EFE5D4}
+.cover .ph{font:700 22px Oswald,sans-serif;text-transform:uppercase;color:#fff;padding:14px;align-self:flex-end;width:100%;line-height:1}
+.info{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px}
+.info b{line-height:1.25}
+.meta{font-size:13px;color:var(--muted)}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:#EDE3D2;color:#5C3B30;margin-top:4px;align-self:flex-start}
+dialog{border:0;border-radius:8px;padding:0;max-width:560px;width:calc(100% - 32px);background:var(--paper);color:var(--brown)}
+dialog::backdrop{background:rgba(30,15,15,.6)}
+.dhead{background:var(--brown);color:var(--cream);padding:22px;display:flex;gap:18px;align-items:center}
+.dhead img{width:110px;height:110px;object-fit:contain;background:#EFE5D4;border-radius:6px}
+.dbody{padding:20px 22px 22px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center;margin-bottom:14px}
+.stats div{background:var(--bg);border-radius:6px;padding:10px 4px}
+.stats strong{display:block;font-size:18px}
+.stats span{font-size:12px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
+.close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:22px;cursor:pointer}
+.btn{display:inline-block;padding:11px 18px;border-radius:999px;background:var(--brown);color:var(--cream);font-weight:700;text-decoration:none}
+footer{background:var(--brown);color:#E5D3C4;margin-top:64px;padding:36px 24px;text-align:center;font-size:14px}
+.bgg{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:8px 14px;border-radius:8px;background:#fff;color:#3F2020;font-weight:800;text-decoration:none}
+@media (max-width:700px){.top nav{display:none}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a href="#" aria-label="CROM"><img src="crom-logo.png" alt="CROM"></a>
+<nav aria-label="Principal"><a href="#">Inici</a><a href="#">Agenda</a><a class="on" href="#">Ludoteca</a><a href="#">Rol</a><a href="#">Wargames</a></nav>
+</div></header>
+
+<section class="hero">
+<h1>Ludoteca</h1>
+<p id="lead">Tots els jocs del club, sincronitzats cada nit amb BoardGameGeek.</p>
+</section>
+<svg class="torn" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,0 L0,18 L40,26 L90,12 L150,24 L210,10 L270,22 L340,14 L400,28 L470,12 L540,24 L600,8 L680,22 L740,14 L820,26 L880,10 L950,24 L1020,12 L1090,26 L1160,14 L1230,22 L1300,10 L1380,24 L1440,14 L1440,0 Z" fill="#3F2020"/></svg>
+
+<main class="wrap">
+<div class="bar">
+<label class="search"><span class="sr" hidden>Cerca</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6E5045" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Cerca un joc…" aria-label="Cerca un joc"></label>
+<label>Jugadors <select id="players"><option value="">Qualsevol</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option value="6">6 o més</option></select></label>
+<label>Durada <select id="time"><option value="">Qualsevol</option><option value="30">Fins a 30′</option><option value="60">Fins a 1 h</option><option value="120">Fins a 2 h</option><option value="999">Més de 2 h</option></select></label>
+<label>Ordena <select id="sort"><option value="name">A–Z</option><option value="rating">Nota BGG</option><option value="year">Més nous</option><option value="weight">Complexitat</option></select></label>
+</div>
+<div class="pills" id="pills">
+<button class="pill" data-f="all" aria-pressed="true">Tots</button>
+<button class="pill" data-f="base" aria-pressed="false">Només jocs</button>
+<button class="pill" data-f="exp" aria-pressed="false">Expansions</button>
+<button class="pill" data-f="family" aria-pressed="false">Fàcils (complexitat &lt; 2)</button>
+<button class="pill" data-f="expert" aria-pressed="false">Experts (&gt; 3)</button>
+</div>
+<p class="count" id="count" aria-live="polite"></p>
+<div class="grid" id="grid"></div>
+</main>
+
+<dialog id="dlg" aria-labelledby="dtitle"><div style="position:relative">
+<button class="close" id="dclose" aria-label="Tanca">×</button>
+<div class="dhead"><img id="dimg" alt=""><div><p id="dyear" style="margin:0;color:#E5D3C4;font-size:14px"></p><h2 id="dtitle" style="font-size:32px;line-height:1.05"></h2></div></div>
+<div class="dbody">
+<div class="stats"><div><strong id="dp"></strong><span>jugadors</span></div><div><strong id="dt"></strong><span>durada</span></div><div><strong id="dr"></strong><span>nota BGG</span></div><div><strong id="dw"></strong><span>complexitat</span></div></div>
+<p style="margin:0;font-size:13px;font-weight:700">Temàtiques</p><div class="tags" id="dcat"></div>
+<p style="margin:0;font-size:13px;font-weight:700">Mecàniques</p><div class="tags" id="dmech"></div>
+<a class="btn" id="dlink" target="_blank" rel="noopener">Veure a BoardGameGeek</a>
+</div></div></dialog>
+
+<footer>
+<p style="margin:0">CROM · Club de Rol d'Olesa de Montserrat · Carrer de l'Església, 39</p>
+<p id="updated" style="margin:6px 0 0"></p>
+<!-- Substitueix aquest enllaç pel logo oficial "Powered by BGG" (obligatori a les apps públiques) -->
+<a class="bgg" href="https://boardgamegeek.com" target="_blank" rel="noopener">Powered by BGG</a>
+</footer>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const COLORS = ["#3F6B4A","#A84A2C","#2B3550","#7A5530","#2D6E8E","#8A6A1F","#5B3B7A","#9D2235","#3A3A3A","#4A1F1F","#B5701A"];
+let all = [], filter = "all";
+
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const range = (a, b, unit = "") => (a && b && a !== b ? `${a}–${b}${unit}` : a || b ? `${a || b}${unit}` : "—");
+
+function card(g, i) {
+  const cover = g.thumbnail
+    ? `<img loading="lazy" src="${esc(g.thumbnail)}" alt="">`
+    : `<span class="ph" style="background:${COLORS[i % COLORS.length]};height:100%;display:flex;align-items:flex-end">${esc(g.name)}</span>`;
+  return `<button class="card" data-id="${g.id}"><div class="cover">${cover}</div><div class="info"><b>${esc(g.name)}</b>
+  <span class="meta">${range(g.minPlayers, g.maxPlayers)} jug. · ${range(g.minTime, g.maxTime, "′")}${g.rating ? " · BGG " + g.rating : ""}</span>
+  ${g.expansion ? '<span class="chip">Expansió</span>' : ""}</div></button>`;
+}
+
+function render() {
+  const q = $("#q").value.trim().toLowerCase(), p = +$("#players").value, t = +$("#time").value, s = $("#sort").value;
+  let list = all.filter((g) => {
+    if (q && !g.name.toLowerCase().includes(q)) return false;
+    if (filter === "base" && g.expansion) return false;
+    if (filter === "exp" && !g.expansion) return false;
+    if (filter === "family" && !(g.weight && g.weight < 2)) return false;
+    if (filter === "expert" && !(g.weight && g.weight > 3)) return false;
+    if (p && g.minPlayers && (p === 6 ? g.maxPlayers < 6 : p < g.minPlayers || p > g.maxPlayers)) return false;
+    if (t) { const m = g.maxTime || g.minTime; if (!m) return false; if (t === 999 ? m <= 120 : m > t) return false; }
+    return true;
+  });
+  const by = { name: (a, b) => a.name.localeCompare(b.name, "ca"), rating: (a, b) => (b.rating || 0) - (a.rating || 0), year: (a, b) => (b.year || 0) - (a.year || 0), weight: (a, b) => (b.weight || 0) - (a.weight || 0) }[s];
+  list.sort(by);
+  $("#grid").innerHTML = list.map(card).join("");
+  $("#count").textContent = `Mostrant ${list.length} de ${all.length}`;
+}
+
+function open(id) {
+  const g = all.find((x) => x.id === +id); if (!g) return;
+  $("#dtitle").textContent = g.name;
+  $("#dyear").textContent = [g.year, g.expansion ? "Expansió" : null, g.minAge ? `+${g.minAge} anys` : null].filter(Boolean).join(" · ");
+  $("#dimg").src = g.image || g.thumbnail || "crom-logo.png";
+  $("#dp").textContent = range(g.minPlayers, g.maxPlayers);
+  $("#dt").textContent = range(g.minTime, g.maxTime, "′");
+  $("#dr").textContent = g.rating || "—";
+  $("#dw").textContent = g.weight ? `${g.weight}/5` : "—";
+  const tags = (xs) => (xs?.length ? xs.map((x) => `<span class="chip">${esc(x)}</span>`).join("") : '<span class="meta">—</span>');
+  $("#dcat").innerHTML = tags(g.categories); $("#dmech").innerHTML = tags(g.mechanics);
+  $("#dlink").href = `https://boardgamegeek.com/boardgame/${g.id}`;
+  $("#dlg").showModal();
+}
+
+$("#grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) open(c.dataset.id); });
+$("#dclose").addEventListener("click", () => $("#dlg").close());
+$("#dlg").addEventListener("click", (e) => { if (e.target.id === "dlg") $("#dlg").close(); });
+$("#pills").addEventListener("click", (e) => {
+  const b = e.target.closest(".pill"); if (!b) return;
+  filter = b.dataset.f; document.querySelectorAll(".pill").forEach((x) => x.setAttribute("aria-pressed", x === b));
+  render();
+});
+["#q", "#players", "#time", "#sort"].forEach((s) => $(s).addEventListener("input", render));
+
+fetch("games.json").then((r) => r.json()).then((d) => {
+  all = d.games;
+  $("#lead").textContent = `${all.length} jocs i expansions del club, sincronitzats cada nit amb BoardGameGeek.`;
+  if (d.updatedAt) $("#updated").textContent = "Actualitzat: " + new Date(d.updatedAt).toLocaleString("ca");
+  render();
+});
+</script>
+</body>
+</html>
