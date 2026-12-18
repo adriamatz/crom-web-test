@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:21:01.597Z",
+ "updatedAt": "2026-12-18T10:23:18.251Z",
  "games": [
   {
    "id": 348157,
@@ -17,6 +17,8 @@
    "minAge": 4,
    "rating": 5.9,
    "weight": null,
+   "bayes": null,
+   "votes": 15,
    "categories": [
     "Children's Game",
     "Dice",
@@ -48,6 +50,8 @@
    "minAge": 8,
    "rating": 7.5,
    "weight": 1.6,
+   "bayes": 5.96,
+   "votes": 748,
    "categories": [
     "Card Game",
     "Number"
@@ -85,6 +89,8 @@
    "minAge": 10,
    "rating": 7.7,
    "weight": 2.3,
+   "bayes": 7.54,
+   "votes": 114535,
    "categories": [
     "Ancient",
     "Card Game",
@@ -129,6 +135,8 @@
    "minAge": 14,
    "rating": 7.5,
    "weight": 3.7,
+   "bayes": 7.3,
+   "votes": 37486,
    "categories": [
     "Bluffing",
     "Fantasy",
@@ -179,6 +187,8 @@
    "minAge": 12,
    "rating": 6.8,
    "weight": 3.3,
+   "bayes": 6.39,
+   "votes": 6388,
    "categories": [
     "Card Game",
     "Collectible Components",
@@ -219,6 +229,8 @@
    "minAge": 14,
    "rating": 7.3,
    "weight": 3,
+   "bayes": 5.73,
+   "votes": 374,
    "categories": [
     "Card Game",
     "Expansion for Base-game",
@@ -258,6 +270,8 @@
    "minAge": 14,
    "rating": 7.4,
    "weight": 2.8,
+   "bayes": 5.73,
+   "votes": 354,
    "categories": [
     "Card Game",
     "Expansion for Base-game",
@@ -297,6 +311,8 @@
    "minAge": 14,
    "rating": 7.5,
    "weight": 3.5,
+   "bayes": 6.76,
+   "votes": 5220,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -348,6 +364,8 @@
    "minAge": 14,
    "rating": 8.4,
    "weight": null,
+   "bayes": 5.56,
+   "votes": 51,
    "categories": [
     "Expansion for Base-game",
     "Card Game",
@@ -387,6 +405,8 @@
    "minAge": 14,
    "rating": 8.1,
    "weight": null,
+   "bayes": 5.56,
+   "votes": 53,
    "categories": [
     "Expansion for Base-game",
     "Card Game",
@@ -427,6 +447,8 @@
    "minAge": 14,
    "rating": 8.1,
    "weight": null,
+   "bayes": 5.59,
+   "votes": 91,
    "categories": [
     "Expansion for Base-game",
     "Card Game",
@@ -466,6 +488,8 @@
    "minAge": null,
    "rating": 8,
    "weight": 3.5,
+   "bayes": 5.62,
+   "votes": 143,
    "categories": [
     "Expansion for Base-game",
     "Card Game",
@@ -505,6 +529,8 @@
    "minAge": 14,
    "rating": 8.2,
    "weight": null,
+   "bayes": 5.59,
+   "votes": 88,
    "categories": [
     "Expansion for Base-game",
     "Card Game",
@@ -544,6 +570,8 @@
    "minAge": null,
    "rating": 8.1,
    "weight": null,
+   "bayes": 5.59,
+   "votes": 102,
    "categories": [
     "Expansion for Base-game",
     "Card Game",
@@ -581,6 +609,8 @@
    "minAge": 12,
    "rating": 8,
    "weight": 3.4,
+   "bayes": 7.65,
+   "votes": 22031,
    "categories": [
     "Animals",
     "Economic",
@@ -620,6 +650,8 @@
    "minAge": 8,
    "rating": 7.2,
    "weight": 2.1,
+   "bayes": 7.05,
+   "votes": 24424,
    "categories": [
     "Card Game",
     "Number"
@@ -655,6 +687,8 @@
    "minAge": 14,
    "rating": 8.5,
    "weight": 3.8,
+   "bayes": 8.36,
+   "votes": 64581,
    "categories": [
     "Animals",
     "Environmental"
@@ -701,6 +735,8 @@
    "minAge": 10,
    "rating": 7.5,
    "weight": 1.9,
+   "bayes": 6.67,
+   "votes": 4120,
    "categories": [
     "Puzzle"
    ],
@@ -736,6 +772,8 @@
    "minAge": 8,
    "rating": 7.7,
    "weight": 1.8,
+   "bayes": 7.6,
+   "votes": 112757,
    "categories": [
     "Abstract Strategy",
     "Renaissance"
@@ -771,6 +809,8 @@
    "minAge": 6,
    "rating": 6.4,
    "weight": 1.1,
+   "bayes": 6.13,
+   "votes": 7944,
    "categories": [
     "Card Game",
     "Print & Play"
@@ -802,6 +842,8 @@
    "minAge": 8,
    "rating": 6.9,
    "weight": 1.8,
+   "bayes": 6.53,
+   "votes": 9509,
    "categories": [
     "American West",
     "Bluffing",
@@ -839,6 +881,8 @@
    "minAge": 12,
    "rating": 7.2,
    "weight": 3.2,
+   "bayes": 6.42,
+   "votes": 3108,
    "categories": [
     "Fantasy",
     "Miniatures",
@@ -881,6 +925,8 @@
    "minAge": 14,
    "rating": 7.9,
    "weight": 3.1,
+   "bayes": 5.7,
+   "votes": 243,
    "categories": [
     "Expansion for Base-game",
     "Fantasy",
@@ -917,6 +963,8 @@
    "minAge": 12,
    "rating": 7.8,
    "weight": 3.8,
+   "bayes": 7.2,
+   "votes": 8328,
    "categories": [
     "Fantasy",
     "Mythology"
@@ -954,6 +1002,8 @@
    "minAge": 5,
    "rating": 6.5,
    "weight": 1.8,
+   "bayes": 5.52,
+   "votes": 40,
    "categories": [
     "Children's Game",
     "Memory"
@@ -986,6 +1036,8 @@
    "minAge": 12,
    "rating": 6,
    "weight": 1.3,
+   "bayes": 5.8,
+   "votes": 5581,
    "categories": [
     "Card Game",
     "Deduction",
@@ -1018,6 +1070,8 @@
    "minAge": 13,
    "rating": 7.2,
    "weight": 2.6,
+   "bayes": 5.86,
+   "votes": 675,
    "categories": [
     "Dice",
     "Educational",
@@ -1062,6 +1116,8 @@
    "minAge": 12,
    "rating": 7.8,
    "weight": null,
+   "bayes": null,
+   "votes": 23,
    "categories": [
     "Expansion for Base-game",
     "Fantasy",
@@ -1098,6 +1154,8 @@
    "minAge": 12,
    "rating": 7.3,
    "weight": null,
+   "bayes": null,
+   "votes": 10,
    "categories": [
     "Expansion for Base-game",
     "Fantasy",
@@ -1134,6 +1192,8 @@
    "minAge": 12,
    "rating": 7.6,
    "weight": null,
+   "bayes": 5.55,
+   "votes": 58,
    "categories": [
     "Expansion for Base-game",
     "Fantasy",
@@ -1170,6 +1230,8 @@
    "minAge": 12,
    "rating": 7.6,
    "weight": null,
+   "bayes": 5.53,
+   "votes": 34,
    "categories": [
     "Expansion for Base-game",
     "Fantasy",
@@ -1207,6 +1269,8 @@
    "minAge": 12,
    "rating": 7.7,
    "weight": null,
+   "bayes": 5.54,
+   "votes": 50,
    "categories": [
     "Expansion for Base-game",
     "Fantasy",
@@ -1243,6 +1307,8 @@
    "minAge": 12,
    "rating": 8.1,
    "weight": null,
+   "bayes": 5.54,
+   "votes": 39,
    "categories": [
     "Expansion for Base-game",
     "Fantasy",
@@ -1278,6 +1344,8 @@
    "minAge": 12,
    "rating": 7.9,
    "weight": null,
+   "bayes": 5.54,
+   "votes": 40,
    "categories": [
     "Expansion for Base-game",
     "Fantasy",
@@ -1310,6 +1378,8 @@
    "minAge": 13,
    "rating": 6.3,
    "weight": 1.8,
+   "bayes": 6.08,
+   "votes": 18437,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -1342,6 +1412,8 @@
    "minAge": 10,
    "rating": 7.4,
    "weight": 2.4,
+   "bayes": 6.29,
+   "votes": 1968,
    "categories": [
     "Economic",
     "Environmental",
@@ -1379,6 +1451,8 @@
    "minAge": 12,
    "rating": 5.7,
    "weight": 1.6,
+   "bayes": 5.51,
+   "votes": 229,
    "categories": [
     "Party Game",
     "Trivia",
@@ -1406,6 +1480,8 @@
    "minAge": 6,
    "rating": 6.2,
    "weight": 1,
+   "bayes": 5.55,
+   "votes": 205,
    "categories": [
     "Card Game",
     "Memory",
@@ -1436,6 +1512,8 @@
    "minAge": 5,
    "rating": 7.8,
    "weight": null,
+   "bayes": null,
+   "votes": 19,
    "categories": [
     "Party Game"
    ],
@@ -1467,6 +1545,8 @@
    "minAge": 10,
    "rating": 7.2,
    "weight": 2.5,
+   "bayes": 6.32,
+   "votes": 2187,
    "categories": [
     "Exploration",
     "Maze",
@@ -1503,6 +1583,8 @@
    "minAge": 12,
    "rating": 4.3,
    "weight": 1.5,
+   "bayes": 5.47,
+   "votes": 68,
    "categories": [
     "Adventure",
     "Card Game",
@@ -1538,6 +1620,8 @@
    "minAge": 9,
    "rating": 7,
    "weight": 1.1,
+   "bayes": 6.8,
+   "votes": 22508,
    "categories": [
     "Dice",
     "Number"
@@ -1570,6 +1654,8 @@
    "minAge": 13,
    "rating": 6.8,
    "weight": 3.2,
+   "bayes": 5.59,
+   "votes": 205,
    "categories": [
     "Adventure",
     "Card Game",
@@ -1605,6 +1691,8 @@
    "minAge": 7,
    "rating": 7.4,
    "weight": 1.9,
+   "bayes": 7.3,
+   "votes": 142859,
    "categories": [
     "Medieval",
     "Territory Building"
@@ -1639,6 +1727,8 @@
    "minAge": 8,
    "rating": 7.1,
    "weight": 1.9,
+   "bayes": 6.4,
+   "votes": 3623,
    "categories": [
     "Economic",
     "Nautical"
@@ -1669,6 +1759,8 @@
    "minAge": 6,
    "rating": 7.1,
    "weight": 1.5,
+   "bayes": 6.22,
+   "votes": 2058,
    "categories": [
     "Action / Dexterity"
    ],
@@ -1697,6 +1789,8 @@
    "minAge": 8,
    "rating": 6,
    "weight": 2,
+   "bayes": 5.5,
+   "votes": 50,
    "categories": [
     "Card Game",
     "Party Game"
@@ -1727,6 +1821,8 @@
    "minAge": 10,
    "rating": 7.9,
    "weight": 1.8,
+   "bayes": 7.73,
+   "votes": 58598,
    "categories": [
     "Animals",
     "Environmental"
@@ -1763,6 +1859,8 @@
    "minAge": 8,
    "rating": 5.6,
    "weight": 1,
+   "bayes": 5.5,
+   "votes": 98,
    "categories": [
     "Card Game"
    ],
@@ -1790,6 +1888,8 @@
    "minAge": 10,
    "rating": 7.7,
    "weight": 1.7,
+   "bayes": 7.37,
+   "votes": 17754,
    "categories": [
     "Card Game",
     "Medieval"
@@ -1824,6 +1924,8 @@
    "minAge": 10,
    "rating": 7.1,
    "weight": 2.3,
+   "bayes": 6.9,
+   "votes": 146021,
    "categories": [
     "Economic",
     "Negotiation"
@@ -1868,6 +1970,8 @@
    "minAge": 6,
    "rating": 6.5,
    "weight": 1.3,
+   "bayes": 5.84,
+   "votes": 1483,
    "categories": [
     "Children's Game",
     "Economic",
@@ -1900,6 +2004,8 @@
    "minAge": 10,
    "rating": 7,
    "weight": 2.3,
+   "bayes": 6.69,
+   "votes": 18329,
    "categories": [
     "Expansion for Base-game",
     "Negotiation"
@@ -1933,6 +2039,8 @@
    "minAge": 7,
    "rating": 7,
    "weight": 1.1,
+   "bayes": 6.16,
+   "votes": 2113,
    "categories": [
     "Action / Dexterity",
     "Children's Game",
@@ -1967,6 +2075,8 @@
    "minAge": 14,
    "rating": 7.1,
    "weight": 1,
+   "bayes": 5.66,
+   "votes": 317,
    "categories": [
     "Action / Dexterity",
     "Expansion for Base-game",
@@ -1998,6 +2108,8 @@
    "minAge": 10,
    "rating": 7.1,
    "weight": 2.6,
+   "bayes": 6.68,
+   "votes": 7493,
    "categories": [
     "Economic",
     "Fantasy",
@@ -2028,6 +2140,8 @@
    "minAge": 8,
    "rating": 6.9,
    "weight": 1.3,
+   "bayes": 6.66,
+   "votes": 13077,
    "categories": [
     "Adventure",
     "Aviation / Flight",
@@ -2064,6 +2178,8 @@
    "minAge": 14,
    "rating": 7.2,
    "weight": 2.9,
+   "bayes": 6.88,
+   "votes": 15494,
    "categories": [
     "City Building",
     "Economic",
@@ -2099,6 +2215,8 @@
    "minAge": 7,
    "rating": 6.4,
    "weight": 1.2,
+   "bayes": 6.09,
+   "votes": 6921,
    "categories": [
     "Action / Dexterity",
     "Card Game"
@@ -2127,6 +2245,8 @@
    "minAge": 4,
    "rating": 6.6,
    "weight": 1.1,
+   "bayes": 6.1,
+   "votes": 3570,
    "categories": [
     "Animals",
     "Children's Game",
@@ -2158,6 +2278,8 @@
    "minAge": 10,
    "rating": 7.1,
    "weight": 2,
+   "bayes": 6.93,
+   "votes": 57708,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -2197,6 +2319,8 @@
    "minAge": 13,
    "rating": 8.2,
    "weight": 2.5,
+   "bayes": 7.81,
+   "votes": 16267,
    "categories": [
     "Adventure",
     "Exploration",
@@ -2241,6 +2365,8 @@
    "minAge": 10,
    "rating": 7.5,
    "weight": 1.3,
+   "bayes": 7.43,
+   "votes": 106883,
    "categories": [
     "Card Game",
     "Deduction",
@@ -2276,6 +2402,8 @@
    "minAge": 14,
    "rating": 6.9,
    "weight": 1,
+   "bayes": 5.65,
+   "votes": 295,
    "categories": [
     "Deduction",
     "Party Game",
@@ -2308,6 +2436,8 @@
    "minAge": 10,
    "rating": 6.7,
    "weight": 1.4,
+   "bayes": 6.58,
+   "votes": 22652,
    "categories": [
     "Deduction",
     "Party Game",
@@ -2339,6 +2469,8 @@
    "minAge": 4,
    "rating": 7,
    "weight": 1.2,
+   "bayes": 6.04,
+   "votes": 1375,
    "categories": [
     "Animals",
     "Card Game",
@@ -2370,6 +2502,8 @@
    "minAge": 8,
    "rating": 6.5,
    "weight": 1.4,
+   "bayes": 5.73,
+   "votes": 764,
    "categories": [
     "Abstract Strategy",
     "Animals",
@@ -2408,6 +2542,8 @@
    "minAge": 13,
    "rating": 7,
    "weight": 1.4,
+   "bayes": 6.83,
+   "votes": 53557,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -2444,6 +2580,8 @@
    "minAge": 8,
    "rating": 7.4,
    "weight": 1.5,
+   "bayes": 5.54,
+   "votes": 70,
    "categories": [
     "Card Game",
     "Number"
@@ -2475,6 +2613,8 @@
    "minAge": 6,
    "rating": 5.1,
    "weight": 1.8,
+   "bayes": 5.44,
+   "votes": 360,
    "categories": [
     "Card Game",
     "Horror",
@@ -2507,6 +2647,8 @@
    "minAge": 8,
    "rating": 8.1,
    "weight": 1.2,
+   "bayes": 7.8,
+   "votes": 21802,
    "categories": [
     "Action / Dexterity"
    ],
@@ -2535,6 +2677,8 @@
    "minAge": 8,
    "rating": 6.9,
    "weight": 1.3,
+   "bayes": 6.57,
+   "votes": 9413,
    "categories": [
     "Animals",
     "Card Game"
@@ -2564,6 +2708,8 @@
    "minAge": 10,
    "rating": 6.8,
    "weight": 2,
+   "bayes": 5.6,
+   "votes": 194,
    "categories": [
     "Card Game",
     "Number"
@@ -2594,6 +2740,8 @@
    "minAge": 13,
    "rating": 6.7,
    "weight": 2.3,
+   "bayes": 5.52,
+   "votes": 50,
    "categories": [
     "Card Game",
     "Science Fiction",
@@ -2625,6 +2773,8 @@
    "minAge": 13,
    "rating": 6.3,
    "weight": 2.2,
+   "bayes": 5.86,
+   "votes": 2029,
    "categories": [
     "American West",
     "City Building"
@@ -2656,6 +2806,8 @@
    "minAge": 8,
    "rating": 6.4,
    "weight": 1,
+   "bayes": 5.52,
+   "votes": 59,
    "categories": [
     "Card Game"
    ],
@@ -2684,6 +2836,8 @@
    "minAge": 10,
    "rating": 6.1,
    "weight": 2,
+   "bayes": null,
+   "votes": 25,
    "categories": [
     "Abstract Strategy",
     "Animals"
@@ -2710,6 +2864,8 @@
    "minAge": 14,
    "rating": 7.6,
    "weight": 3.2,
+   "bayes": 7.31,
+   "votes": 26153,
    "categories": [
     "Adventure",
     "Exploration",
@@ -2762,6 +2918,8 @@
    "minAge": 14,
    "rating": 7.9,
    "weight": 3.1,
+   "bayes": 6.51,
+   "votes": 2097,
    "categories": [
     "Expansion for Base-game",
     "Adventure",
@@ -2806,6 +2964,8 @@
    "minAge": 10,
    "rating": 8.2,
    "weight": 3.3,
+   "bayes": 5.96,
+   "votes": 587,
    "categories": [
     "Expansion for Base-game",
     "Adventure",
@@ -2848,6 +3008,8 @@
    "minAge": 14,
    "rating": 8.3,
    "weight": 3.3,
+   "bayes": 6.49,
+   "votes": 1553,
    "categories": [
     "Expansion for Base-game",
     "Adventure",
@@ -2885,6 +3047,8 @@
    "minAge": 8,
    "rating": 6.8,
    "weight": 1.1,
+   "bayes": 6.71,
+   "votes": 24848,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -2916,6 +3080,8 @@
    "minAge": 6,
    "rating": 6.2,
    "weight": 1.2,
+   "bayes": 5.58,
+   "votes": 338,
    "categories": [
     "Action / Dexterity",
     "Dice"
@@ -2945,6 +3111,8 @@
    "minAge": 14,
    "rating": 8,
    "weight": 2.8,
+   "bayes": 5.74,
+   "votes": 300,
    "categories": [
     "Collectible Components",
     "Comic Book / Strip",
@@ -2977,6 +3145,8 @@
    "minAge": 8,
    "rating": 7.4,
    "weight": 1.1,
+   "bayes": 5.76,
+   "votes": 471,
    "categories": [
     "Card Game",
     "Puzzle"
@@ -3005,6 +3175,8 @@
    "minAge": 6,
    "rating": 6.5,
    "weight": 1,
+   "bayes": 5.74,
+   "votes": 784,
    "categories": [
     "Action / Dexterity"
    ],
@@ -3034,6 +3206,8 @@
    "minAge": 13,
    "rating": 7.6,
    "weight": 2.3,
+   "bayes": 7.47,
+   "votes": 98009,
    "categories": [
     "Card Game",
     "Medieval"
@@ -3067,6 +3241,8 @@
    "minAge": 8,
    "rating": 7.6,
    "weight": 1.6,
+   "bayes": 7.17,
+   "votes": 12302,
    "categories": [
     "Environmental",
     "Puzzle",
@@ -3108,6 +3284,8 @@
    "minAge": 8,
    "rating": 5.6,
    "weight": 1.1,
+   "bayes": 5.53,
+   "votes": 878,
    "categories": [
     "Card Game"
    ],
@@ -3136,6 +3314,8 @@
    "minAge": 8,
    "rating": 7.1,
    "weight": 1.2,
+   "bayes": 6.85,
+   "votes": 17442,
    "categories": [
     "Animals",
     "Dice",
@@ -3170,6 +3350,8 @@
    "minAge": 12,
    "rating": 7,
    "weight": 2.9,
+   "bayes": 5.91,
+   "votes": 1071,
    "categories": [
     "Fantasy",
     "Fighting",
@@ -3210,6 +3392,8 @@
    "minAge": 14,
    "rating": 8.4,
    "weight": 3.1,
+   "bayes": 8.22,
+   "votes": 60868,
    "categories": [
     "Movies / TV / Radio theme",
     "Novel-based",
@@ -3259,6 +3443,8 @@
    "minAge": 13,
    "rating": 8.8,
    "weight": 3.2,
+   "bayes": 8.09,
+   "votes": 10198,
    "categories": [
     "Expansion for Base-game",
     "Movies / TV / Radio theme",
@@ -3297,6 +3483,8 @@
    "minAge": 13,
    "rating": 7.4,
    "weight": 3.6,
+   "bayes": 7.11,
+   "votes": 15703,
    "categories": [
     "Animals",
     "Fantasy",
@@ -3335,6 +3523,8 @@
    "minAge": 12,
    "rating": 6.3,
    "weight": 2.2,
+   "bayes": 5.77,
+   "votes": 1431,
    "categories": [
     "Adventure",
     "Card Game",
@@ -3371,6 +3561,8 @@
    "minAge": 10,
    "rating": 6.3,
    "weight": 1.4,
+   "bayes": 5.66,
+   "votes": 1000,
    "categories": [
     "Adventure",
     "Children's Game",
@@ -3412,6 +3604,8 @@
    "minAge": 5,
    "rating": 7,
    "weight": null,
+   "bayes": null,
+   "votes": 1,
    "categories": [
     "Animals",
     "Children's Game"
@@ -3440,6 +3634,8 @@
    "minAge": 10,
    "rating": 6.3,
    "weight": 2,
+   "bayes": 5.52,
+   "votes": 68,
    "categories": [
     "Educational"
    ],
@@ -3469,6 +3665,8 @@
    "minAge": null,
    "rating": 7.3,
    "weight": 2,
+   "bayes": 5.53,
+   "votes": 34,
    "categories": [
     "Movies / TV / Radio theme",
     "Science Fiction",
@@ -3498,6 +3696,8 @@
    "minAge": 6,
    "rating": 6.7,
    "weight": 1,
+   "bayes": 5.52,
+   "votes": 52,
    "categories": [
     "Card Game",
     "Party Game",
@@ -3532,6 +3732,8 @@
    "minAge": 7,
    "rating": 6.1,
    "weight": 1.1,
+   "bayes": 5.89,
+   "votes": 43307,
    "categories": [
     "Animals",
     "Card Game",
@@ -3569,6 +3771,8 @@
    "minAge": 14,
    "rating": 7.5,
    "weight": 1.8,
+   "bayes": 7.24,
+   "votes": 19030,
    "categories": [
     "Card Game",
     "Fantasy"
@@ -3601,6 +3805,8 @@
    "minAge": 10,
    "rating": 7.5,
    "weight": 2,
+   "bayes": 7.28,
+   "votes": 20663,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -3637,6 +3843,8 @@
    "minAge": 14,
    "rating": 8,
    "weight": 2.6,
+   "bayes": 6.26,
+   "votes": 1276,
    "categories": [
     "Adventure",
     "Fantasy",
@@ -3677,6 +3885,8 @@
    "minAge": 12,
    "rating": 7.8,
    "weight": 2.2,
+   "bayes": 7.11,
+   "votes": 7197,
    "categories": [
     "Bluffing",
     "Deduction",
@@ -3718,6 +3928,8 @@
    "minAge": 2,
    "rating": 6.7,
    "weight": 1,
+   "bayes": 6.02,
+   "votes": 2097,
    "categories": [
     "Children's Game",
     "Educational",
@@ -3748,6 +3960,8 @@
    "minAge": 12,
    "rating": 7.4,
    "weight": 2.6,
+   "bayes": 6.36,
+   "votes": 2011,
    "categories": [
     "City Building"
    ],
@@ -3781,6 +3995,8 @@
    "minAge": 8,
    "rating": 7.2,
    "weight": 1,
+   "bayes": 6.99,
+   "votes": 28471,
    "categories": [
     "Card Game",
     "Novel-based",
@@ -3814,6 +4030,8 @@
    "minAge": 10,
    "rating": 6.7,
    "weight": 1.7,
+   "bayes": 6.64,
+   "votes": 55208,
    "categories": [
     "Adventure",
     "Fantasy",
@@ -3857,6 +4075,8 @@
    "minAge": 14,
    "rating": 7.7,
    "weight": 2.1,
+   "bayes": 7.11,
+   "votes": 7259,
    "categories": [
     "Adventure",
     "Exploration",
@@ -3896,6 +4116,8 @@
    "minAge": 10,
    "rating": 7,
    "weight": 2.4,
+   "bayes": 6.75,
+   "votes": 12231,
    "categories": [
     "Card Game"
    ],
@@ -3927,6 +4149,8 @@
    "minAge": 12,
    "rating": 7.5,
    "weight": 2.5,
+   "bayes": 5.65,
+   "votes": 276,
    "categories": [
     "Miniatures",
     "Wargame",
@@ -3960,6 +4184,8 @@
    "minAge": 8,
    "rating": 7.1,
    "weight": 1,
+   "bayes": 6.35,
+   "votes": 3099,
    "categories": [
     "American West",
     "Card Game"
@@ -3990,6 +4216,8 @@
    "minAge": 10,
    "rating": 6.6,
    "weight": 2.2,
+   "bayes": 5.96,
+   "votes": 1974,
    "categories": [
     "Dice"
    ],
@@ -4021,6 +4249,8 @@
    "minAge": 10,
    "rating": 7,
    "weight": 2.1,
+   "bayes": 5.99,
+   "votes": 1278,
    "categories": [
     "Abstract Strategy",
     "Puzzle"
@@ -4051,6 +4281,8 @@
    "minAge": 8,
    "rating": 6.7,
    "weight": 1,
+   "bayes": null,
+   "votes": 27,
    "categories": [
     "Abstract Strategy",
     "Space Exploration"
@@ -4082,6 +4314,8 @@
    "minAge": 10,
    "rating": 7.3,
    "weight": 2.3,
+   "bayes": 7.18,
+   "votes": 36096,
    "categories": [
     "Real-time",
     "Science Fiction",
@@ -4124,6 +4358,8 @@
    "minAge": 11,
    "rating": 8,
    "weight": 2.6,
+   "bayes": 6.12,
+   "votes": 881,
    "categories": [
     "Book",
     "Miniatures",
@@ -4156,6 +4392,8 @@
    "minAge": 10,
    "rating": 7.4,
    "weight": 3,
+   "bayes": 5.92,
+   "votes": 743,
    "categories": [],
    "mechanics": [
     "Tile Placement"
@@ -4181,6 +4419,8 @@
    "minAge": 14,
    "rating": 5.5,
    "weight": 2.9,
+   "bayes": 5.48,
+   "votes": 411,
    "categories": [
     "Industry / Manufacturing",
     "Negotiation",
@@ -4215,6 +4455,8 @@
    "minAge": 8,
    "rating": 6.7,
    "weight": 1.2,
+   "bayes": 5.67,
+   "votes": 399,
    "categories": [
     "Action / Dexterity"
    ],
@@ -4243,6 +4485,8 @@
    "minAge": 12,
    "rating": 6.6,
    "weight": 2.8,
+   "bayes": 5.63,
+   "votes": 387,
    "categories": [
     "Fantasy",
     "Humor",
@@ -4273,6 +4517,8 @@
    "minAge": 12,
    "rating": 8.1,
    "weight": 3.7,
+   "bayes": 7.96,
+   "votes": 44390,
    "categories": [
     "American West",
     "Animals"
@@ -4309,6 +4555,8 @@
    "minAge": 8,
    "rating": 7.7,
    "weight": 1.9,
+   "bayes": 5.64,
+   "votes": 249,
    "categories": [
     "Card Game",
     "Economic",
@@ -4341,6 +4589,8 @@
    "minAge": 6,
    "rating": 4.9,
    "weight": 1.1,
+   "bayes": 4.96,
+   "votes": 7672,
    "categories": [
     "Children's Game",
     "Deduction",
@@ -4372,6 +4622,8 @@
    "minAge": 8,
    "rating": 7,
    "weight": 1.7,
+   "bayes": 6.92,
+   "votes": 53568,
    "categories": [
     "Card Game",
     "Deduction",
@@ -4408,6 +4660,8 @@
    "minAge": 10,
    "rating": 7.4,
    "weight": 1.7,
+   "bayes": 7.22,
+   "votes": 21998,
    "categories": [
     "Card Game",
     "Medieval"
@@ -4442,6 +4696,8 @@
    "minAge": 10,
    "rating": 8,
    "weight": 2,
+   "bayes": 7.79,
+   "votes": 35501,
    "categories": [
     "Abstract Strategy",
     "Animals",
@@ -4481,6 +4737,8 @@
    "minAge": 10,
    "rating": 8.1,
    "weight": 2.4,
+   "bayes": 6.91,
+   "votes": 3077,
    "categories": [
     "Expansion for Base-game",
     "Racing",
@@ -4519,6 +4777,8 @@
    "minAge": 10,
    "rating": 8,
    "weight": 2.2,
+   "bayes": 7.79,
+   "votes": 44785,
    "categories": [
     "Racing",
     "Sports"
@@ -4561,6 +4821,8 @@
    "minAge": 8,
    "rating": 7,
    "weight": 1.2,
+   "bayes": 6.54,
+   "votes": 6389,
    "categories": [
     "Card Game",
     "Print & Play"
@@ -4591,6 +4853,8 @@
    "minAge": 12,
    "rating": 7.5,
    "weight": 1.9,
+   "bayes": 7.19,
+   "votes": 20325,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -4631,6 +4895,8 @@
    "minAge": 12,
    "rating": 7.8,
    "weight": 1.7,
+   "bayes": 5.87,
+   "votes": 520,
    "categories": [
     "Card Game",
     "Expansion for Base-game",
@@ -4672,6 +4938,8 @@
    "minAge": 12,
    "rating": 8.1,
    "weight": 2,
+   "bayes": 5.55,
+   "votes": 54,
    "categories": [
     "Expansion for Base-game",
     "Card Game",
@@ -4708,6 +4976,8 @@
    "minAge": 12,
    "rating": 7.9,
    "weight": 2.7,
+   "bayes": 5.98,
+   "votes": 710,
    "categories": [
     "Card Game",
     "Expansion for Base-game",
@@ -4744,6 +5014,8 @@
    "minAge": 10,
    "rating": 7.2,
    "weight": 1.5,
+   "bayes": 6.98,
+   "votes": 17322,
    "categories": [
     "Card Game"
    ],
@@ -4774,6 +5046,8 @@
    "minAge": 8,
    "rating": 7.2,
    "weight": 1.1,
+   "bayes": 5.83,
+   "votes": 615,
    "categories": [
     "American West",
     "Card Game"
@@ -4802,6 +5076,8 @@
    "minAge": 10,
    "rating": 5.9,
    "weight": 2.2,
+   "bayes": 5.56,
+   "votes": 494,
    "categories": [
     "Ancient",
     "Territory Building"
@@ -4833,6 +5109,8 @@
    "minAge": 8,
    "rating": 7,
    "weight": 2,
+   "bayes": 6,
+   "votes": 1269,
    "categories": [
     "Animals",
     "Environmental",
@@ -4865,6 +5143,8 @@
    "minAge": 6,
    "rating": 6.8,
    "weight": 1.1,
+   "bayes": 6.55,
+   "votes": 12492,
    "categories": [
     "Action / Dexterity",
     "Animals",
@@ -4896,6 +5176,8 @@
    "minAge": 10,
    "rating": 6.8,
    "weight": 2.1,
+   "bayes": 5.81,
+   "votes": 833,
    "categories": [
     "Educational"
    ],
@@ -4927,6 +5209,8 @@
    "minAge": 12,
    "rating": 7.3,
    "weight": 2,
+   "bayes": null,
+   "votes": 7,
    "categories": [
     "Adventure",
     "Dice",
@@ -4974,6 +5258,8 @@
    "minAge": 7,
    "rating": 5.8,
    "weight": 1.3,
+   "bayes": 5.6,
+   "votes": 1092,
    "categories": [
     "Abstract Strategy",
     "Memory"
@@ -5002,6 +5288,8 @@
    "minAge": 14,
    "rating": 7,
    "weight": 2.6,
+   "bayes": 6.43,
+   "votes": 4038,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -5035,6 +5323,8 @@
    "minAge": 10,
    "rating": 7.5,
    "weight": 1.5,
+   "bayes": 7.36,
+   "votes": 59577,
    "categories": [
     "Card Game",
     "Economic"
@@ -5074,6 +5364,8 @@
    "minAge": 6,
    "rating": 5.7,
    "weight": 1.1,
+   "bayes": 5.58,
+   "votes": 17846,
    "categories": [
     "Action / Dexterity",
     "Movies / TV / Radio theme",
@@ -5105,6 +5397,8 @@
    "minAge": 12,
    "rating": 6.7,
    "weight": 2.9,
+   "bayes": 5.78,
+   "votes": 803,
    "categories": [
     "Medieval"
    ],
@@ -5135,6 +5429,8 @@
    "minAge": 5,
    "rating": 6.8,
    "weight": 1,
+   "bayes": 5.55,
+   "votes": 101,
    "categories": [
     "Children's Game"
    ],
@@ -5163,6 +5459,8 @@
    "minAge": 4,
    "rating": 7.3,
    "weight": null,
+   "bayes": null,
+   "votes": 6,
    "categories": [
     "Animals",
     "Children's Game"
@@ -5192,6 +5490,8 @@
    "minAge": 7,
    "rating": 7.2,
    "weight": 1.3,
+   "bayes": 6.47,
+   "votes": 4411,
    "categories": [
     "Adventure",
     "Children's Game",
@@ -5228,6 +5528,8 @@
    "minAge": 6,
    "rating": 6.3,
    "weight": 1,
+   "bayes": 5.54,
+   "votes": 141,
    "categories": [
     "Action / Dexterity",
     "Card Game",
@@ -5258,6 +5560,8 @@
    "minAge": 8,
    "rating": 7.1,
    "weight": 1.5,
+   "bayes": 7,
+   "votes": 77075,
    "categories": [
     "Dice",
     "Fighting",
@@ -5295,6 +5599,8 @@
    "minAge": 7,
    "rating": 7.4,
    "weight": 1.1,
+   "bayes": 6.22,
+   "votes": 1729,
    "categories": [
     "Card Game",
     "Humor",
@@ -5331,6 +5637,8 @@
    "minAge": 10,
    "rating": 7.1,
    "weight": 1.8,
+   "bayes": 5.7,
+   "votes": 519,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -5365,6 +5673,8 @@
    "minAge": 8,
    "rating": 6.9,
    "weight": 1.3,
+   "bayes": 5.61,
+   "votes": 242,
    "categories": [
     "Animals"
    ],
@@ -5393,6 +5703,8 @@
    "minAge": 4,
    "rating": 6.6,
    "weight": 1,
+   "bayes": 5.73,
+   "votes": 627,
    "categories": [
     "Action / Dexterity"
    ],
@@ -5418,6 +5730,8 @@
    "minAge": 10,
    "rating": 9.3,
    "weight": null,
+   "bayes": null,
+   "votes": 2,
    "categories": [
     "Card Game",
     "Educational"
@@ -5450,6 +5764,8 @@
    "minAge": 10,
    "rating": 7,
    "weight": 1.4,
+   "bayes": 6.56,
+   "votes": 6096,
    "categories": [
     "Card Game"
    ],
@@ -5481,6 +5797,8 @@
    "minAge": null,
    "rating": 6.8,
    "weight": null,
+   "bayes": null,
+   "votes": 7,
    "categories": [
     "Card Game",
     "Trains"
@@ -5509,6 +5827,8 @@
    "minAge": 12,
    "rating": 8.1,
    "weight": 2.9,
+   "bayes": 7.92,
+   "votes": 60059,
    "categories": [
     "Adventure",
     "Card Game",
@@ -5552,6 +5872,8 @@
    "minAge": 8,
    "rating": 7.1,
    "weight": 2.2,
+   "bayes": 6.2,
+   "votes": 2114,
    "categories": [
     "City Building",
     "Science Fiction"
@@ -5582,6 +5904,8 @@
    "minAge": 12,
    "rating": 6.3,
    "weight": 3.2,
+   "bayes": 5.61,
+   "votes": 441,
    "categories": [
     "Fantasy",
     "Wargame"
@@ -5613,6 +5937,8 @@
    "minAge": 8,
    "rating": 6.9,
    "weight": 1.7,
+   "bayes": 6.77,
+   "votes": 24399,
    "categories": [
     "Exploration",
     "Fantasy",
@@ -5652,6 +5978,8 @@
    "minAge": 5,
    "rating": 6.6,
    "weight": 1.6,
+   "bayes": 5.72,
+   "votes": 649,
    "categories": [
     "Children's Game",
     "Fantasy",
@@ -5685,6 +6013,8 @@
    "minAge": 8,
    "rating": 7,
    "weight": 1.1,
+   "bayes": 5.73,
+   "votes": 451,
    "categories": [
     "Children's Game",
     "Deduction",
@@ -5721,6 +6051,8 @@
    "minAge": 10,
    "rating": 6.1,
    "weight": 2.4,
+   "bayes": 5.81,
+   "votes": 3454,
    "categories": [
     "Fantasy",
     "Fighting",
@@ -5756,6 +6088,8 @@
    "minAge": 6,
    "rating": 5.9,
    "weight": 1,
+   "bayes": 5.51,
+   "votes": 85,
    "categories": [
     "Action / Dexterity",
     "Party Game"
@@ -5787,6 +6121,8 @@
    "minAge": 12,
    "rating": 7.9,
    "weight": 3.9,
+   "bayes": 7.62,
+   "votes": 19127,
    "categories": [
     "Economic",
     "Exploration",
@@ -5834,6 +6170,8 @@
    "minAge": 13,
    "rating": 6.5,
    "weight": 2,
+   "bayes": 5.85,
+   "votes": 1528,
    "categories": [
     "Card Game",
     "Political",
@@ -5866,6 +6204,8 @@
    "minAge": 7,
    "rating": 6.2,
    "weight": 1.1,
+   "bayes": 5.62,
+   "votes": 540,
    "categories": [
     "Action / Dexterity",
     "Deduction",
@@ -5896,6 +6236,8 @@
    "minAge": 3,
    "rating": 6.5,
    "weight": 1.2,
+   "bayes": 5.57,
+   "votes": 169,
    "categories": [
     "Animals",
     "Children's Game",
@@ -5927,6 +6269,8 @@
    "minAge": 3,
    "rating": 4.8,
    "weight": 1.1,
+   "bayes": 5.06,
+   "votes": 3620,
    "categories": [
     "Animals",
     "Card Game",
@@ -5965,6 +6309,8 @@
    "minAge": 8,
    "rating": 4.8,
    "weight": null,
+   "bayes": null,
+   "votes": 8,
    "categories": [
     "Card Game"
    ],
@@ -5995,6 +6341,8 @@
    "minAge": 12,
    "rating": 7.4,
    "weight": 1.1,
+   "bayes": 7.2,
+   "votes": 20562,
    "categories": [
     "Deduction",
     "Murder / Mystery"
@@ -6026,6 +6374,8 @@
    "minAge": 10,
    "rating": 7.4,
    "weight": 2.2,
+   "bayes": 6.86,
+   "votes": 6020,
    "categories": [
     "Card Game",
     "Industry / Manufacturing"
@@ -6056,6 +6406,8 @@
    "minAge": 8,
    "rating": 7.5,
    "weight": 1.9,
+   "bayes": 7.06,
+   "votes": 9703,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -6087,6 +6439,8 @@
    "minAge": 8,
    "rating": 5.4,
    "weight": 1,
+   "bayes": 5.49,
+   "votes": 175,
    "categories": [
     "Party Game"
    ],
@@ -6114,6 +6468,8 @@
    "minAge": 8,
    "rating": 6.4,
    "weight": 1,
+   "bayes": 5.54,
+   "votes": 137,
    "categories": [
     "Memory",
     "Real-time",
@@ -6148,6 +6504,8 @@
    "minAge": 13,
    "rating": 7.6,
    "weight": 2.7,
+   "bayes": 6.71,
+   "votes": 4022,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -6182,6 +6540,8 @@
    "minAge": 10,
    "rating": 6.9,
    "weight": null,
+   "bayes": 5.52,
+   "votes": 43,
    "categories": [
     "Animals",
     "Dice",
@@ -6213,6 +6573,8 @@
    "minAge": 6,
    "rating": 6.4,
    "weight": 1,
+   "bayes": 5.52,
+   "votes": 51,
    "categories": [
     "Card Game"
    ],
@@ -6240,6 +6602,8 @@
    "minAge": 5,
    "rating": 6.6,
    "weight": 1,
+   "bayes": 6.09,
+   "votes": 2908,
    "categories": [
     "Children's Game",
     "Dice",
@@ -6273,6 +6637,8 @@
    "minAge": 10,
    "rating": 5.9,
    "weight": 1.8,
+   "bayes": 5.69,
+   "votes": 54181,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -6306,6 +6672,8 @@
    "minAge": 10,
    "rating": 7,
    "weight": 2.2,
+   "bayes": 5.91,
+   "votes": 1103,
    "categories": [
     "Science Fiction",
     "Wargame"
@@ -6337,6 +6705,8 @@
    "minAge": 10,
    "rating": 7.2,
    "weight": 1.9,
+   "bayes": 7.04,
+   "votes": 50314,
    "categories": [
     "Deduction",
     "Murder / Mystery",
@@ -6375,6 +6745,8 @@
    "minAge": 8,
    "rating": 8.6,
    "weight": 1,
+   "bayes": null,
+   "votes": 5,
    "categories": [
     "Card Game"
    ],
@@ -6402,6 +6774,8 @@
    "minAge": 12,
    "rating": 7.7,
    "weight": 3.8,
+   "bayes": 5.81,
+   "votes": 469,
    "categories": [
     "Fighting",
     "Miniatures",
@@ -6435,6 +6809,8 @@
    "minAge": 12,
    "rating": 8.2,
    "weight": 3.5,
+   "bayes": 7.94,
+   "votes": 38883,
    "categories": [
     "Adventure",
     "Horror",
@@ -6479,6 +6855,8 @@
    "minAge": 8,
    "rating": 7.4,
    "weight": 2.6,
+   "bayes": 7.07,
+   "votes": 15912,
    "categories": [
     "Collectible Components",
     "Fighting",
@@ -6519,6 +6897,8 @@
    "minAge": 8,
    "rating": 6.3,
    "weight": 1.8,
+   "bayes": 5.6,
+   "votes": 399,
    "categories": [
     "Fantasy"
    ],
@@ -6548,6 +6928,8 @@
    "minAge": 8,
    "rating": 6.8,
    "weight": 1.2,
+   "bayes": 5.75,
+   "votes": 615,
    "categories": [
     "Card Game",
     "Number",
@@ -6578,6 +6960,8 @@
    "minAge": 8,
    "rating": 6,
    "weight": 1,
+   "bayes": 5.6,
+   "votes": 805,
    "categories": [
     "Animals",
     "Card Game",
@@ -6609,6 +6993,8 @@
    "minAge": 14,
    "rating": 8.8,
    "weight": 2,
+   "bayes": null,
+   "votes": 8,
    "categories": [
     "Card Game",
     "Educational",
@@ -6643,6 +7029,8 @@
    "minAge": 12,
    "rating": 7.6,
    "weight": 2.8,
+   "bayes": 5.7,
+   "votes": 343,
    "categories": [
     "Ancient",
     "Miniatures",
@@ -6675,6 +7063,8 @@
    "minAge": 10,
    "rating": 7.6,
    "weight": 2.7,
+   "bayes": 7.3,
+   "votes": 16863,
    "categories": [
     "Card Game",
     "Exploration",
@@ -6710,6 +7100,8 @@
    "minAge": 13,
    "rating": 8.5,
    "weight": 2.8,
+   "bayes": 8.34,
+   "votes": 58148,
    "categories": [
     "Environmental",
     "Medical"
@@ -6748,6 +7140,8 @@
    "minAge": 8,
    "rating": 7.6,
    "weight": 1.6,
+   "bayes": 7.47,
+   "votes": 75709,
    "categories": [
     "Abstract Strategy",
     "Economic",
@@ -6785,6 +7179,8 @@
    "minAge": 14,
    "rating": 6.4,
    "weight": 1.3,
+   "bayes": 5.52,
+   "votes": 78,
    "categories": [
     "Comic Book / Strip",
     "Nautical",
@@ -6817,6 +7213,8 @@
    "minAge": 10,
    "rating": 4.5,
    "weight": null,
+   "bayes": null,
+   "votes": 2,
    "categories": [
     "Deduction",
     "Educational",
@@ -6847,6 +7245,8 @@
    "minAge": 6,
    "rating": 7.3,
    "weight": 1.1,
+   "bayes": 6.98,
+   "votes": 11949,
    "categories": [
     "Action / Dexterity",
     "Children's Game",
@@ -6880,6 +7280,8 @@
    "minAge": 8,
    "rating": 6.9,
    "weight": 1.3,
+   "bayes": 5.69,
+   "votes": 418,
    "categories": [
     "Card Game"
    ],
@@ -6908,6 +7310,8 @@
    "minAge": 10,
    "rating": 7.1,
    "weight": 1.2,
+   "bayes": 6.91,
+   "votes": 24038,
    "categories": [
     "Card Game"
    ],
@@ -6938,6 +7342,8 @@
    "minAge": 10,
    "rating": 7,
    "weight": 2.2,
+   "bayes": 6.38,
+   "votes": 3593,
    "categories": [
     "Abstract Strategy"
    ],
@@ -6968,6 +7374,8 @@
    "minAge": 12,
    "rating": 8,
    "weight": 3,
+   "bayes": 6.47,
+   "votes": 1677,
    "categories": [
     "City Building",
     "Economic",
@@ -7006,6 +7414,8 @@
    "minAge": null,
    "rating": 9,
    "weight": 2.3,
+   "bayes": null,
+   "votes": 22,
    "categories": [
     "Miniatures",
     "Science Fiction",
@@ -7036,6 +7446,8 @@
    "minAge": 8,
    "rating": 7.3,
    "weight": 1.6,
+   "bayes": 6.9,
+   "votes": 8290,
    "categories": [
     "Economic"
    ],
@@ -7069,6 +7481,8 @@
    "minAge": 10,
    "rating": 7.8,
    "weight": 1.9,
+   "bayes": 7.66,
+   "votes": 61045,
    "categories": [
     "Fantasy"
    ],
@@ -7107,6 +7521,8 @@
    "minAge": 6,
    "rating": 6.2,
    "weight": 1,
+   "bayes": 5.75,
+   "votes": 1689,
    "categories": [
     "Action / Dexterity",
     "Children's Game",
@@ -7136,6 +7552,8 @@
    "minAge": 10,
    "rating": 7.3,
    "weight": 1.7,
+   "bayes": 5.68,
+   "votes": 471,
    "categories": [
     "Animals",
     "Card Game",
@@ -7169,6 +7587,8 @@
    "minAge": 13,
    "rating": 7.4,
    "weight": 3.4,
+   "bayes": 6.71,
+   "votes": 4191,
    "categories": [
     "Animals"
    ],
@@ -7201,6 +7621,8 @@
    "minAge": 8,
    "rating": 7.4,
    "weight": 1.9,
+   "bayes": 6.66,
+   "votes": 4159,
    "categories": [
     "Card Game"
    ],
@@ -7230,6 +7652,8 @@
    "minAge": 9,
    "rating": 6.9,
    "weight": 1.7,
+   "bayes": 6.67,
+   "votes": 17656,
    "categories": [
     "Card Game",
     "Number"
@@ -7263,6 +7687,8 @@
    "minAge": 10,
    "rating": 7.4,
    "weight": 2,
+   "bayes": 6.97,
+   "votes": 9907,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -7298,6 +7724,8 @@
    "minAge": 14,
    "rating": 7.4,
    "weight": 2.2,
+   "bayes": 6.95,
+   "votes": 11214,
    "categories": [
     "Horror",
     "Novel-based"
@@ -7332,6 +7760,8 @@
    "minAge": 12,
    "rating": 7.6,
    "weight": 2.7,
+   "bayes": 7.38,
+   "votes": 26446,
    "categories": [
     "Card Game",
     "Fantasy"
@@ -7368,6 +7798,8 @@
    "minAge": 5,
    "rating": 7.2,
    "weight": 1.1,
+   "bayes": 6.7,
+   "votes": 6121,
    "categories": [
     "Action / Dexterity",
     "Animals",
@@ -7403,6 +7835,8 @@
    "minAge": 10,
    "rating": 5.6,
    "weight": 2.1,
+   "bayes": 5.47,
+   "votes": 39349,
    "categories": [
     "Territory Building",
     "Wargame"
@@ -7439,6 +7873,8 @@
    "minAge": 8,
    "rating": 6.9,
    "weight": 1,
+   "bayes": 5.89,
+   "votes": 1350,
    "categories": [
     "Card Game",
     "Children's Game",
@@ -7473,6 +7909,8 @@
    "minAge": 14,
    "rating": 7.5,
    "weight": 2.5,
+   "bayes": 6.63,
+   "votes": 3399,
    "categories": [
     "Music"
    ],
@@ -7507,6 +7945,8 @@
    "minAge": 14,
    "rating": 8.1,
    "weight": 3.8,
+   "bayes": 7.88,
+   "votes": 67424,
    "categories": [
     "Animals",
     "Fantasy",
@@ -7553,6 +7993,8 @@
    "minAge": 8,
    "rating": 6.6,
    "weight": 2,
+   "bayes": 5.55,
+   "votes": 125,
    "categories": [
     "Animals",
     "Card Game",
@@ -7583,6 +8025,8 @@
    "minAge": 12,
    "rating": 7.4,
    "weight": 3.5,
+   "bayes": 5.56,
+   "votes": 98,
    "categories": [
     "Card Game",
     "Fantasy"
@@ -7612,6 +8056,8 @@
    "minAge": 14,
    "rating": 7.6,
    "weight": 3.8,
+   "bayes": 7.07,
+   "votes": 8641,
    "categories": [
     "Adventure",
     "Exploration",
@@ -7649,6 +8095,8 @@
    "minAge": 7,
    "rating": 6.7,
    "weight": 1.5,
+   "bayes": 5.91,
+   "votes": 1283,
    "categories": [
     "Fantasy",
     "Humor",
@@ -7681,6 +8129,8 @@
    "minAge": 8,
    "rating": 6.5,
    "weight": 1.3,
+   "bayes": 6.41,
+   "votes": 37254,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -7720,6 +8170,8 @@
    "minAge": 6,
    "rating": 7.1,
    "weight": 1,
+   "bayes": 5.53,
+   "votes": 59,
    "categories": [
     "Animals",
     "Card Game",
@@ -7759,6 +8211,8 @@
    "minAge": 10,
    "rating": 6.5,
    "weight": 1.5,
+   "bayes": 5.6,
+   "votes": 319,
    "categories": [
     "Card Game"
    ],
@@ -7789,6 +8243,8 @@
    "minAge": 8,
    "rating": 7.5,
    "weight": 1.5,
+   "bayes": 7.28,
+   "votes": 25601,
    "categories": [
     "Animals",
     "Card Game"
@@ -7824,6 +8280,8 @@
    "minAge": 14,
    "rating": 8.4,
    "weight": 3.8,
+   "bayes": 8.07,
+   "votes": 23738,
    "categories": [
     "Science Fiction",
     "Space Exploration"
@@ -7859,6 +8317,8 @@
    "minAge": 12,
    "rating": 7.5,
    "weight": 2.2,
+   "bayes": 6.94,
+   "votes": 6666,
    "categories": [
     "Deduction",
     "Murder / Mystery",
@@ -7894,6 +8354,8 @@
    "minAge": 10,
    "rating": 7.2,
    "weight": 1.1,
+   "bayes": 7.01,
+   "votes": 29741,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -7928,6 +8390,8 @@
    "minAge": 8,
    "rating": 7.5,
    "weight": 1.7,
+   "bayes": 7.22,
+   "votes": 16890,
    "categories": [
     "Card Game",
     "Nautical",
@@ -7960,6 +8424,8 @@
    "minAge": 8,
    "rating": 5.9,
    "weight": 1,
+   "bayes": 5.53,
+   "votes": 289,
    "categories": [
     "Card Game",
     "Children's Game",
@@ -7990,6 +8456,8 @@
    "minAge": 8,
    "rating": 7.2,
    "weight": 2.3,
+   "bayes": 7.08,
+   "votes": 75725,
    "categories": [
     "Fantasy",
     "Fighting",
@@ -8026,6 +8494,8 @@
    "minAge": 10,
    "rating": 7.4,
    "weight": 1.2,
+   "bayes": 6.74,
+   "votes": 4600,
    "categories": [
     "Party Game",
     "Trivia"
@@ -8056,6 +8526,8 @@
    "minAge": 7,
    "rating": 7.2,
    "weight": 1,
+   "bayes": 5.55,
+   "votes": 81,
    "categories": [
     "Children's Game",
     "Trivia"
@@ -8086,6 +8558,8 @@
    "minAge": 10,
    "rating": 7.8,
    "weight": 1,
+   "bayes": 5.7,
+   "votes": 225,
    "categories": [
     "Expansion for Base-game",
     "Trivia"
@@ -8115,6 +8589,8 @@
    "minAge": 10,
    "rating": 7.6,
    "weight": 1.1,
+   "bayes": 7.26,
+   "votes": 13197,
    "categories": [
     "Party Game",
     "Word Game"
@@ -8144,6 +8620,8 @@
    "minAge": 10,
    "rating": 6.7,
    "weight": 1,
+   "bayes": 6,
+   "votes": 1971,
    "categories": [
     "Party Game"
    ],
@@ -8172,6 +8650,8 @@
    "minAge": 10,
    "rating": 7.4,
    "weight": 1.8,
+   "bayes": 7.29,
+   "votes": 92615,
    "categories": [
     "Card Game",
     "Economic",
@@ -8204,6 +8684,8 @@
    "minAge": 4,
    "rating": 6.4,
    "weight": 1.1,
+   "bayes": 5.9,
+   "votes": 2084,
    "categories": [
     "Children's Game",
     "Fantasy",
@@ -8234,6 +8716,8 @@
    "minAge": 6,
    "rating": 6.5,
    "weight": 1,
+   "bayes": 6.35,
+   "votes": 23022,
    "categories": [
     "Card Game",
     "Children's Game",
@@ -8270,6 +8754,8 @@
    "minAge": 10,
    "rating": 7,
    "weight": 1.8,
+   "bayes": 6.16,
+   "votes": 1902,
    "categories": [
     "Abstract Strategy",
     "Animals",
@@ -8303,6 +8789,8 @@
    "minAge": 13,
    "rating": 6.7,
    "weight": 1.2,
+   "bayes": 6.59,
+   "votes": 22652,
    "categories": [
     "Bluffing",
     "Deduction",
@@ -8343,6 +8831,8 @@
    "minAge": 12,
    "rating": 7.5,
    "weight": 1.9,
+   "bayes": 7.4,
+   "votes": 48706,
    "categories": [
     "Card Game",
     "Fighting",
@@ -8386,6 +8876,8 @@
    "minAge": 12,
    "rating": 7.8,
    "weight": 1.9,
+   "bayes": 7.24,
+   "votes": 8951,
    "categories": [
     "Card Game",
     "Fighting",
@@ -8419,6 +8911,8 @@
    "minAge": 12,
    "rating": 7.9,
    "weight": 1.9,
+   "bayes": 7.18,
+   "votes": 6481,
    "categories": [
     "Card Game",
     "Fighting",
@@ -8460,6 +8954,8 @@
    "minAge": 12,
    "rating": 7.2,
    "weight": 1.9,
+   "bayes": 6.3,
+   "votes": 2306,
    "categories": [
     "Expansion for Base-game",
     "Card Game",
@@ -8496,6 +8992,8 @@
    "minAge": 14,
    "rating": 8,
    "weight": 3.3,
+   "bayes": 7.64,
+   "votes": 26257,
    "categories": [
     "Adventure",
     "Exploration",
@@ -8552,6 +9050,8 @@
    "minAge": 12,
    "rating": 7.8,
    "weight": 1.8,
+   "bayes": 5.81,
+   "votes": 435,
    "categories": [
     "Expansion for Base-game",
     "Adventure",
@@ -8592,6 +9092,8 @@
    "minAge": 14,
    "rating": 8.5,
    "weight": 3.2,
+   "bayes": 6.14,
+   "votes": 773,
    "categories": [
     "Expansion for Base-game",
     "Miniatures",
@@ -8630,6 +9132,8 @@
    "minAge": 12,
    "rating": 8.5,
    "weight": 3.2,
+   "bayes": 6.43,
+   "votes": 1228,
    "categories": [
     "Expansion for Base-game",
     "Adventure",
@@ -8669,6 +9173,8 @@
    "minAge": 14,
    "rating": 8.4,
    "weight": 3.1,
+   "bayes": 6.58,
+   "votes": 1626,
    "categories": [
     "Expansion for Base-game",
     "Adventure",
@@ -8712,6 +9218,8 @@
    "minAge": 14,
    "rating": 8.3,
    "weight": 3.3,
+   "bayes": 6.23,
+   "votes": 1004,
    "categories": [
     "Expansion for Base-game",
     "Adventure",
@@ -8754,6 +9262,8 @@
    "minAge": 14,
    "rating": 8.2,
    "weight": 3.3,
+   "bayes": 6.53,
+   "votes": 1695,
    "categories": [
     "Expansion for Base-game",
     "Miniatures",
@@ -8789,6 +9299,8 @@
    "minAge": 14,
    "rating": 7.8,
    "weight": 2.6,
+   "bayes": 7.38,
+   "votes": 15789,
    "categories": [
     "Adventure",
     "Exploration",
@@ -8830,6 +9342,8 @@
    "minAge": 8,
    "rating": 7.4,
    "weight": 1.5,
+   "bayes": 5.69,
+   "votes": 287,
    "categories": [
     "Animals",
     "Card Game"
@@ -8861,6 +9375,8 @@
    "minAge": 10,
    "rating": 7.5,
    "weight": 2.5,
+   "bayes": 7.38,
+   "votes": 56573,
    "categories": [
     "Dice",
     "Economic",
@@ -8897,6 +9413,8 @@
    "minAge": 12,
    "rating": 8.9,
    "weight": null,
+   "bayes": null,
+   "votes": 16,
    "categories": [
     "Card Game",
     "Educational",
@@ -8928,6 +9446,8 @@
    "minAge": 8,
    "rating": 6.8,
    "weight": 2.4,
+   "bayes": 5.75,
+   "votes": 604,
    "categories": [
     "Exploration",
     "Fantasy",
@@ -8964,6 +9484,8 @@
    "minAge": 8,
    "rating": 7.3,
    "weight": 1.7,
+   "bayes": 7.11,
+   "votes": 28257,
    "categories": [
     "Adventure",
     "Animals",
@@ -9005,6 +9527,8 @@
    "minAge": 8,
    "rating": 7.4,
    "weight": 1.3,
+   "bayes": 7.21,
+   "votes": 41381,
    "categories": [
     "Card Game",
     "Party Game"
@@ -9040,6 +9564,8 @@
    "minAge": 8,
    "rating": 6.6,
    "weight": null,
+   "bayes": null,
+   "votes": 11,
    "categories": [
     "Card Game",
     "Children's Game",
@@ -9072,6 +9598,8 @@
    "minAge": 8,
    "rating": 6.4,
    "weight": 1,
+   "bayes": 6.15,
+   "votes": 9574,
    "categories": [
     "Action / Dexterity",
     "Card Game",
@@ -9108,6 +9636,8 @@
    "minAge": 11,
    "rating": 6.5,
    "weight": 2.7,
+   "bayes": 6,
+   "votes": 3315,
    "categories": [
     "Fantasy",
     "Fighting",
@@ -9143,6 +9673,8 @@
    "minAge": 10,
    "rating": 7,
    "weight": 1.5,
+   "bayes": 6.4,
+   "votes": 3827,
    "categories": [
     "Card Game"
    ],
@@ -9175,6 +9707,8 @@
    "minAge": 12,
    "rating": 8.3,
    "weight": 3.3,
+   "bayes": 8.18,
+   "votes": 116289,
    "categories": [
     "Civilization",
     "Economic",
@@ -9222,6 +9756,8 @@
    "minAge": 8,
    "rating": 4.6,
    "weight": 1.2,
+   "bayes": 5.48,
+   "votes": 65,
    "categories": [
     "Children's Game",
     "Fantasy",
@@ -9254,6 +9790,8 @@
    "minAge": 10,
    "rating": 7.7,
    "weight": 2,
+   "bayes": 7.61,
+   "votes": 50020,
    "categories": [
     "Card Game",
     "Science Fiction",
@@ -9287,6 +9825,8 @@
    "minAge": 14,
    "rating": 7.1,
    "weight": 2,
+   "bayes": 6.86,
+   "votes": 15797,
    "categories": [
     "Card Game",
     "World War I"
@@ -9320,6 +9860,8 @@
    "minAge": 12,
    "rating": 7,
    "weight": 2.4,
+   "bayes": 6.41,
+   "votes": 4266,
    "categories": [
     "Card Game",
     "Horror"
@@ -9357,6 +9899,8 @@
    "minAge": 8,
    "rating": 6.9,
    "weight": null,
+   "bayes": null,
+   "votes": 13,
    "categories": [
     "Fantasy",
     "Humor",
@@ -9386,6 +9930,8 @@
    "minAge": 14,
    "rating": 5.6,
    "weight": 2.2,
+   "bayes": 5.52,
+   "votes": 704,
    "categories": [
     "Dice",
     "Fantasy",
@@ -9418,6 +9964,8 @@
    "minAge": 6,
    "rating": 6.8,
    "weight": 1.2,
+   "bayes": 6.42,
+   "votes": 6905,
    "categories": [
     "Children's Game",
     "Fantasy",
@@ -9452,6 +10000,8 @@
    "minAge": 10,
    "rating": 7.7,
    "weight": 2.8,
+   "bayes": 7.33,
+   "votes": 16210,
    "categories": [
     "Dice",
     "Economic"
@@ -9490,6 +10040,8 @@
    "minAge": 10,
    "rating": 7.9,
    "weight": 2.9,
+   "bayes": 6.2,
+   "votes": 1085,
    "categories": [
     "Expansion for Base-game",
     "Dice",
@@ -9529,6 +10081,8 @@
    "minAge": 13,
    "rating": 7.2,
    "weight": 1.6,
+   "bayes": 7.03,
+   "votes": 43096,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -9569,6 +10123,8 @@
    "minAge": 14,
    "rating": 6.8,
    "weight": 2.5,
+   "bayes": 5.51,
+   "votes": 31,
    "categories": [
     "Card Game"
    ],
@@ -9597,6 +10153,8 @@
    "minAge": 10,
    "rating": 6.7,
    "weight": 1.3,
+   "bayes": 6.41,
+   "votes": 13159,
    "categories": [
     "Bluffing",
     "Deduction",
@@ -9633,6 +10191,8 @@
    "minAge": 12,
    "rating": 8,
    "weight": 3.1,
+   "bayes": 7.7,
+   "votes": 25506,
    "categories": [
     "Dice",
     "Economic",
@@ -9681,6 +10241,8 @@
    "minAge": 12,
    "rating": 8.4,
    "weight": 3.3,
+   "bayes": 6.97,
+   "votes": 2781,
    "categories": [
     "Expansion for Base-game",
     "Dice",
@@ -9716,6 +10278,8 @@
    "minAge": 10,
    "rating": 7.3,
    "weight": 2,
+   "bayes": 5.55,
+   "votes": 72,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -9751,6 +10315,8 @@
    "minAge": 14,
    "rating": 8.2,
    "weight": 4.4,
+   "bayes": 8,
+   "votes": 35423,
    "categories": [
     "Civilization",
     "Economic"
@@ -9787,6 +10353,8 @@
    "minAge": 8,
    "rating": 6.5,
    "weight": 1.3,
+   "bayes": 5.64,
+   "votes": 410,
    "categories": [
     "Dice",
     "Number",
@@ -9818,6 +10386,8 @@
    "minAge": 8,
    "rating": 7.5,
    "weight": 1.9,
+   "bayes": 7.39,
+   "votes": 87385,
    "categories": [
     "Trains"
    ],
@@ -9852,6 +10422,8 @@
    "minAge": 6,
    "rating": 7,
    "weight": 1.5,
+   "bayes": 6.21,
+   "votes": 2392,
    "categories": [
     "Children's Game",
     "Trains"
@@ -9884,6 +10456,8 @@
    "minAge": 6,
    "rating": 6.6,
    "weight": 1.2,
+   "bayes": 5.71,
+   "votes": 623,
    "categories": [
     "Action / Dexterity",
     "Animals",
@@ -9914,6 +10488,8 @@
    "minAge": 12,
    "rating": 7.2,
    "weight": 1.2,
+   "bayes": 5.59,
+   "votes": 175,
    "categories": [
     "Science Fiction"
    ],
@@ -9943,6 +10519,8 @@
    "minAge": 8,
    "rating": 7.8,
    "weight": 1.5,
+   "bayes": 7.3,
+   "votes": 9248,
    "categories": [
     "Wargame"
    ],
@@ -9973,6 +10551,8 @@
    "minAge": 6,
    "rating": 6.5,
    "weight": 1.1,
+   "bayes": 5.82,
+   "votes": 1282,
    "categories": [
     "Card Game"
    ],
@@ -10003,6 +10583,8 @@
    "minAge": 13,
    "rating": 8.2,
    "weight": 3.6,
+   "bayes": 8.03,
+   "votes": 52741,
    "categories": [
     "Modern Warfare",
     "Political",
@@ -10045,6 +10627,8 @@
    "minAge": 8,
    "rating": 6.7,
    "weight": 1.5,
+   "bayes": 6.41,
+   "votes": 10718,
    "categories": [
     "Puzzle",
     "Real-time"
@@ -10076,6 +10660,8 @@
    "minAge": 14,
    "rating": 7,
    "weight": 2.3,
+   "bayes": 6.12,
+   "votes": 1987,
    "categories": [
     "Animals",
     "Fantasy",
@@ -10110,6 +10696,8 @@
    "minAge": 9,
    "rating": 7.7,
    "weight": 2,
+   "bayes": 7.21,
+   "votes": 11373,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -10147,6 +10735,8 @@
    "minAge": 6,
    "rating": 5.5,
    "weight": 1.1,
+   "bayes": 5.36,
+   "votes": 35140,
    "categories": [
     "Card Game",
     "Children's Game",
@@ -10181,6 +10771,8 @@
    "minAge": 10,
    "rating": 6,
    "weight": 1.9,
+   "bayes": 5.52,
+   "votes": 158,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -10211,6 +10803,8 @@
    "minAge": 7,
    "rating": 6.7,
    "weight": 1.5,
+   "bayes": 6.07,
+   "votes": 2093,
    "categories": [
     "Card Game"
    ],
@@ -10241,6 +10835,8 @@
    "minAge": 8,
    "rating": 6.7,
    "weight": 1.1,
+   "bayes": 6.29,
+   "votes": 8696,
    "categories": [
     "Card Game",
     "Medical"
@@ -10271,6 +10867,8 @@
    "minAge": 8,
    "rating": 5.8,
    "weight": 1.1,
+   "bayes": 5.56,
+   "votes": 656,
    "categories": [
     "Party Game",
     "Word Game"
@@ -10303,6 +10901,8 @@
    "minAge": 12,
    "rating": 7.9,
    "weight": 3,
+   "bayes": 5.56,
+   "votes": 59,
    "categories": [
     "Expansion for Base-game",
     "Miniatures",
@@ -10334,6 +10934,8 @@
    "minAge": 13,
    "rating": 8,
    "weight": 2,
+   "bayes": 5.97,
+   "votes": 695,
    "categories": [
     "Aviation / Flight",
     "Card Game",
@@ -10371,6 +10973,8 @@
    "minAge": 10,
    "rating": 8,
    "weight": 2.5,
+   "bayes": 7.83,
+   "votes": 117325,
    "categories": [
     "Animals",
     "Card Game",
@@ -10413,6 +11017,8 @@
    "minAge": 10,
    "rating": 8.4,
    "weight": 2.7,
+   "bayes": 7.93,
+   "votes": 13698,
    "categories": [
     "Animals",
     "Economic",
@@ -10448,6 +11054,8 @@
    "minAge": 6,
    "rating": 6.2,
    "weight": 1,
+   "bayes": 5.54,
+   "votes": 152,
    "categories": [
     "Action / Dexterity",
     "Children's Game"
@@ -10477,6 +11085,8 @@
    "minAge": 10,
    "rating": 7.1,
    "weight": null,
+   "bayes": 5.52,
+   "votes": 41,
    "categories": [
     "Animals",
     "Dice",
@@ -10508,6 +11118,8 @@
    "minAge": 12,
    "rating": 8,
    "weight": 2.3,
+   "bayes": 7.08,
+   "votes": 4754,
    "categories": [
     "Card Game",
     "Science Fiction"
@@ -10545,6 +11157,8 @@
    "minAge": 8,
    "rating": 7,
    "weight": 1.6,
+   "bayes": 5.65,
+   "votes": 276,
    "categories": [
     "Adventure",
     "Fantasy"
@@ -10577,6 +11191,8 @@
    "minAge": 15,
    "rating": 5.8,
    "weight": 1.6,
+   "bayes": 5.61,
+   "votes": 15599,
    "categories": [
     "Exploration",
     "Fighting",
@@ -10614,6 +11230,8 @@
    "minAge": 16,
    "rating": 6.2,
    "weight": 1.7,
+   "bayes": 5.7,
+   "votes": 1526,
    "categories": [
     "Exploration",
     "Fighting",
