@@ -203,7 +203,7 @@ let all = [], base = [], byId = new Map();
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const dec = (s) => { const t = document.createElement("textarea"); t.innerHTML = s; return t.value; };
 const range = (a, b, u = "") => (a && b && a !== b ? `${a}–${b}${u}` : a || b ? `${a || b}${u}` : "—");
-const clean = (n) => n.replace(/\s*\((?:[^()]*\b(?:edition|edició|edición)\b[^()]*)\)/gi, "").trim();
+const clean = (n) => n.replace(/\s*\((?:[^()]*\b(?:spanish|catalan|english|german|french|italian|multilingual|castellano|català)\b[^()]*)\)/gi, "").trim();
 const isCa = (g) => (g.languages || []).includes("Catalan");
 const img = (g) => g.cover || g.thumbnail || "";
 const time = (g) => g.maxTime || g.minTime || 0;

@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototip C · Ludoteca · CROM — Club de Rol d'Olesa de Montserrat</title>
+<meta name="description" content="Tots els jocs de taula de la ludoteca del CROM, a Olesa de Montserrat: cerca per jugadors, durada, complexitat i temàtica.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3EADA;--paper:#FBF6EC;--line:#E2D4BC;--brown:#3F2020;--brown2:#5C2B22;--muted:#6E5045;--orange:#C05D3D;--orange-d:#A84A2C;--cream:#F7EFE2}
+*{box-sizing:border-box}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--brown);font:16px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+.h{font-family:Oswald,'Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.005em}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+svg.i{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* Capçalera */
+.top{background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.top img{height:48px;display:block}
+.top nav{display:flex;gap:22px;font:600 17px Oswald,sans-serif;text-transform:uppercase}
+.top nav a{text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}
+.top nav a[aria-current]{border-color:var(--orange)}
+
+/* Capçal */
+.hero{background:var(--brown);color:var(--cream);text-align:center;padding:48px 20px 34px}
+.hero h1{margin:0;font-size:clamp(46px,9vw,84px);line-height:1}
+.hero .sub{margin:10px auto 0;max-width:640px;color:#E5D3C4;font-size:17px}
+.hero .nums{margin-top:14px;display:inline-flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.hero .nums span{border:1px solid #6E3B30;border-radius:999px;padding:5px 12px;font-size:14px;color:#F2DCCB}
+.torn{display:block;width:100%;height:22px}
+
+/* Barra d'eines */
+.tools{position:sticky;top:0;z-index:20;background:rgba(243,234,218,.94);backdrop-filter:blur(8px);border-bottom:1px solid transparent}
+.tools.stuck{border-color:var(--line)}
+.tools .wrap{display:flex;gap:10px;align-items:center;padding-top:12px;padding-bottom:12px}
+.search{flex:1 1 auto;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:0 16px;min-width:0}
+.search input{flex:1;min-width:0;border:0;background:transparent;font:inherit;padding:11px 0;outline:none;color:var(--brown)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 18px;border-radius:999px;font-weight:700;border:2px solid var(--brown);background:transparent;white-space:nowrap}
+.btn.fill{background:var(--brown);color:var(--cream)}
+.btn .n{background:var(--orange);color:#fff;border-radius:999px;font-size:12px;padding:1px 8px}
+select.sort{height:46px;border-radius:999px;border:2px solid var(--brown);background:transparent;padding:0 14px;font:700 15px Inter,sans-serif;color:var(--brown)}
+
+/* Disposició */
+.layout{display:flex;gap:28px;align-items:flex-start;padding-top:20px;padding-bottom:60px}
+aside.filters{flex:0 0 280px;position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px}
+.fhead{display:none}
+.group{padding:14px 0;border-top:1px solid var(--line)}
+.group:first-of-type{border-top:0;padding-top:0}
+.group h3{margin:0 0 10px;font-size:14px;font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:38px;padding:6px 13px;border-radius:999px;border:1px solid #C9B497;background:#fff;font-size:14px;font-weight:600}
+.chip.sq{min-width:38px;padding:6px 0}
+.chip[aria-pressed=true]{background:var(--brown);border-color:var(--brown);color:var(--cream)}
+.filters select{width:100%;height:42px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px;font:inherit;color:var(--brown)}
+.clear{margin-top:14px;background:none;border:0;padding:6px 0;font-weight:700;color:var(--orange-d);text-decoration:underline}
+.fapply{display:none}
+.results{flex:1;min-width:0}
+.count{margin:0 0 14px;font-size:14px;color:var(--muted)}
+
+/* Targetes */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;padding:0;text-align:left;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(63,32,32,.14)}
+.cover{aspect-ratio:4/5;background:#E5D6BF;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover .ph{height:100%;display:flex;align-items:flex-end;padding:14px;color:#fff;font:700 22px/1 Oswald,sans-serif;text-transform:uppercase}
+.badges{position:absolute;top:8px;left:8px;right:8px;display:flex;justify-content:space-between;gap:6px;pointer-events:none}
+.badge{background:rgba(30,15,15,.78);color:#fff;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px}
+.badge.cat{background:#F4D23C;color:var(--brown)}
+.body{padding:11px 13px 13px;display:flex;flex-direction:column;gap:6px;flex:1}
+.name{font-weight:700;line-height:1.25;font-size:15px}
+.facts{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;color:var(--muted)}
+.facts span{display:inline-flex;align-items:center;gap:4px}
+.pips{display:flex;gap:3px;margin-top:auto;padding-top:2px}
+.pips i{width:16px;height:5px;border-radius:3px;background:#E2D4BC}
+.pips i.on{background:var(--orange)}
+.more{display:flex;justify-content:center;margin-top:28px}
+.empty{padding:60px 20px;text-align:center;color:var(--muted)}
+
+/* Fitxa */
+dialog.game{border:0;padding:0;border-radius:14px;width:min(760px,calc(100% - 24px));max-height:calc(100% - 24px);background:var(--paper);color:var(--brown)}
+dialog::backdrop{background:rgba(30,15,15,.62)}
+.gwrap{display:flex;flex-wrap:wrap}
+.gcover{flex:1 1 260px;background:#E5D6BF;min-height:280px}
+.gcover img{width:100%;height:100%;object-fit:cover;display:block}
+.ginfo{flex:1 1 320px;padding:22px 22px 24px;display:flex;flex-direction:column;gap:12px}
+.ginfo h2{margin:0;font-size:34px;line-height:1.05;color:var(--brown2)}
+.ginfo .orig{margin:-6px 0 0;font-size:13px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center}
+.stats div{background:var(--bg);border-radius:8px;padding:9px 4px}
+.stats strong{display:block;font-size:17px}
+.stats span{font-size:12px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#EDE3D2;color:#5C3B30}
+.label{margin:0;font-size:13px;font-weight:800}
+.explist{display:flex;flex-direction:column;gap:6px}
+.explist button{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 10px 6px 6px;text-align:left;font-size:14px;font-weight:600}
+.explist img{width:34px;height:42px;object-fit:cover;border-radius:4px;background:#E5D6BF}
+.close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(30,15,15,.7);color:#fff;font-size:22px;z-index:2}
+
+footer{background:var(--brown);color:#E5D3C4;padding:36px 20px;text-align:center;font-size:14px}
+.bgg{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:8px 14px;border-radius:8px;background:#fff;color:var(--brown);font-weight:800;text-decoration:none}
+
+/* Mòbil */
+@media (max-width:860px){
+  .top nav{display:none}
+  .tools .search{display:none}
+  .tools .wrap{gap:8px}
+  .tools .btn,.tools select.sort{flex:1}
+  aside.filters{position:fixed;inset:0;z-index:50;max-height:none;border-radius:0;border:0;padding:0;display:none;flex-direction:column}
+  aside.filters.open{display:flex}
+  .fhead{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--line)}
+  .fbody{flex:1;overflow:auto;padding:16px 18px}
+  .fapply{display:block;padding:12px 18px 18px;border-top:1px solid var(--line);background:var(--paper)}
+  .fapply .btn{width:100%}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .name{font-size:14px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gcover{flex-basis:100%;min-height:0;aspect-ratio:4/3}
+}
+@media (min-width:861px){ .msearch{display:none} }
+
+.vbar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:center;background:#111;color:#eee;font:13px Inter,sans-serif;padding:8px 12px}
+.vbar a{color:#ccc;text-decoration:none;padding:2px 8px;border-radius:6px}
+.vbar a[aria-current]{background:#fff;color:#111;font-weight:700}
+.rhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.rhead .count{margin:0}
+.view{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.view button{width:40px;height:36px;border:0;background:transparent;display:flex;align-items:center;justify-content:center}
+.view button[aria-pressed=true]{background:var(--brown);color:var(--cream)}
+.quick{display:none}
+.band{display:none}
+.grid.as-list{grid-template-columns:1fr!important;gap:8px}
+.grid.as-list .card{flex-direction:row;align-items:center;border-radius:10px}
+.grid.as-list .cover{width:64px;flex:none;aspect-ratio:4/5}
+.grid.as-list .badges{position:static;order:3;width:auto;padding-right:10px}
+.grid.as-list .band{display:none!important}
+.grid.as-list .body{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 14px}
+.grid.as-list .name{flex:1 1 220px}
+.grid.as-list .pips{margin:0}
+
+/* C · Nit de joc: versió fosca */
+.v-c{--bg:#231312;--paper:#2F1B19;--line:#4A2C28;--brown:#F7EFE2;--brown2:#F7EFE2;--muted:#CDB6A6;--cream:#231312}
+.v-c body,.v-c{background:#231312;color:#F7EFE2}
+.v-c .top{background:#231312}
+.v-c .top img{filter:none}
+.v-c .hero{background:#1A0E0D;color:#F7EFE2}
+.v-c .torn path{fill:#1A0E0D}
+.v-c .tools{background:rgba(35,19,18,.94)}
+.v-c .search,.v-c .filters select,.v-c .chip,.v-c .view{background:#2F1B19;border-color:#5A3832;color:#F7EFE2}
+.v-c .search input{color:#F7EFE2}
+.v-c .chip[aria-pressed=true],.v-c .view button[aria-pressed=true]{background:#C05D3D;border-color:#C05D3D;color:#fff}
+.v-c .btn{border-color:#F7EFE2;color:#F7EFE2}
+.v-c .btn.fill{background:#C05D3D;border-color:#C05D3D;color:#fff}
+.v-c select.sort{border-color:#F7EFE2;color:#F7EFE2;background:#231312}
+.v-c .card{background:#2F1B19;border-color:#4A2C28}
+.v-c .pips i{background:#4A2C28}.v-c .pips i.on{background:#E07A50}
+.v-c .facts{color:#CDB6A6}
+.v-c dialog.game{background:#2F1B19;color:#F7EFE2}
+.v-c .stats div,.v-c .tag{background:#231312;color:#F7EFE2}
+.v-c .explist button{background:#231312;border-color:#4A2C28;color:#F7EFE2}
+.v-c footer{background:#1A0E0D}
+.v-c .clear{color:#F2B08E}
+</style>
+</head>
+<body class="v-c">
+<div class="vbar" role="navigation" aria-label="Variants"><strong>Prototips:</strong><a href="a.html" data-v="a">A · Clàssica</a><a href="b.html" data-v="b">B · Cartell</a><a href="c.html" data-v="c">C · Nit de joc</a><a href="./">Actual</a></div>
+<header class="top"><div class="wrap">
+<a href="./" aria-label="CROM, inici"><img src="crom-logo.png" alt="CROM"></a>
+<nav aria-label="Principal"><a href="#">Inici</a><a href="#">Agenda</a><a aria-current="page" href="./">Ludoteca</a><a href="#">Rol</a><a href="#">Wargames</a><a href="#">Pintura</a></nav>
+</div></header>
+
+<section class="hero">
+<h1 class="h">Ludoteca</h1>
+<p class="sub">Tots els jocs del club per jugar al local. Consulta la col·lecció abans de venir i tria a què vols jugar.</p>
+<div class="nums" id="nums"></div>
+</section>
+<svg class="torn" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,0 L0,18 L40,26 L90,12 L150,24 L210,10 L270,22 L340,14 L400,28 L470,12 L540,24 L600,8 L680,22 L740,14 L820,26 L880,10 L950,24 L1020,12 L1090,26 L1160,14 L1230,22 L1300,10 L1380,24 L1440,14 L1440,0 Z" fill="#3F2020"/></svg>
+
+<div class="tools" id="tools"><div class="wrap">
+<label class="search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Cerca un joc…" aria-label="Cerca un joc"></label>
+<button class="btn fill" id="openf" aria-controls="filters"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtres <span class="n" id="nf" hidden></span></button>
+<select class="sort" id="sort" aria-label="Ordena">
+<option value="name">A–Z</option><option value="rating">Millor valorats</option><option value="year">Més nous</option><option value="weight-">Més senzills</option><option value="weight">Més complexos</option><option value="time">Més curts</option>
+</select>
+</div></div>
+
+<main class="wrap layout">
+<aside class="filters" id="filters" aria-label="Filtres">
+<div class="fhead"><div><strong class="h" style="font-size:24px">Filtres</strong><div class="count" id="fcount" style="margin:0"></div></div><button class="close" style="position:static;background:var(--brown)" id="closef" aria-label="Tanca els filtres">×</button></div>
+<div class="fbody">
+<div class="group msearch"><label class="search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q2" type="search" placeholder="Cerca per nom…" aria-label="Cerca per nom"></label></div>
+<div class="group"><h3>Tipus</h3><div class="chips" data-key="type">
+<button class="chip" data-v="base" aria-pressed="true">Jocs</button><button class="chip" data-v="exp" aria-pressed="false">Expansions</button><button class="chip" data-v="ca" aria-pressed="false">En català</button></div></div>
+<div class="group"><h3>Jugadors</h3><div class="chips" data-key="players">
+<button class="chip sq" data-v="1">1</button><button class="chip sq" data-v="2">2</button><button class="chip sq" data-v="3">3</button><button class="chip sq" data-v="4">4</button><button class="chip sq" data-v="5">5</button><button class="chip sq" data-v="6">6</button><button class="chip sq" data-v="7">7</button><button class="chip" data-v="8">8 o més</button></div></div>
+<div class="group"><h3>Durada</h3><div class="chips" data-key="time">
+<button class="chip" data-v="0-30">Fins a 30′</button><button class="chip" data-v="31-60">30′–1 h</button><button class="chip" data-v="61-120">1–2 h</button><button class="chip" data-v="121-9999">Més de 2 h</button></div></div>
+<div class="group"><h3>Complexitat</h3><div class="chips" data-key="weight">
+<button class="chip" data-v="0-1.5">Molt fàcil</button><button class="chip" data-v="1.5-2.25">Fàcil</button><button class="chip" data-v="2.25-3">Mitjana</button><button class="chip" data-v="3-3.75">Difícil</button><button class="chip" data-v="3.75-5">Molt difícil</button></div></div>
+<div class="group"><h3>Edat mínima</h3><div class="chips" data-key="age">
+<button class="chip" data-v="6">+6</button><button class="chip" data-v="8">+8</button><button class="chip" data-v="10">+10</button><button class="chip" data-v="12">+12</button><button class="chip" data-v="14">+14</button></div></div>
+<div class="group"><h3><label for="cat">Temàtica</label></h3><select id="cat"><option value="">Totes</option></select></div>
+<div class="group"><h3><label for="mech">Mecànica</label></h3><select id="mech"><option value="">Totes</option></select></div>
+<button class="clear" id="clear">Treu tots els filtres</button>
+</div>
+<div class="fapply"><button class="btn fill" id="applyf">Mostra els jocs</button></div>
+</aside>
+
+<section class="results" aria-live="polite">
+<div class="quick" id="quick" aria-label="Filtres ràpids">
+<button class="qchip" data-k="players" data-v="2">2 jugadors</button><button class="qchip" data-k="players" data-v="4">4 jugadors</button><button class="qchip" data-k="players" data-v="6">6 jugadors</button>
+<button class="qchip" data-k="time" data-v="0-30">Ràpids</button><button class="qchip" data-k="time" data-v="121-9999">Llargs</button>
+<button class="qchip" data-k="weight" data-v="0-2.25">Fàcils</button><button class="qchip" data-k="weight" data-v="3-5">Experts</button>
+<button class="qchip" data-k="type" data-v="ca">En català</button></div>
+<div class="rhead"><p class="count" id="count"></p><div class="view" role="group" aria-label="Vista"><button id="vgrid" aria-pressed="true" aria-label="Quadrícula"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></button><button id="vlist" aria-pressed="false" aria-label="Llista"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></div>
+<div class="grid" id="grid"></div>
+<div class="more"><button class="btn" id="more" hidden>Carrega'n més</button></div>
+</section>
+</main>
+
+<dialog class="game" id="dlg" aria-labelledby="gname"><div style="position:relative">
+<button class="close" id="dclose" aria-label="Tanca">×</button>
+<div class="gwrap">
+<div class="gcover"><img id="gimg" alt=""></div>
+<div class="ginfo">
+<div><p class="label" id="gmeta" style="font-weight:600;color:var(--muted)"></p><h2 class="h" id="gname"></h2><p class="orig" id="gorig"></p></div>
+<div class="stats"><div><strong id="sp"></strong><span>jugadors</span></div><div><strong id="st"></strong><span>durada</span></div><div><strong id="sr"></strong><span>nota BGG</span></div><div><strong id="sa"></strong><span>edat</span></div></div>
+<div><p class="label">Complexitat</p><div style="display:flex;align-items:center;gap:10px"><div class="pips" id="gw"></div><span id="gwt" style="font-size:13px;color:var(--muted)"></span></div></div>
+<div id="gexpwrap"><p class="label" style="margin-bottom:6px">Expansions que té el club</p><div class="explist" id="gexp"></div></div>
+<div><p class="label" style="margin-bottom:6px">Temàtiques</p><div class="tags" id="gcat"></div></div>
+<div><p class="label" style="margin-bottom:6px">Mecàniques</p><div class="tags" id="gmech"></div></div>
+<a class="btn fill" id="glink" target="_blank" rel="noopener" style="align-self:flex-start;text-decoration:none">Fitxa a BoardGameGeek</a>
+</div></div></div></dialog>
+
+<footer>
+<p style="margin:0">CROM · Club de Rol d'Olesa de Montserrat · Carrer de l'Església, 39</p>
+<p id="updated" style="margin:6px 0 0"></p>
+<!-- Substitueix-ho pel logo oficial "Powered by BGG" (obligatori a les webs públiques) -->
+<a class="bgg" href="https://boardgamegeek.com" target="_blank" rel="noopener">Powered by BGG</a>
+</footer>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const PAGE = 24;
+const COLORS = ["#3F6B4A","#A84A2C","#2B3550","#7A5530","#2D6E8E","#8A6A1F","#5B3B7A","#9D2235","#3A3A3A","#4A1F1F","#B5701A"];
+const ICON = {
+  p: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c3 0 5 2 5 5"/></svg>',
+  t: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  r: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>',
+};
+let all = [], byId = new Map(), shown = PAGE;
+const state = { q: "", type: new Set(["base"]), players: null, time: null, weight: null, age: null, cat: "", mech: "", sort: "name" };
+
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const range = (a, b, u = "") => (a && b && a !== b ? `${a}–${b}${u}` : a || b ? `${a || b}${u}` : "—");
+const isCa = (g) => (g.languages || []).includes("Catalan");
+const clean = (n) => n.replace(/\s*\((?:[^()]*\b(?:spanish|catalan|english|german|french|italian|multilingual|castellano|català)\b[^()]*)\)/gi, "").trim();
+const pips = (w) => { const n = w ? Math.max(1, Math.min(5, Math.round(w))) : 0; return Array.from({ length: 5 }, (_, i) => `<i class="${i < n ? "on" : ""}"></i>`).join(""); };
+const weightText = (w) => !w ? "Sense dades" : w < 1.5 ? "Molt fàcil" : w < 2.25 ? "Fàcil" : w < 3 ? "Mitjana" : w < 3.75 ? "Difícil" : "Molt difícil";
+const cover = (g) => g.cover || g.thumbnail;
+
+function match(g) {
+  const s = state;
+  if (s.q && !(`${g.name} ${g.originalName || ""}`.toLowerCase().includes(s.q))) return false;
+  const wantBase = s.type.has("base"), wantExp = s.type.has("exp");
+  if (wantBase && !wantExp && g.expansion && g.baseId) return false; // les expansions van dins del seu joc base
+  if (wantExp && !wantBase && !g.expansion) return false;
+  if (s.type.has("ca") && !isCa(g)) return false;
+  if (s.players) { if (!g.minPlayers) return false; if (s.players === 8 ? g.maxPlayers < 8 : s.players < g.minPlayers || s.players > g.maxPlayers) return false; }
+  if (s.time) { const [a, b] = s.time; const m = g.maxTime || g.minTime; if (!m || m < a || m > b) return false; }
+  if (s.weight) { const [a, b] = s.weight; if (!g.weight || g.weight < a || g.weight >= b) return false; }
+  if (s.age && (!g.minAge || g.minAge > s.age)) return false;
+  if (s.cat && !g.categories?.includes(s.cat)) return false;
+  if (s.mech && !g.mechanics?.includes(s.mech)) return false;
+  return true;
+}
+
+const SORT = {
+  name: (a, b) => clean(a.name).localeCompare(clean(b.name), "ca"),
+  rating: (a, b) => (b.bayes || 0) - (a.bayes || 0) || (b.rating || 0) - (a.rating || 0),
+  year: (a, b) => (b.year || 0) - (a.year || 0),
+  weight: (a, b) => (b.weight || 0) - (a.weight || 0),
+  "weight-": (a, b) => (a.weight || 9) - (b.weight || 9),
+  time: (a, b) => (a.maxTime || a.minTime || 9999) - (b.maxTime || b.minTime || 9999),
+};
+
+function card(g, i) {
+  const img = cover(g)
+    ? `<img loading="lazy" decoding="async" src="${esc(cover(g))}" alt="">`
+    : `<div class="ph" style="background:${COLORS[i % COLORS.length]}">${esc(clean(g.name))}</div>`;
+  const left = isCa(g) ? '<span class="badge cat">En català</span>' : "<span></span>";
+  const right = g.expansions?.length ? `<span class="badge">+${g.expansions.length} exp.</span>` : g.expansion ? '<span class="badge">Expansió</span>' : "";
+  return `<button class="card" data-id="${g.id}" aria-label="${esc(clean(g.name))}">
+<div class="cover">${img}<span class="band"><span class="bt">${esc(clean(g.name))}</span></span></div><div class="badges">${left}${right}</div>
+<div class="body"><span class="name">${esc(clean(g.name))}</span>
+<span class="facts"><span>${ICON.p}${range(g.minPlayers, g.maxPlayers)}</span><span>${ICON.t}${range(g.minTime, g.maxTime, "′")}</span>${g.rating ? `<span>${ICON.r}${g.rating}</span>` : ""}</span>
+<span class="pips" title="Complexitat: ${weightText(g.weight)}">${pips(g.weight)}</span></div></button>`;
+}
+
+function activeCount() {
+  let n = 0; const s = state;
+  if (!(s.type.size === 1 && s.type.has("base"))) n++;
+  ["players", "time", "weight", "age"].forEach((k) => s[k] && n++);
+  if (s.cat) n++; if (s.mech) n++;
+  return n;
+}
+
+function render(reset = true) {
+  if (reset) shown = PAGE;
+  const list = all.filter(match).sort(SORT[state.sort]);
+  $("#grid").innerHTML = list.length ? list.slice(0, shown).map(card).join("") : '<p class="empty">Cap joc coincideix amb aquests filtres.</p>';
+  const txt = `${list.length} ${list.length === 1 ? "joc" : "jocs"}`;
+  $("#count").textContent = txt; $("#fcount").textContent = txt;
+  $("#more").hidden = list.length <= shown;
+  const n = activeCount(); $("#nf").hidden = !n; $("#nf").textContent = n;
+  $("#applyf").textContent = `Mostra ${txt}`;
+}
+
+function openGame(id) {
+  const g = byId.get(+id); if (!g) return;
+  $("#gname").textContent = clean(g.name);
+  $("#gorig").textContent = g.originalName && clean(g.originalName) !== clean(g.name) ? g.originalName : "";
+  $("#gmeta").textContent = [g.year, g.expansion ? "Expansió" : null, isCa(g) ? "Edició en català" : null].filter(Boolean).join(" · ");
+  $("#gimg").src = cover(g) || "crom-logo.png";
+  $("#sp").textContent = range(g.minPlayers, g.maxPlayers);
+  $("#st").textContent = range(g.minTime, g.maxTime, "′");
+  $("#sr").textContent = g.rating || "—";
+  $("#sa").textContent = g.minAge ? `+${g.minAge}` : "—";
+  $("#gw").innerHTML = pips(g.weight); $("#gwt").textContent = weightText(g.weight) + (g.weight ? ` · ${g.weight}/5` : "");
+  const tags = (xs) => (xs?.length ? xs.map((x) => `<span class="tag">${esc(x)}</span>`).join("") : '<span style="font-size:13px;color:var(--muted)">—</span>');
+  $("#gcat").innerHTML = tags(g.categories); $("#gmech").innerHTML = tags(g.mechanics);
+  const exps = (g.expansions || []).map((id) => byId.get(id)).filter(Boolean);
+  if (g.baseId && byId.get(g.baseId)) exps.unshift(byId.get(g.baseId));
+  $("#gexpwrap").hidden = !exps.length;
+  $("#gexpwrap .label").textContent = g.baseId ? "Joc base i expansions del club" : "Expansions que té el club";
+  $("#gexp").innerHTML = exps.map((e) => `<button data-id="${e.id}"><img src="${esc(cover(e) || "")}" alt="">${esc(clean(e.name))}</button>`).join("");
+  $("#glink").href = `https://boardgamegeek.com/boardgame/${g.id}`;
+  if (!$("#dlg").open) $("#dlg").showModal();
+  $("#dlg").scrollTop = 0;
+}
+
+// Esdeveniments
+$("#grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) openGame(c.dataset.id); });
+$("#gexp").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) openGame(b.dataset.id); });
+$("#dclose").addEventListener("click", () => $("#dlg").close());
+$("#dlg").addEventListener("click", (e) => { if (e.target.id === "dlg") $("#dlg").close(); });
+$("#more").addEventListener("click", () => { shown += PAGE; render(false); });
+for (const id of ["#q", "#q2"]) $(id).addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); $("#q").value = $("#q2").value = e.target.value; render(); });
+$("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+$("#cat").addEventListener("change", (e) => { state.cat = e.target.value; render(); });
+$("#mech").addEventListener("change", (e) => { state.mech = e.target.value; render(); });
+document.querySelectorAll(".chips").forEach((box) => box.addEventListener("click", (e) => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  const key = box.dataset.key, v = b.dataset.v;
+  if (key === "type") {
+    state.type.has(v) ? state.type.delete(v) : state.type.add(v);
+    if (!state.type.has("base") && !state.type.has("exp")) state.type.add("base");
+    box.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", state.type.has(c.dataset.v)));
+  } else {
+    const cur = JSON.stringify(state[key]);
+    const val = key === "players" || key === "age" ? +v : v.split("-").map(Number);
+    state[key] = cur === JSON.stringify(val) ? null : val;
+    box.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", c === b && state[key] !== null));
+  }
+  render();
+}));
+$("#clear").addEventListener("click", () => {
+  Object.assign(state, { q: "", type: new Set(["base"]), players: null, time: null, weight: null, age: null, cat: "", mech: "" });
+  $("#q").value = $("#q2").value = ""; $("#cat").value = $("#mech").value = "";
+  document.querySelectorAll(".chips .chip").forEach((c) => c.setAttribute("aria-pressed", c.closest('[data-key="type"]') && c.dataset.v === "base"));
+  render();
+});
+const openF = () => { $("#filters").classList.add("open"); document.body.style.overflow = "hidden"; };
+const closeF = () => { $("#filters").classList.remove("open"); document.body.style.overflow = ""; };
+$("#openf").addEventListener("click", () => (matchMedia("(max-width:860px)").matches ? openF() : $("#filters").scrollIntoView({ behavior: "smooth" })));
+$("#closef").addEventListener("click", closeF); $("#applyf").addEventListener("click", () => { closeF(); window.scrollTo({ top: $("#tools").offsetTop }); });
+new IntersectionObserver(([e]) => $("#tools").classList.toggle("stuck", e.intersectionRatio < 1), { threshold: [1], rootMargin: "-1px 0px 0px 0px" }).observe($("#tools"));
+
+fetch("games.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
+  all = d.games; byId = new Map(all.map((g) => [g.id, g]));
+  const base = all.filter((g) => !g.expansion).length, exp = all.length - base, ca = all.filter(isCa).length;
+  $("#nums").innerHTML = `<span>${base} jocs</span><span>${exp} expansions</span>${ca ? `<span>${ca} en català</span>` : ""}`;
+  const fill = (sel, key) => { const c = {}; all.forEach((g) => g[key]?.forEach((x) => (c[x] = (c[x] || 0) + 1))); Object.entries(c).sort((a, b) => b[1] - a[1]).forEach(([k, n]) => $(sel).insertAdjacentHTML("beforeend", `<option value="${esc(k)}">${esc(k)} (${n})</option>`)); };
+  fill("#cat", "categories"); fill("#mech", "mechanics");
+  if (d.updatedAt) $("#updated").textContent = "Col·lecció actualitzada el " + new Date(d.updatedAt).toLocaleDateString("ca", { day: "numeric", month: "long", year: "numeric" });
+  render();
+});
+
+// Variants: vista llista/quadrícula i filtres ràpids
+$("#vgrid").addEventListener("click", () => { $("#grid").classList.remove("as-list"); $("#vgrid").setAttribute("aria-pressed", true); $("#vlist").setAttribute("aria-pressed", false); });
+$("#vlist").addEventListener("click", () => { $("#grid").classList.add("as-list"); $("#vlist").setAttribute("aria-pressed", true); $("#vgrid").setAttribute("aria-pressed", false); });
+$("#quick").addEventListener("click", (e) => {
+  const b = e.target.closest(".qchip"); if (!b) return;
+  const box = document.querySelector(`.chips[data-key="${b.dataset.k}"]`);
+  const chip = [...box.querySelectorAll(".chip")].find((c) => c.dataset.v === b.dataset.v);
+  if (chip) chip.click(); else { state[b.dataset.k] = b.getAttribute("aria-pressed") === "true" ? null : b.dataset.v.split("-").map(Number); render(); }
+  document.querySelectorAll(".qchip").forEach((q) => {
+    const k = q.dataset.k, v = q.dataset.v;
+    const on = k === "type" ? state.type.has(v) : JSON.stringify(state[k]) === JSON.stringify(k === "players" ? +v : v.split("-").map(Number));
+    q.setAttribute("aria-pressed", on);
+  });
+});
+document.querySelectorAll(".vbar a").forEach((a) => a.dataset.v && document.body.classList.contains("v-" + a.dataset.v) && a.setAttribute("aria-current", "page"));
+</script>
+</body>
+</html>
