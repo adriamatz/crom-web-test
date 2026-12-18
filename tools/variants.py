@@ -92,6 +92,7 @@ variants = {
 .v-b .pips i{background:#6E3B30}.v-b .pips i.on{background:#F2B08E}
 .v-b .count{color:var(--muted)}
 @media (min-width:861px){.v-b #openf{display:inline-flex}}
+@media (max-width:560px){.v-b .grid{grid-template-columns:1fr 1fr;gap:12px}.v-b .bt{font-size:15px}.v-b .band{padding:10px 10px 3px}.v-b .body{padding:2px 10px 10px}.v-b .quick{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding-right:20px}.v-b .quick::-webkit-scrollbar{display:none}.v-b .qchip{flex:none}}
 ''',
   "c": '''
 /* C · Nit de joc: versió fosca */
