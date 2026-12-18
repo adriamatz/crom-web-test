@@ -16,7 +16,7 @@ if (!TOKEN) { console.error("Falta BGG_TOKEN al .env"); process.exit(1); }
 
 const BASE = "https://boardgamegeek.com/xmlapi2"; // sense "www", com demana BGG
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: "" });
+const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: "", htmlEntities: true });
 const arr = (x) => (x == null ? [] : Array.isArray(x) ? x : [x]);
 
 async function get(path) {
@@ -34,7 +34,7 @@ const col = await get(`/collection?username=${USER}&own=1&version=1`);
 // Amb version=1 BGG diu quina edició té el club: el seu nom (p. ex. "Codi secret") i els idiomes
 const owned = arr(col.items?.item).map((i) => {
   const v = arr(i.version?.item)[0];
-  const vname = arr(v?.name).find((n) => n.type === "primary")?.value;
+  const vname = arr(v?.name).find((n) => n.type === "primary")?.value; // etiqueta de l'edició (p. ex. "Catalan edition")
   const langs = arr(v?.link).filter((l) => l.type === "language").map((l) => l.value);
   return { id: +i.objectid, expansion: i.subtype === "boardgameexpansion", name: vname, languages: langs };
 });
@@ -54,7 +54,8 @@ for (let i = 0; i < owned.length; i += 20) {
     games.push({
       id: +t.id,
       expansion: t.type === "boardgameexpansion",
-      name: ownedName.get(+t.id) || (names.find((n) => n.type === "primary") || names[0])?.value,
+      name: (names.find((n) => n.type === "primary") || names[0])?.value,
+      edition: ownedName.get(+t.id) || null,
       languages: ownedLangs.get(+t.id) || [],
       originalName: (names.find((n) => n.type === "primary") || names[0])?.value,
       // per a una expansió: els jocs base que amplia (BGG ho marca amb inbound="true")
