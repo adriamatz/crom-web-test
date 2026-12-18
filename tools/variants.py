@@ -109,4 +109,8 @@ for v, css in variants.items():
     page = s.replace("__V__", "v-" + v).replace("</style>", common_css + css + "</style>")
     page = page.replace("<title>Ludoteca · CROM", f"<title>Prototip {v.upper()} · Ludoteca · CROM")
     (out / f"{v}.html").write_text(page)
+    if v == "b":  # la B és la versió triada: index.html sense la barra de prototips
+        main = re.sub(r'<div class="vbar".*?</div>\n', '', page, count=1, flags=re.S)
+        main = main.replace("<title>Prototip B · Ludoteca · CROM", "<title>Ludoteca · CROM")
+        (out / "index.html").write_text(main)
 print("ok")
