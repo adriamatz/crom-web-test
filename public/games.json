@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:31:31.412Z",
+ "updatedAt": "2026-12-25T10:42:03.290Z",
  "games": [
   {
    "id": 348157,
@@ -90,7 +90,7 @@
    "rating": 7.7,
    "weight": 2.3,
    "bayes": 7.54,
-   "votes": 114582,
+   "votes": 114587,
    "categories": [
     "Ancient",
     "Card Game",
@@ -136,7 +136,7 @@
    "rating": 7.5,
    "weight": 3.7,
    "bayes": 7.3,
-   "votes": 37505,
+   "votes": 37506,
    "categories": [
     "Bluffing",
     "Fantasy",
@@ -230,7 +230,7 @@
    "rating": 7.3,
    "weight": 3,
    "bayes": 5.73,
-   "votes": 374,
+   "votes": 375,
    "categories": [
     "Card Game",
     "Expansion for Base-game",
@@ -271,7 +271,7 @@
    "rating": 7.4,
    "weight": 2.8,
    "bayes": 5.73,
-   "votes": 354,
+   "votes": 355,
    "categories": [
     "Card Game",
     "Expansion for Base-game",
@@ -610,7 +610,7 @@
    "rating": 8,
    "weight": 3.4,
    "bayes": 7.65,
-   "votes": 22060,
+   "votes": 22065,
    "categories": [
     "Animals",
     "Economic",
@@ -651,7 +651,7 @@
    "rating": 7.2,
    "weight": 2.1,
    "bayes": 7.05,
-   "votes": 24440,
+   "votes": 24445,
    "categories": [
     "Card Game",
     "Number"
@@ -688,7 +688,7 @@
    "rating": 8.5,
    "weight": 3.8,
    "bayes": 8.36,
-   "votes": 64675,
+   "votes": 64694,
    "categories": [
     "Animals",
     "Environmental"
@@ -736,7 +736,7 @@
    "rating": 7.5,
    "weight": 1.9,
    "bayes": 6.67,
-   "votes": 4133,
+   "votes": 4134,
    "categories": [
     "Puzzle"
    ],
@@ -773,7 +773,7 @@
    "rating": 7.7,
    "weight": 1.8,
    "bayes": 7.6,
-   "votes": 112849,
+   "votes": 112876,
    "categories": [
     "Abstract Strategy",
     "Renaissance"
@@ -810,7 +810,7 @@
    "rating": 6.4,
    "weight": 1.1,
    "bayes": 6.13,
-   "votes": 7964,
+   "votes": 7965,
    "categories": [
     "Card Game",
     "Print & Play"
@@ -882,7 +882,7 @@
    "rating": 7.2,
    "weight": 3.2,
    "bayes": 6.42,
-   "votes": 3108,
+   "votes": 3109,
    "categories": [
     "Fantasy",
     "Miniatures",
@@ -1621,7 +1621,7 @@
    "rating": 7,
    "weight": 1.1,
    "bayes": 6.8,
-   "votes": 22523,
+   "votes": 22525,
    "categories": [
     "Dice",
     "Number"
@@ -1692,7 +1692,7 @@
    "rating": 7.4,
    "weight": 1.9,
    "bayes": 7.3,
-   "votes": 142948,
+   "votes": 142963,
    "categories": [
     "Medieval",
     "Territory Building"
@@ -1760,7 +1760,7 @@
    "rating": 7.1,
    "weight": 1.5,
    "bayes": 6.22,
-   "votes": 2060,
+   "votes": 2062,
    "categories": [
     "Action / Dexterity"
    ],
@@ -1822,7 +1822,7 @@
    "rating": 7.9,
    "weight": 1.8,
    "bayes": 7.73,
-   "votes": 58682,
+   "votes": 58703,
    "categories": [
     "Animals",
     "Environmental"
@@ -1889,7 +1889,7 @@
    "rating": 7.7,
    "weight": 1.7,
    "bayes": 7.37,
-   "votes": 17832,
+   "votes": 17837,
    "categories": [
     "Card Game",
     "Medieval"
@@ -1925,7 +1925,7 @@
    "rating": 7.1,
    "weight": 2.3,
    "bayes": 6.9,
-   "votes": 146114,
+   "votes": 146133,
    "categories": [
     "Economic",
     "Negotiation"
@@ -2005,7 +2005,7 @@
    "rating": 7,
    "weight": 2.3,
    "bayes": 6.69,
-   "votes": 18335,
+   "votes": 18334,
    "categories": [
     "Expansion for Base-game",
     "Negotiation"
@@ -2141,7 +2141,7 @@
    "rating": 6.9,
    "weight": 1.3,
    "bayes": 6.66,
-   "votes": 13086,
+   "votes": 13087,
    "categories": [
     "Adventure",
     "Aviation / Flight",
@@ -2216,7 +2216,7 @@
    "rating": 6.4,
    "weight": 1.2,
    "bayes": 6.09,
-   "votes": 6934,
+   "votes": 6937,
    "categories": [
     "Action / Dexterity",
     "Card Game"
@@ -2246,7 +2246,7 @@
    "rating": 6.6,
    "weight": 1.1,
    "bayes": 6.1,
-   "votes": 3573,
+   "votes": 3575,
    "categories": [
     "Animals",
     "Children's Game",
@@ -2279,7 +2279,7 @@
    "rating": 7.1,
    "weight": 2,
    "bayes": 6.93,
-   "votes": 57714,
+   "votes": 57717,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -2320,7 +2320,7 @@
    "rating": 8.2,
    "weight": 2.5,
    "bayes": 7.81,
-   "votes": 16333,
+   "votes": 16346,
    "categories": [
     "Adventure",
     "Exploration",
@@ -2366,7 +2366,7 @@
    "rating": 7.5,
    "weight": 1.3,
    "bayes": 7.43,
-   "votes": 106974,
+   "votes": 106983,
    "categories": [
     "Card Game",
     "Deduction",
@@ -2437,7 +2437,7 @@
    "rating": 6.7,
    "weight": 1.4,
    "bayes": 6.58,
-   "votes": 22669,
+   "votes": 22672,
    "categories": [
     "Deduction",
     "Party Game",
@@ -2543,7 +2543,7 @@
    "rating": 7,
    "weight": 1.4,
    "bayes": 6.83,
-   "votes": 53587,
+   "votes": 53595,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -2648,7 +2648,7 @@
    "rating": 8.1,
    "weight": 1.2,
    "bayes": 7.8,
-   "votes": 21817,
+   "votes": 21821,
    "categories": [
     "Action / Dexterity"
    ],
@@ -2865,7 +2865,7 @@
    "rating": 7.6,
    "weight": 3.2,
    "bayes": 7.31,
-   "votes": 26158,
+   "votes": 26157,
    "categories": [
     "Adventure",
     "Exploration",
@@ -3048,7 +3048,7 @@
    "rating": 6.8,
    "weight": 1.1,
    "bayes": 6.71,
-   "votes": 24869,
+   "votes": 24873,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -3207,7 +3207,7 @@
    "rating": 7.6,
    "weight": 2.3,
    "bayes": 7.47,
-   "votes": 98059,
+   "votes": 98063,
    "categories": [
     "Card Game",
     "Medieval"
@@ -3242,7 +3242,7 @@
    "rating": 7.6,
    "weight": 1.6,
    "bayes": 7.17,
-   "votes": 12322,
+   "votes": 12330,
    "categories": [
     "Environmental",
     "Puzzle",
@@ -3315,7 +3315,7 @@
    "rating": 7.1,
    "weight": 1.2,
    "bayes": 6.85,
-   "votes": 17462,
+   "votes": 17464,
    "categories": [
     "Animals",
     "Dice",
@@ -3393,7 +3393,7 @@
    "rating": 8.4,
    "weight": 3.1,
    "bayes": 8.22,
-   "votes": 60932,
+   "votes": 60942,
    "categories": [
     "Movies / TV / Radio theme",
     "Novel-based",
@@ -3444,7 +3444,7 @@
    "rating": 8.8,
    "weight": 3.2,
    "bayes": 8.09,
-   "votes": 10207,
+   "votes": 10210,
    "categories": [
     "Expansion for Base-game",
     "Movies / TV / Radio theme",
@@ -3484,7 +3484,7 @@
    "rating": 7.4,
    "weight": 3.6,
    "bayes": 7.11,
-   "votes": 15707,
+   "votes": 15708,
    "categories": [
     "Animals",
     "Fantasy",
@@ -3733,7 +3733,7 @@
    "rating": 6.1,
    "weight": 1.1,
    "bayes": 5.89,
-   "votes": 43352,
+   "votes": 43363,
    "categories": [
     "Animals",
     "Card Game",
@@ -3772,7 +3772,7 @@
    "rating": 7.5,
    "weight": 1.8,
    "bayes": 7.24,
-   "votes": 19053,
+   "votes": 19055,
    "categories": [
     "Card Game",
     "Fantasy"
@@ -3806,7 +3806,7 @@
    "rating": 7.5,
    "weight": 2,
    "bayes": 7.28,
-   "votes": 20751,
+   "votes": 20758,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -3844,7 +3844,7 @@
    "rating": 8,
    "weight": 2.6,
    "bayes": 6.26,
-   "votes": 1279,
+   "votes": 1280,
    "categories": [
     "Adventure",
     "Fantasy",
@@ -3886,7 +3886,7 @@
    "rating": 7.8,
    "weight": 2.2,
    "bayes": 7.11,
-   "votes": 7225,
+   "votes": 7228,
    "categories": [
     "Bluffing",
     "Deduction",
@@ -3996,7 +3996,7 @@
    "rating": 7.2,
    "weight": 1,
    "bayes": 6.99,
-   "votes": 28632,
+   "votes": 28662,
    "categories": [
     "Card Game",
     "Novel-based",
@@ -4031,7 +4031,7 @@
    "rating": 6.7,
    "weight": 1.7,
    "bayes": 6.64,
-   "votes": 55219,
+   "votes": 55221,
    "categories": [
     "Adventure",
     "Fantasy",
@@ -4076,7 +4076,7 @@
    "rating": 7.7,
    "weight": 2.1,
    "bayes": 7.11,
-   "votes": 7256,
+   "votes": 7258,
    "categories": [
     "Adventure",
     "Exploration",
@@ -4117,7 +4117,7 @@
    "rating": 7,
    "weight": 2.4,
    "bayes": 6.75,
-   "votes": 12249,
+   "votes": 12252,
    "categories": [
     "Card Game"
    ],
@@ -4184,8 +4184,8 @@
    "minAge": 8,
    "rating": 7.1,
    "weight": 1,
-   "bayes": 6.36,
-   "votes": 3113,
+   "bayes": 6.35,
+   "votes": 3120,
    "categories": [
     "American West",
     "Card Game"
@@ -4217,7 +4217,7 @@
    "rating": 6.6,
    "weight": 2.2,
    "bayes": 5.96,
-   "votes": 1974,
+   "votes": 1975,
    "categories": [
     "Dice"
    ],
@@ -4315,7 +4315,7 @@
    "rating": 7.3,
    "weight": 2.3,
    "bayes": 7.18,
-   "votes": 36102,
+   "votes": 36100,
    "categories": [
     "Real-time",
     "Science Fiction",
@@ -4393,7 +4393,7 @@
    "rating": 7.4,
    "weight": 3,
    "bayes": 5.94,
-   "votes": 808,
+   "votes": 817,
    "categories": [],
    "mechanics": [
     "Tile Placement"
@@ -4519,7 +4519,7 @@
    "rating": 8.1,
    "weight": 3.7,
    "bayes": 7.96,
-   "votes": 44402,
+   "votes": 44405,
    "categories": [
     "American West",
     "Animals"
@@ -4591,7 +4591,7 @@
    "rating": 4.9,
    "weight": 1.1,
    "bayes": 4.96,
-   "votes": 7677,
+   "votes": 7679,
    "categories": [
     "Children's Game",
     "Deduction",
@@ -4624,7 +4624,7 @@
    "rating": 7,
    "weight": 1.7,
    "bayes": 6.92,
-   "votes": 53590,
+   "votes": 53593,
    "categories": [
     "Card Game",
     "Deduction",
@@ -4662,7 +4662,7 @@
    "rating": 7.4,
    "weight": 1.7,
    "bayes": 7.22,
-   "votes": 22020,
+   "votes": 22023,
    "categories": [
     "Card Game",
     "Medieval"
@@ -4698,7 +4698,7 @@
    "rating": 8,
    "weight": 2,
    "bayes": 7.79,
-   "votes": 35676,
+   "votes": 35702,
    "categories": [
     "Abstract Strategy",
     "Animals",
@@ -4739,7 +4739,7 @@
    "rating": 8.1,
    "weight": 2.4,
    "bayes": 6.92,
-   "votes": 3083,
+   "votes": 3085,
    "categories": [
     "Expansion for Base-game",
     "Racing",
@@ -4779,7 +4779,7 @@
    "rating": 8,
    "weight": 2.2,
    "bayes": 7.79,
-   "votes": 44900,
+   "votes": 44917,
    "categories": [
     "Racing",
     "Sports"
@@ -4855,7 +4855,7 @@
    "rating": 7.5,
    "weight": 1.9,
    "bayes": 7.19,
-   "votes": 20334,
+   "votes": 20333,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -5016,7 +5016,7 @@
    "rating": 7.2,
    "weight": 1.5,
    "bayes": 6.98,
-   "votes": 17346,
+   "votes": 17350,
    "categories": [
     "Card Game"
    ],
@@ -5111,7 +5111,7 @@
    "rating": 7,
    "weight": 2,
    "bayes": 6,
-   "votes": 1275,
+   "votes": 1276,
    "categories": [
     "Animals",
     "Environmental",
@@ -5145,7 +5145,7 @@
    "rating": 6.8,
    "weight": 1.1,
    "bayes": 6.55,
-   "votes": 12497,
+   "votes": 12499,
    "categories": [
     "Action / Dexterity",
     "Animals",
@@ -5290,7 +5290,7 @@
    "rating": 7,
    "weight": 2.6,
    "bayes": 6.43,
-   "votes": 4048,
+   "votes": 4049,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -5325,7 +5325,7 @@
    "rating": 7.5,
    "weight": 1.5,
    "bayes": 7.36,
-   "votes": 59605,
+   "votes": 59611,
    "categories": [
     "Card Game",
     "Economic"
@@ -5366,7 +5366,7 @@
    "rating": 5.7,
    "weight": 1.1,
    "bayes": 5.58,
-   "votes": 17858,
+   "votes": 17861,
    "categories": [
     "Action / Dexterity",
     "Movies / TV / Radio theme",
@@ -5562,7 +5562,7 @@
    "rating": 7.1,
    "weight": 1.5,
    "bayes": 7,
-   "votes": 77103,
+   "votes": 77109,
    "categories": [
     "Dice",
     "Fighting",
@@ -5601,7 +5601,7 @@
    "rating": 7.4,
    "weight": 1.2,
    "bayes": 6.23,
-   "votes": 1774,
+   "votes": 1778,
    "categories": [
     "Card Game",
     "Humor",
@@ -5829,7 +5829,7 @@
    "rating": 8.1,
    "weight": 2.9,
    "bayes": 7.92,
-   "votes": 60147,
+   "votes": 60157,
    "categories": [
     "Adventure",
     "Card Game",
@@ -5939,7 +5939,7 @@
    "rating": 6.9,
    "weight": 1.7,
    "bayes": 6.77,
-   "votes": 24414,
+   "votes": 24417,
    "categories": [
     "Exploration",
     "Fantasy",
@@ -6123,7 +6123,7 @@
    "rating": 7.9,
    "weight": 3.9,
    "bayes": 7.62,
-   "votes": 19139,
+   "votes": 19140,
    "categories": [
     "Economic",
     "Exploration",
@@ -6271,7 +6271,7 @@
    "rating": 4.8,
    "weight": 1.1,
    "bayes": 5.06,
-   "votes": 3623,
+   "votes": 3622,
    "categories": [
     "Animals",
     "Card Game",
@@ -6343,7 +6343,7 @@
    "rating": 7.4,
    "weight": 1.1,
    "bayes": 7.2,
-   "votes": 20585,
+   "votes": 20586,
    "categories": [
     "Deduction",
     "Murder / Mystery"
@@ -6376,7 +6376,7 @@
    "rating": 7.4,
    "weight": 2.2,
    "bayes": 6.86,
-   "votes": 6031,
+   "votes": 6033,
    "categories": [
     "Card Game",
     "Industry / Manufacturing"
@@ -6408,7 +6408,7 @@
    "rating": 7.5,
    "weight": 1.9,
    "bayes": 7.06,
-   "votes": 9718,
+   "votes": 9724,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -6505,8 +6505,8 @@
    "minAge": 13,
    "rating": 7.6,
    "weight": 2.7,
-   "bayes": 6.71,
-   "votes": 4044,
+   "bayes": 6.72,
+   "votes": 4049,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -6639,7 +6639,7 @@
    "rating": 5.9,
    "weight": 1.8,
    "bayes": 5.69,
-   "votes": 54197,
+   "votes": 54200,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -6708,7 +6708,7 @@
    "rating": 7.2,
    "weight": 1.9,
    "bayes": 7.04,
-   "votes": 50344,
+   "votes": 50356,
    "categories": [
     "Deduction",
     "Murder / Mystery",
@@ -6812,7 +6812,7 @@
    "rating": 8.2,
    "weight": 3.5,
    "bayes": 7.94,
-   "votes": 38916,
+   "votes": 38922,
    "categories": [
     "Adventure",
     "Horror",
@@ -7066,7 +7066,7 @@
    "rating": 7.6,
    "weight": 2.7,
    "bayes": 7.3,
-   "votes": 16889,
+   "votes": 16893,
    "categories": [
     "Card Game",
     "Exploration",
@@ -7103,7 +7103,7 @@
    "rating": 8.5,
    "weight": 2.8,
    "bayes": 8.34,
-   "votes": 58164,
+   "votes": 58168,
    "categories": [
     "Environmental",
     "Medical"
@@ -7143,7 +7143,7 @@
    "rating": 7.6,
    "weight": 1.6,
    "bayes": 7.47,
-   "votes": 75748,
+   "votes": 75751,
    "categories": [
     "Abstract Strategy",
     "Economic",
@@ -7313,7 +7313,7 @@
    "rating": 7.1,
    "weight": 1.2,
    "bayes": 6.91,
-   "votes": 24053,
+   "votes": 24056,
    "categories": [
     "Card Game"
    ],
@@ -7345,7 +7345,7 @@
    "rating": 7,
    "weight": 2.2,
    "bayes": 6.38,
-   "votes": 3597,
+   "votes": 3598,
    "categories": [
     "Abstract Strategy"
    ],
@@ -7377,7 +7377,7 @@
    "rating": 8,
    "weight": 3,
    "bayes": 6.47,
-   "votes": 1677,
+   "votes": 1678,
    "categories": [
     "City Building",
     "Economic",
@@ -7449,7 +7449,7 @@
    "rating": 7.3,
    "weight": 1.6,
    "bayes": 6.9,
-   "votes": 8304,
+   "votes": 8310,
    "categories": [
     "Economic"
    ],
@@ -7484,7 +7484,7 @@
    "rating": 7.8,
    "weight": 1.9,
    "bayes": 7.66,
-   "votes": 61098,
+   "votes": 61107,
    "categories": [
     "Fantasy"
    ],
@@ -7524,7 +7524,7 @@
    "rating": 6.2,
    "weight": 1,
    "bayes": 5.75,
-   "votes": 1692,
+   "votes": 1693,
    "categories": [
     "Action / Dexterity",
     "Children's Game",
@@ -7590,7 +7590,7 @@
    "rating": 7.4,
    "weight": 3.4,
    "bayes": 6.71,
-   "votes": 4202,
+   "votes": 4204,
    "categories": [
     "Animals"
    ],
@@ -7624,7 +7624,7 @@
    "rating": 7.4,
    "weight": 1.9,
    "bayes": 6.66,
-   "votes": 4180,
+   "votes": 4183,
    "categories": [
     "Card Game"
    ],
@@ -7655,7 +7655,7 @@
    "rating": 6.9,
    "weight": 1.7,
    "bayes": 6.67,
-   "votes": 17667,
+   "votes": 17668,
    "categories": [
     "Card Game",
     "Number"
@@ -7690,7 +7690,7 @@
    "rating": 7.4,
    "weight": 2,
    "bayes": 6.97,
-   "votes": 9935,
+   "votes": 9942,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -7727,7 +7727,7 @@
    "rating": 7.4,
    "weight": 2.2,
    "bayes": 6.95,
-   "votes": 11215,
+   "votes": 11214,
    "categories": [
     "Horror",
     "Novel-based"
@@ -7763,7 +7763,7 @@
    "rating": 7.6,
    "weight": 2.7,
    "bayes": 7.38,
-   "votes": 26462,
+   "votes": 26465,
    "categories": [
     "Card Game",
     "Fantasy"
@@ -7912,7 +7912,7 @@
    "rating": 7.5,
    "weight": 2.5,
    "bayes": 6.63,
-   "votes": 3415,
+   "votes": 3417,
    "categories": [
     "Music"
    ],
@@ -7948,7 +7948,7 @@
    "rating": 8.1,
    "weight": 3.8,
    "bayes": 7.88,
-   "votes": 67501,
+   "votes": 67515,
    "categories": [
     "Animals",
     "Fantasy",
@@ -7996,7 +7996,7 @@
    "rating": 6.6,
    "weight": 2,
    "bayes": 5.55,
-   "votes": 128,
+   "votes": 129,
    "categories": [
     "Animals",
     "Card Game",
@@ -8059,7 +8059,7 @@
    "rating": 7.6,
    "weight": 3.8,
    "bayes": 7.07,
-   "votes": 8643,
+   "votes": 8644,
    "categories": [
     "Adventure",
     "Exploration",
@@ -8132,7 +8132,7 @@
    "rating": 6.5,
    "weight": 1.3,
    "bayes": 6.41,
-   "votes": 37267,
+   "votes": 37271,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -8246,7 +8246,7 @@
    "rating": 7.5,
    "weight": 1.5,
    "bayes": 7.28,
-   "votes": 25665,
+   "votes": 25682,
    "categories": [
     "Animals",
     "Card Game"
@@ -8283,7 +8283,7 @@
    "rating": 8.4,
    "weight": 3.8,
    "bayes": 8.07,
-   "votes": 23837,
+   "votes": 23851,
    "categories": [
     "Science Fiction",
     "Space Exploration"
@@ -8357,7 +8357,7 @@
    "rating": 7.2,
    "weight": 1.1,
    "bayes": 7.01,
-   "votes": 29767,
+   "votes": 29770,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -8459,7 +8459,7 @@
    "rating": 7.2,
    "weight": 2.3,
    "bayes": 7.08,
-   "votes": 75745,
+   "votes": 75750,
    "categories": [
     "Fantasy",
     "Fighting",
@@ -8497,7 +8497,7 @@
    "rating": 7.4,
    "weight": 1.2,
    "bayes": 6.74,
-   "votes": 4606,
+   "votes": 4609,
    "categories": [
     "Party Game",
     "Trivia"
@@ -8592,7 +8592,7 @@
    "rating": 7.6,
    "weight": 1.1,
    "bayes": 7.26,
-   "votes": 13232,
+   "votes": 13234,
    "categories": [
     "Party Game",
     "Word Game"
@@ -8623,7 +8623,7 @@
    "rating": 6.7,
    "weight": 1,
    "bayes": 6.01,
-   "votes": 1988,
+   "votes": 1989,
    "categories": [
     "Party Game"
    ],
@@ -8653,7 +8653,7 @@
    "rating": 7.4,
    "weight": 1.8,
    "bayes": 7.29,
-   "votes": 92688,
+   "votes": 92699,
    "categories": [
     "Card Game",
     "Economic",
@@ -8687,7 +8687,7 @@
    "rating": 6.4,
    "weight": 1.1,
    "bayes": 5.9,
-   "votes": 2085,
+   "votes": 2086,
    "categories": [
     "Children's Game",
     "Fantasy",
@@ -8719,7 +8719,7 @@
    "rating": 6.5,
    "weight": 1,
    "bayes": 6.35,
-   "votes": 23042,
+   "votes": 23043,
    "categories": [
     "Card Game",
     "Children's Game",
@@ -8792,7 +8792,7 @@
    "rating": 6.7,
    "weight": 1.2,
    "bayes": 6.59,
-   "votes": 22656,
+   "votes": 22660,
    "categories": [
     "Bluffing",
     "Deduction",
@@ -8834,7 +8834,7 @@
    "rating": 7.5,
    "weight": 1.9,
    "bayes": 7.4,
-   "votes": 48715,
+   "votes": 48719,
    "categories": [
     "Card Game",
     "Fighting",
@@ -8914,7 +8914,7 @@
    "rating": 7.9,
    "weight": 1.9,
    "bayes": 7.18,
-   "votes": 6486,
+   "votes": 6488,
    "categories": [
     "Card Game",
     "Fighting",
@@ -9302,7 +9302,7 @@
    "rating": 7.8,
    "weight": 2.6,
    "bayes": 7.38,
-   "votes": 15798,
+   "votes": 15803,
    "categories": [
     "Adventure",
     "Exploration",
@@ -9378,7 +9378,7 @@
    "rating": 7.5,
    "weight": 2.5,
    "bayes": 7.38,
-   "votes": 56595,
+   "votes": 56604,
    "categories": [
     "Dice",
     "Economic",
@@ -9487,7 +9487,7 @@
    "rating": 7.3,
    "weight": 1.7,
    "bayes": 7.11,
-   "votes": 28263,
+   "votes": 28264,
    "categories": [
     "Adventure",
     "Animals",
@@ -9530,7 +9530,7 @@
    "rating": 7.4,
    "weight": 1.3,
    "bayes": 7.21,
-   "votes": 41407,
+   "votes": 41412,
    "categories": [
     "Card Game",
     "Party Game"
@@ -9601,7 +9601,7 @@
    "rating": 6.4,
    "weight": 1,
    "bayes": 6.15,
-   "votes": 9599,
+   "votes": 9601,
    "categories": [
     "Action / Dexterity",
     "Card Game",
@@ -9676,7 +9676,7 @@
    "rating": 7,
    "weight": 1.5,
    "bayes": 6.4,
-   "votes": 3832,
+   "votes": 3835,
    "categories": [
     "Card Game"
    ],
@@ -9710,7 +9710,7 @@
    "rating": 8.3,
    "weight": 3.3,
    "bayes": 8.18,
-   "votes": 116378,
+   "votes": 116387,
    "categories": [
     "Civilization",
     "Economic",
@@ -9793,7 +9793,7 @@
    "rating": 7.7,
    "weight": 2,
    "bayes": 7.61,
-   "votes": 50055,
+   "votes": 50065,
    "categories": [
     "Card Game",
     "Science Fiction",
@@ -9828,7 +9828,7 @@
    "rating": 7.1,
    "weight": 2,
    "bayes": 6.86,
-   "votes": 15799,
+   "votes": 15800,
    "categories": [
     "Card Game",
     "World War I"
@@ -9863,7 +9863,7 @@
    "rating": 7,
    "weight": 2.4,
    "bayes": 6.41,
-   "votes": 4274,
+   "votes": 4275,
    "categories": [
     "Card Game",
     "Horror"
@@ -10003,7 +10003,7 @@
    "rating": 7.7,
    "weight": 2.8,
    "bayes": 7.33,
-   "votes": 16226,
+   "votes": 16227,
    "categories": [
     "Dice",
     "Economic"
@@ -10043,7 +10043,7 @@
    "rating": 7.9,
    "weight": 2.9,
    "bayes": 6.2,
-   "votes": 1088,
+   "votes": 1090,
    "categories": [
     "Expansion for Base-game",
     "Dice",
@@ -10084,7 +10084,7 @@
    "rating": 7.2,
    "weight": 1.6,
    "bayes": 7.03,
-   "votes": 43103,
+   "votes": 43104,
    "categories": [
     "Bluffing",
     "Card Game",
@@ -10156,7 +10156,7 @@
    "rating": 6.7,
    "weight": 1.3,
    "bayes": 6.41,
-   "votes": 13168,
+   "votes": 13170,
    "categories": [
     "Bluffing",
     "Deduction",
@@ -10194,7 +10194,7 @@
    "rating": 8,
    "weight": 3.1,
    "bayes": 7.7,
-   "votes": 25606,
+   "votes": 25612,
    "categories": [
     "Dice",
     "Economic",
@@ -10244,7 +10244,7 @@
    "rating": 8.4,
    "weight": 3.3,
    "bayes": 6.97,
-   "votes": 2794,
+   "votes": 2796,
    "categories": [
     "Expansion for Base-game",
     "Dice",
@@ -10318,7 +10318,7 @@
    "rating": 8.2,
    "weight": 4.4,
    "bayes": 8,
-   "votes": 35430,
+   "votes": 35433,
    "categories": [
     "Civilization",
     "Economic"
@@ -10356,7 +10356,7 @@
    "rating": 6.5,
    "weight": 1.3,
    "bayes": 5.64,
-   "votes": 412,
+   "votes": 413,
    "categories": [
     "Dice",
     "Number",
@@ -10389,7 +10389,7 @@
    "rating": 7.5,
    "weight": 1.9,
    "bayes": 7.39,
-   "votes": 87434,
+   "votes": 87440,
    "categories": [
     "Trains"
    ],
@@ -10491,7 +10491,7 @@
    "rating": 7.2,
    "weight": 1.2,
    "bayes": 5.59,
-   "votes": 175,
+   "votes": 176,
    "categories": [
     "Science Fiction"
    ],
@@ -10522,7 +10522,7 @@
    "rating": 7.8,
    "weight": 1.5,
    "bayes": 7.31,
-   "votes": 9353,
+   "votes": 9374,
    "categories": [
     "Wargame"
    ],
@@ -10586,7 +10586,7 @@
    "rating": 8.2,
    "weight": 3.6,
    "bayes": 8.03,
-   "votes": 52757,
+   "votes": 52758,
    "categories": [
     "Modern Warfare",
     "Political",
@@ -10630,7 +10630,7 @@
    "rating": 6.7,
    "weight": 1.5,
    "bayes": 6.41,
-   "votes": 10721,
+   "votes": 10725,
    "categories": [
     "Puzzle",
     "Real-time"
@@ -10699,7 +10699,7 @@
    "rating": 7.7,
    "weight": 2,
    "bayes": 7.21,
-   "votes": 11387,
+   "votes": 11388,
    "categories": [
     "Card Game",
     "Fantasy",
@@ -10738,7 +10738,7 @@
    "rating": 5.5,
    "weight": 1.1,
    "bayes": 5.36,
-   "votes": 35172,
+   "votes": 35182,
    "categories": [
     "Card Game",
     "Children's Game",
@@ -10838,7 +10838,7 @@
    "rating": 6.7,
    "weight": 1.1,
    "bayes": 6.29,
-   "votes": 8708,
+   "votes": 8710,
    "categories": [
     "Card Game",
     "Medical"
@@ -10976,7 +10976,7 @@
    "rating": 8,
    "weight": 2.5,
    "bayes": 7.83,
-   "votes": 117438,
+   "votes": 117462,
    "categories": [
     "Animals",
     "Card Game",
@@ -11020,7 +11020,7 @@
    "rating": 8.4,
    "weight": 2.7,
    "bayes": 7.93,
-   "votes": 13712,
+   "votes": 13714,
    "categories": [
     "Animals",
     "Economic",
@@ -11121,7 +11121,7 @@
    "rating": 8,
    "weight": 2.3,
    "bayes": 7.08,
-   "votes": 4792,
+   "votes": 4798,
    "categories": [
     "Card Game",
     "Science Fiction"
@@ -11194,7 +11194,7 @@
    "rating": 5.8,
    "weight": 1.6,
    "bayes": 5.61,
-   "votes": 15600,
+   "votes": 15599,
    "categories": [
     "Exploration",
     "Fighting",
